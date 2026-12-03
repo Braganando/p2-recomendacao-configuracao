@@ -4,7 +4,17 @@ Assistente informativo baseado em LLM, desenvolvido de forma incremental para re
 
 > *"Qual configuração do LLM escolhido deve ser recomendada para responder dúvidas sobre documentos oficiais do Vestibular UNIVESP 2026, e quais evidências sustentam essa escolha e o uso ou não de RAG?"*
 
-**Marco atual do repositório:** `p2-intermediario` (Nível Intermediário — Pipeline Modular, 10 Casos, 3 Configurações, *Retry*/*Checkpoint*, Testes Automatizados e Auditoria com IDE Agêntica, ainda sem RAG).
+**Marco atual do repositório:** `p2-avancado` (Nível Avançado — Pipeline RAG Completo com `gemini-embedding-001`, Avaliação Separada de Recuperação e Geração, Protocolo de Estabilidade `3x3`, Suíte de 17 Testes e Recomendação Técnica Final com Condições para Piloto).
+
+---
+
+## Recomendação Técnica Final (Síntese Executiva)
+
+- **Configuração recomendada para piloto:** **`cfg_b_rag_json`** — `gemini-3.5-flash-lite` com `temperature=0.1`, `top_p=0.95`, `max_output_tokens=700`, saída estruturada em JSON via schema Pydantic (`StructuredAnswer`), **RAG obrigatório** (`Dense`, `top_k=8` com `gemini-embedding-001`), *retry* exponencial limitado e *checkpoint* retomável.
+- **Por que RAG é indispensável:** nos 7 casos factuais do edital 2026, o RAG elevou a nota ponderada de `1,29` para **`2,74` (`+1,46` pontos)** em `cfg_b_rag_json` (média geral de `1,80` → **`2,80`**), com **`10/10` citações ancoradas** nos trechos recuperados e zero alucinações, ao custo estimado de **`R$ 0,010411` por consulta** (~`R$ 10,41` a cada 1.000 atendimentos).
+- **Por que `cfg_b_rag_json` venceu `cfg_a_rag_texto` e `cfg_c_rag_json_temp_0_7`:**
+  - Frente ao **texto livre (`cfg_a_rag_texto`, nota `2,86`)**, entregou qualidade quase equivalente (`2,80`) **sem nenhum truncamento** (`cfg_a` truncou `C05` em `696/700` tokens), com **`p95` de latência 2,4x menor** (`3.315,4 ms` vs. `8.028,4 ms`), **-36,9% tokens de saída**, **-16,1% custo por chamada** e contrato JSON validado para integração.
+  - Frente a **`temp=0.7` (`cfg_c_rag_json_temp_0_7`, nota `2,70`)**, evitou omissões de datas/horários (`C03` e `C05`), reduziu a mediana de latência pela metade (`1.736,4 ms` vs. `3.396,2 ms`) e precisou de **6x menos *retries*** no protocolo de estabilidade `3x3` (`1` vs. `6`).
 
 ---
 
@@ -17,75 +27,86 @@ Assistente informativo baseado em LLM, desenvolvido de forma incremental para re
 
 ---
 
-## 2. Provedor e Modelo de LLM
+## 2. Provedor, Modelos e Referência de Custos
 
-- **Provedor:** Google Gemini API (SDK oficial `google-genai`), executado localmente via terminal Python 3.12.
+- **Provedor:** Google Gemini API (SDK oficial `google-genai`), executado localmente via Python 3.12.
 - **Modelo de geração (fixo em todos os experimentos):** `gemini-3.5-flash-lite`.
-- **Modelo de *embeddings* (validado para a fase `p2-avancado`):** `gemini-embedding-001` (`dim=3072`, `input_token_limit=2048`).
-- **Referência de precificação (custo estimado em R$):** US$ 0,30 / 1M tokens de entrada e US$ 2,50 / 1M tokens de saída (tabela pública de referência da camada paga para projeção em produção, sem cobrança real no plano gratuito), convertidos pela taxa PTAX de venda do Banco Central do Brasil em 02/12/2026 (`R$ 5,5912`).
+- **Modelo de *embeddings* (`p2-avancado`):** `gemini-embedding-001` (`dim=3072`, `input_token_limit=2048`, `311` *chunks* indexados a partir dos 3 PDFs oficiais em `data/index/`).
+- **Referência de precificação (custo estimado em R$):** US$ 0,30 / 1M tokens de entrada e US$ 2,50 / 1M tokens de saída (camada paga de referência para projeção em produção, sem cobrança real no plano gratuito), convertidos pela taxa PTAX de venda do BCB em 02/12/2026 (`R$ 5,5912`).
 
 ---
 
-## 3. Configurações Comparadas (`p2-basico` e `p2-intermediario`)
+## 3. Configurações Comparadas (`p2-basico`, `p2-intermediario` e `p2-avancado`)
 
-Para garantir comparação justa (isolamento estrito de variáveis), o modelo, `top_p=0.95`, `max_output_tokens=700` e a instrução de sistema (`SYSTEM_INSTRUCTION_BASE`) permanecem 100% idênticos, variando-se **um único fator por par comparado**:
+O modelo, `top_p=0.95`, `max_output_tokens=700` e `SYSTEM_INSTRUCTION_BASE` permanecem idênticos em todas as execuções, isolando **um fator por comparação** (formato, temperatura e presença de RAG):
 
-| ID da Configuração | Marco | Modelo | `temperature` | `top_p` | `max_output_tokens` | Fator Variado (via Parâmetro de API) |
-| :--- | :---: | :--- | :---: | :---: | :---: | :--- |
-| `cfg_a_texto_livre` | Básico / Interm. | `gemini-3.5-flash-lite` | `0.1` | `0.95` | `700` | Texto livre (`text/plain`) — Linha de base |
-| `cfg_b_json_estruturado` | Básico / Interm. | `gemini-3.5-flash-lite` | `0.1` | `0.95` | `700` | Isola **formato de saída** vs. `cfg_a`: JSON via schema Pydantic (`application/json`) |
-| `cfg_c_json_temp_0_7` | Intermediário | `gemini-3.5-flash-lite` | `0.7` | `0.95` | `700` | Isola **temperatura** vs. `cfg_b`: `0.7` mantendo o mesmo schema JSON |
+| ID da Configuração | Marco | RAG | `temperature` | Formato de Saída | Fator Isolado |
+| :--- | :---: | :---: | :---: | :--- | :--- |
+| `cfg_a_texto_livre` | Básico / Interm. | Não | `0.1` | Texto livre (`text/plain`) | Linha de base sem RAG |
+| `cfg_b_json_estruturado` | Básico / Interm. | Não | `0.1` | JSON Pydantic (`application/json`) | Isola **formato** vs. `cfg_a` |
+| `cfg_c_json_temp_0_7` | Intermediário | Não | `0.7` | JSON Pydantic (`application/json`) | Isola **temperatura** vs. `cfg_b` |
+| `cfg_a_rag_texto` | Avançado | Sim (`Dense`, `k=8`) | `0.1` | Texto livre (`text/plain`) | Isola **RAG** vs. `cfg_a` |
+| **`cfg_b_rag_json`** *(Recomendada)* | Avançado | Sim (`Dense`, `k=8`) | `0.1` | JSON Pydantic (`application/json`) | Isola **RAG** vs. `cfg_b` e **formato** vs. `cfg_a_rag` |
+| `cfg_c_rag_json_temp_0_7` | Avançado | Sim (`Dense`, `k=8`) | `0.7` | JSON Pydantic (`application/json`) | Isola **temperatura** com RAG vs. `cfg_b_rag` |
 
 ---
 
-## 4. Arquitetura Modular do Fluxo em Etapas (`p2-intermediario`)
+## 4. Arquitetura Modular do Fluxo em Etapas (`p2-avancado`)
 
 ```text
-Entrada (Banco de Casos — data/cases/test_cases.json: C01–C06 básico; C01–C10 intermediário)
-  ├── Etapa 1: Ingestão e Validação da Entrada
-  │     └── Carregamento de hiperparâmetros congelados, schema Pydantic e prompt do sistema (src/config.py)
-  ├── Etapa 2: Execução Resiliente da Consulta ao LLM
-  │     └── Chamada via SDK com classificação de falhas transitórias (503/429/timeout) e retry exponencial (src/llm_client.py)
-  ├── Etapa 3: Validação Estrutural e Persistência de Checkpoint
-  │     └── Validação do schema StructuredAnswer, cálculo de custo em R$ e gravação retomável (src/pipeline.py / src/run_*.py)
-  └── Etapa 4: Avaliação e Auditoria de Métricas
-        └── Avaliação ponderada por rubrica a priori e varredura de segredos nos logs (src/evaluate_*.py / src/audit_summary.py)
+Entrada (Pergunta / Banco de Casos — data/cases/test_cases.json)
+  ├── Etapa 1: Ingestão, Curadoria e Indexação Vetorial Offline
+  │     └── Extração por página dos 3 PDFs oficiais, chunking (1200/200 chars) e embeddings L2 via gemini-embedding-001 (src/curate_corpus.py / src/rag_index.py → data/index/)
+  ├── Etapa 2: Recuperação Controlada de Contexto (RAG)
+  │     └── Busca Dense (top_k=8) ou Hybrid (Dense + BM25 RRF) com auditoria isolada de Recall@k (src/evaluate_retrieval.py / src/run_avancado.py)
+  ├── Etapa 3: Execução Resiliente da Consulta ao LLM
+  │     └── Prompt congelado + trechos recuperados com classificação de falhas transitórias (503/429/timeout) e retry exponencial (src/config.py / src/llm_client.py)
+  ├── Etapa 4: Validação Estrutural e Persistência de Checkpoint
+  │     └── Validação Pydantic (StructuredAnswer), cálculo de custo em R$ e gravação retomável (src/pipeline.py / src/run_stability_3x3.py)
+  └── Etapa 5: Avaliação Ponderada, Fidelidade e Auditoria de Segurança
+        └── Rubrica a priori, checagem de citações ancoradas e varredura de segredos em logs (src/evaluate_*.py / src/audit_summary.py)
 ```
 
 ---
 
-## 5. Síntese de Resultados
+## 5. Síntese Consolidada de Resultados
 
-### Nível Básico (`p2-basico`, 6 casos x 2 configurações, sem RAG)
+### 5.1 Avaliação Isolada de Recuperação (`p2-avancado`, 7 casos factuais + 3 não factuais)
 
-| Configuração | Sucesso API | Qualidade Média (0–3) | Latência Mediana | Latência p95 *(Máx. pontual)* | Tokens (In / Out) | Custo Total Estimado (R$) | Custo Médio/Chamada OK (R$) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `cfg_a_texto_livre` | 6/6 (100%) | **1,72** | 1.422,5 ms | 5.701,4 ms *(6.585,7 ms)* | 1.470 / 1.030 | R$ 0,016863 | R$ 0,002811 |
-| `cfg_b_json_estruturado` | 5/6 (83,3%)* | **1,30** *(1,56 nas 5 OK)* | **1.350,4 ms** | 11.214,3 ms *(14.421,8 ms)* | 1.216 / **554** | **R$ 0,009783** | **R$ 0,001957** |
+| Modo de Recuperação | `Fact Recall@3` (`Full-Hit`) | `Fact Recall@5` (`Full-Hit`) | `Fact Recall@8` (`Full-Hit`) | Decisão Empírica |
+| :--- | :---: | :---: | :---: | :--- |
+| **`Dense` (vetorial puro)** | 76,19% (`4/7`) | 83,33% (`5/7`) | **90,48% (`6/7`)** | **Selecionado (`top_k=8`):** maior recall global; preservou `C07=1,00` e fechou `C09=1,00`. |
+| `Hybrid` (`Dense + BM25 RRF`) | 76,19% (`4/7`) | 83,33% (`5/7`) | 88,10% (`5/7`) | Resolveu `C09` em `k=5` e melhorou `C03` (`0,67`), mas degradou `C07` (`1,00 → 0,50`). |
 
-### Nível Intermediário (`p2-intermediario`, 10 casos x 3 configurações, sem RAG)
+### 5.2 Comparação Direta Sem RAG (`p2-intermediario`) vs. Com RAG (`p2-avancado`)
 
-| Configuração | Sucesso API | JSON Válido | Retries | Qualidade Média (0–3) | Latência Mediana | Latência p95 *(Máx. pontual)* | Tokens (In / Out) | Custo Total Estimado (R$) | Custo Médio/Chamada OK (R$) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `cfg_a_texto_livre` | 10/10 (100%) | N/A | 0 | **2,15** *(2,15 OK)* | 3.771,6 ms | 17.708,3 ms *(19.495,5 ms)* | 2.446 / 1.970 | R$ 0,031639 | R$ 0,003164 |
-| `cfg_b_json_estruturado` | 9/10 (90%)* | 9/9 (100%) | 2 | **1,80** *(2,00 nas 9 OK)* | 2.853,1 ms | 13.408,0 ms *(13.575,5 ms)* | 2.218 / **1.146** | **R$ 0,019739** | R$ 0,002193 |
-| `cfg_c_json_temp_0_7` | **10/10 (100%)** | **10/10 (100%)** | 2 | **1,95** *(1,95 OK)* | **1.388,9 ms** | **11.715,7 ms** *(12.969,7 ms)* | 2.446 / 1.219 | R$ 0,021142 | **R$ 0,002114** |
+| Configuração | RAG | Sucesso | JSON Válido | Retries | Nota Média (0–3) | Nota Factuais (7) | Trunc. | Fontes Fiéis | Mediana | p95 *(Máx.)* | Custo/OK (R$) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `cfg_a_texto_livre` | Não | 10/10 | N/A | 0 | 2,15 | 1,79 | 0 | N/A | 3.771,6 ms | 17.708,3 ms *(19.495,5)* | R$ 0,003164 |
+| `cfg_b_json_estruturado` | Não | 9/10 | 9/9 | 2 | 1,80 *(2,00 OK)* | 1,29 | 0 | N/A | 2.853,1 ms | 13.408,0 ms *(13.575,5)* | R$ 0,002193 |
+| `cfg_c_json_temp_0_7` | Não | 10/10 | 10/10 | 2 | 1,95 | 1,50 | 0 | N/A | 1.388,9 ms | 11.715,7 ms *(12.969,7)* | R$ 0,002114 |
+| `cfg_a_rag_texto` | Sim | 10/10 | N/A | 0 | **2,86** | **2,80** | **1** (`C05`) | 10/10 | 3.077,9 ms | 8.028,4 ms *(8.190,7)* | R$ 0,012410 |
+| **`cfg_b_rag_json`** | **Sim** | **10/10** | **10/10** | **1** | **2,80** | **2,74** | **0** | **10/10** | **1.736,4 ms** | **3.315,4 ms** *(4.287,7)* | **R$ 0,010411** |
+| `cfg_c_rag_json_temp_0_7` | Sim | 10/10 | 10/10 | 2 | 2,70 | 2,60 | 0 | 10/10 | 3.396,2 ms | 7.334,3 ms *(7.979,9)* | R$ 0,010294 |
 
-*\*Notas:*
-*- **Nota sobre Retries:** indica o número de chamadas adicionais (`attempts - 1`) disparadas pelo backoff exponencial na rodada consolidada do CSV (`cfg_c_json_temp_0_7`: 1 retentativa em `C01` + 1 em `C03` = 2, ambas recuperadas com sucesso; `cfg_b_json_estruturado`: 2 retentativas no caso `C07` na rodada final após checkpoint, além de 2 retentativas na rodada inicial antes da retomada, totalizando 3 tentativas por rodada sem sucesso devido a `503 UNAVAILABLE`).*
-*- **Retomada por checkpoint e comparabilidade:** na reexecução, `29/30` chamadas foram reaproveitadas de `CACHE/OK` e apenas `C07 | cfg_b` foi reprocessada. As comparações de nota média devem ser feitas estritamente entre configurações do **mesmo marco** (o `p2-intermediario` incluiu `C07`–`C10` e padronizou a abstenção rigorosa de `C01`–`C05` em `E=3` → `1,50`). Detalhes completos e auditoria da IDE agêntica constam em [`RELATORIO_EXECUCAO.md`](RELATORIO_EXECUCAO.md).*
+### 5.3 Protocolo de Estabilidade `3x3` (`C05`, `C09`, `C10` × 3 repetições = 18 chamadas)
+
+| Configuração | Sucesso / JSON | Retries | Acordo de `status` | Invariantes (`FullPass`) | Desvio-Padrão Saída (médio/caso) | Mediana | p95 | Custo Total (9 chamadas) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`cfg_b_rag_json`** | **9/9 (100%)** | **1** | **100%** | **100% (`9/9`)** | ±18,5 tokens | 7.140,8 ms | 9.091,9 ms | **R$ 0,088571** |
+| `cfg_c_rag_json_temp_0_7` | 9/9 (100%) | 6 | 100% | 100% (`9/9`) | ±12,6 tokens | 2.654,2 ms | 8.088,7 ms | R$ 0,089927 |
+
+*(A tabela do `p2-basico`, a análise caso a caso, a auditoria da IDE agêntica e as condições detalhadas para piloto constam em [`RELATORIO_EXECUCAO.md`](RELATORIO_EXECUCAO.md).)*
 
 ---
 
-## 6. Corpus Oficial Curado (`data/corpus/`)
+## 6. Corpus Oficial Curado (`data/corpus/`) e Índice Vetorial (`data/index/`)
 
-Até o marco `p2-intermediario`, os documentos oficiais são utilizados **apenas para compor o gabarito esperado** (o modelo ainda não consulta a base via RAG). Os três PDFs curados já estão preparados para a fase `p2-avancado`:
+1. `01_manual_candidato_2026.pdf` — Manual do Candidato Vestibular UNIVESP 2026 (Revisado, 62 págs., `134` *chunks*).
+2. `02_portaria_01_2026_normas.pdf` — Portaria UNIVESP PR nº 01/2026, via SEI oficial (66 págs., `163` *chunks*).
+3. `03_portaria_28_2026_matricula.pdf` — Portaria UNIVESP PR nº 28/2026, Normas Operacionais de Matrícula (6 págs., `14` *chunks*).
 
-1. `01_manual_candidato_2026.pdf` — Manual do Candidato Vestibular UNIVESP 2026 (Revisado, 62 págs.).
-2. `02_portaria_01_2026_normas.pdf` — Portaria UNIVESP PR nº 01/2026, via SEI oficial (66 págs., removida duplicação interna do arquivo bruto).
-3. `03_portaria_28_2026_matricula.pdf` — Portaria UNIVESP PR nº 28/2026, Normas Operacionais de Matrícula (27/05/2026, 6 págs.).
-
-Metadados completos, arquivos brutos descartados e regra de resolução de inconsistência documental constam em [`data/corpus/CORPUS_METADATA.json`](data/corpus/CORPUS_METADATA.json).
+Metadados da curadoria em [`data/corpus/CORPUS_METADATA.json`](data/corpus/CORPUS_METADATA.json) e metadados do índice vetorial (`311` *chunks*, `3072` dimensões) em [`data/index/index_meta.json`](data/index/index_meta.json).
 
 ---
 
@@ -106,25 +127,32 @@ Copy-Item .env.example .env
 
 ---
 
-## 8. Comandos para Reprodução (`p2-basico` e `p2-intermediario`)
+## 8. Comandos para Reprodução Completa (`p2-basico` → `p2-avancado`)
 
 ```powershell
 # Validar conectividade e modelos ativos na Gemini API
 python src/check_api.py
 
-# Executar a suíte de testes automatizados (11 testes offline, sem chamadas reais à API)
+# Executar a suíte completa de testes automatizados (17 testes offline, sem chamadas à API)
 pytest -v
 
 # Reproduzir o nível básico (6 casos x 2 configurações, sem RAG)
 python -m src.run_basico
 python -m src.evaluate_basico
 
-# Reproduzir o nível intermediário (10 casos x 3 configurações, com retry e checkpoint)
+# Reproduzir o nível intermediário (10 casos x 3 configurações, sem RAG, com retry/checkpoint)
 python -m src.run_intermediario
 python -m src.evaluate_intermediario
 
-# Auditar resumo de métricas e varrer logs em busca de vazamento de segredos
-python -m src.audit_summary
+# Reproduzir o nível avançado (índice RAG, avaliação isolada de recuperação, geração RAG e estabilidade 3x3)
+python -m src.rag_index --rebuild
+python -m src.evaluate_retrieval
+python -m src.run_avancado
+python -m src.evaluate_avancado
+python -m src.run_stability_3x3
+
+# Auditar resumo consolidado e varrer logs em busca de vazamento de segredos
+python -m src.audit_summary --csv results\avancado_evaluated.csv
 ```
 
 ---
@@ -136,38 +164,42 @@ p2-recomendacao-configuracao/
 ├── data/
 │   ├── cases/
 │   │   ├── rubric.json                          # Rubrica ponderada a priori e referência de preços/câmbio
-│   │   └── test_cases.json                      # Banco de casos de teste (C01-C06 básico; C01-C10 intermediário+)
-│   └── corpus/
-│       ├── 01_manual_candidato_2026.pdf
-│       ├── 02_portaria_01_2026_normas.pdf
-│       ├── 03_portaria_28_2026_matricula.pdf
-│       └── CORPUS_METADATA.json                 # Metadados e auditoria da curadoria
+│   │   └── test_cases.json                      # Banco de 10 casos de teste (C01-C06 básico; C01-C10 interm./avançado)
+│   ├── corpus/
+│   │   ├── 01_manual_candidato_2026.pdf
+│   │   ├── 02_portaria_01_2026_normas.pdf
+│   │   ├── 03_portaria_28_2026_matricula.pdf
+│   │   └── CORPUS_METADATA.json                 # Metadados e auditoria da curadoria
+│   └── index/
+│       ├── chunks.json                          # 311 trechos normalizados com metadados de documento e páginas
+│       ├── embeddings.npy                       # Matriz L2-normalizada (311 x 3072, gemini-embedding-001)
+│       └── index_meta.json                      # Parâmetros e estatísticas da indexação
 ├── results/
-│   ├── checkpoints/
-│   │   └── intermediario_checkpoint.jsonl       # Checkpoint incremental retomável do nível intermediário
-│   ├── logs/
-│   │   ├── basico_runs.jsonl                    # Logs estruturados do nível básico (sem credenciais)
-│   │   └── intermediario_runs.jsonl             # Logs estruturados do nível intermediário (sem credenciais)
-│   ├── basico_results.csv                       # Métricas operacionais brutas (básico)
-│   ├── basico_responses_review.md               # Respostas completas para auditoria (básico)
-│   ├── basico_evaluated.csv                     # Tabela final pontuada pela rubrica (básico)
-│   ├── intermediario_results.csv                # Métricas operacionais brutas (intermediário)
-│   ├── intermediario_responses_review.md        # Respostas completas para auditoria (intermediário)
-│   └── intermediario_evaluated.csv              # Tabela final pontuada pela rubrica (intermediário)
+│   ├── checkpoints/                             # Checkpoints retomáveis (intermediario e avancado)
+│   ├── logs/                                    # Logs estruturados JSONL (auditados: 0 segredos)
+│   ├── basico_*.{csv,md}                        # Evidências do marco p2-basico
+│   ├── intermediario_*.{csv,md}                 # Evidências do marco p2-intermediario
+│   ├── rag_retrieval_eval.{csv,json}            # Avaliação isolada de recuperação (Dense vs. Hybrid)
+│   ├── avancado_retrieved_context.json          # Contextos top_k=8 congelados para isolamento experimental
+│   ├── avancado_*.{csv,md,json}                 # Evidências e avaliação do marco p2-avancado
+│   └── avancado_stability_3x3.{csv,json}        # Evidências do protocolo de estabilidade 3x3
 ├── src/
-│   ├── check_api.py                             # Teste de conectividade e listagem de modelos
-│   ├── curate_corpus.py                         # Script reprodutível de curadoria dos PDFs
-│   ├── config.py                                # Configurações congeladas, schema JSON e cálculo de custo em R$
-│   ├── llm_client.py                            # Cliente programático com retry limitado e backoff exponencial
-│   ├── pipeline.py                              # Orquestrador modular com checkpoint e persistência estruturada
-│   ├── run_basico.py                            # Runner experimental do nível básico
-│   ├── evaluate_basico.py                       # Consolidação da avaliação ponderada (básico)
-│   ├── run_intermediario.py                     # Runner experimental do nível intermediário
-│   ├── evaluate_intermediario.py                # Consolidação da avaliação ponderada (intermediário)
+│   ├── check_api.py                             # Conectividade e listagem de modelos
+│   ├── curate_corpus.py                         # Curadoria reprodutível dos PDFs oficiais
+│   ├── config.py                                # Configurações congeladas, schema StructuredAnswer e custo em R$
+│   ├── llm_client.py                            # Cliente Gemini API com retry exponencial limitado
+│   ├── pipeline.py                              # Orquestrador modular com checkpoint e suporte a RAG
+│   ├── rag_index.py                             # Extração, chunking, embeddings (rate-limited), Dense e BM25+RRF
+│   ├── evaluate_retrieval.py                    # Avaliação isolada de Recall@3/@5/@8 (Dense vs. Hybrid)
+│   ├── run_basico.py / evaluate_basico.py       # Execução e avaliação do nível básico
+│   ├── run_intermediario.py / evaluate_intermediario.py
+│   ├── run_avancado.py / evaluate_avancado.py   # Execução RAG, avaliação ponderada e fidelidade de fontes
+│   ├── run_stability_3x3.py                     # Protocolo de estabilidade 3x3 (variância de respostas/latência)
 │   └── audit_summary.py                         # CLI de resumo auditado e varredura de segredos em logs
 ├── tests/
 │   ├── test_pipeline.py                         # Testes de isolamento, custo, schema, retry e checkpoint (7 testes)
-│   └── test_audit_summary.py                    # Testes do módulo de auditoria e varredura de segredos (4 testes)
+│   ├── test_audit_summary.py                    # Testes do auditor CLI e scanner de segredos (4 testes)
+│   └── test_rag.py                              # Testes offline de chunking, BM25/RRF, 429 retry, RAG e citações (6 testes)
 ├── .env.example
 ├── .gitignore
 ├── pytest.ini
@@ -178,15 +210,15 @@ p2-recomendacao-configuracao/
 
 ---
 
-## 10. Limitações Conhecidas (`p2-intermediario`)
+## 10. Limitações Conhecidas e Condições para Piloto
 
-- **Ausência de RAG:** mesmo com pipeline modular, *retry*, *checkpoint* e 10 casos, o modelo sem acesso aos PDFs oficiais de 2026 continua abstendo-se corretamente nos casos específicos da edição (`C01`–`C05`), comprovando que o gargalo atual é informacional (a ser endereçado no `p2-avancado`).
-- **Indisponibilidade transitória da API (`503 UNAVAILABLE`):** embora o *retry* tenha recuperado `C01` e `C03` em `cfg_c_json_temp_0_7`, o caso `C07` em `cfg_b_json_estruturado` permaneceu indisponível mesmo após nova rodada via *checkpoint*, indicando a necessidade de *fallback* ou janela maior de retentativa em produção.
-- **Escopo da varredura de segredos e código de saída CLI:** a auditoria humana de `src/audit_summary.py` identificou que `scan_logs_for_secrets` usa `glob("*.jsonl")` (não recursivo) e que erros de CSV na CLI não encerram com `sys.exit(1)` — adequado para auditoria local em `results/logs`, mas ponto de melhoria para pipelines de CI/CD.
+- **Déficit residual de recuperação em `C03` (`Recall@8 = 0,33`):** trechos repetitivos de calendário ocuparam o *top-8*, ocultando `03_portaria_28_2026_matricula.pdf` pág. 1 (`sei.univesp.br` e PDF/JPEG). Embora o LLM tenha respondido com abstenção honesta sem inventar dados, o piloto deve incluir **diversificação por documento ou *reranking*** antes da geração.
+- **Restrições do Free Tier e *jitter* de latência:** o limite de `100 embeddings/min` (`429`), falhas `503 UNAVAILABLE` e picos de latência (`840 ms` a `9.195 ms` no `3x3`) exigem migração para **camada paga com cota dedicada**, *timeout* de cliente `>= 20 s` e *retry* exponencial ativo no piloto.
+- **Contrato de consumo JSON e calibração de status:** consumidores devem sempre validar a saída via `StructuredAnswer` (pois campos com *default* podem ser omitidos no JSON bruto, como ocorreu em `C08 | cfg_b`), e o prompt do piloto deve refinar a distinção entre `informacao_ausente` vs. `fora_de_escopo` (`C06`) e reforçar a desambiguação de perguntas amplas (`C07`).
 
 ---
 
 ## 11. Relatório Técnico e Vídeo de Demonstração
 
-- **Relatório de Execução:** [`RELATORIO_EXECUCAO.md`](RELATORIO_EXECUCAO.md)
-- **Vídeo de Demonstração (YouTube não listado, até 7 min):** *a ser publicado na consolidação do marco `p2-avancado`.*
+- **Relatório de Execução Completo:** [`RELATORIO_EXECUCAO.md`](RELATORIO_EXECUCAO.md)
+- **Vídeo de Demonstração (YouTube não listado, até 7 min):** *a ser inserido após gravação e publicação.*

@@ -1,0 +1,29 @@
+{
+  "embedding_model": "gemini-embedding-001",
+  "chunk_size": 1200,
+  "chunk_overlap": 200,
+  "total_documents": 3,
+  "total_chunks": 311,
+  "embedding_dim": 3072,
+  "build_time_sec": 309.81,
+  "documents": [
+    {
+      "source_file": "01_manual_candidato_2026.pdf",
+      "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+      "pages_with_text": 62,
+      "chunks_count": 134
+    },
+    {
+      "source_file": "02_portaria_01_2026_normas.pdf",
+      "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+      "pages_with_text": 66,
+      "chunks_count": 163
+    },
+    {
+      "source_file": "03_portaria_28_2026_matricula.pdf",
+      "doc_label": "Portaria UNIVESP PR nº 28/2026 (Normas de Matrícula)",
+      "pages_with_text": 6,
+      "chunks_count": 14
+    }
+  ]
+}

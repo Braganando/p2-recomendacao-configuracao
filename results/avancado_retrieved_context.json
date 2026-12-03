@@ -1,0 +1,827 @@
+{
+  "retrieval_mode": "dense",
+  "top_k": 8,
+  "embedding_model": "gemini-embedding-001",
+  "contexts": {
+    "C01": [
+      {
+        "rank": 1,
+        "score": 0.8181,
+        "chunk_id": "01_manual_candidato_2026_c0026",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 15,
+        "page_end": 16,
+        "text": "ca, ou via \ninternet, através do banco do candidato, ou ainda por meio da ferramenta getnet (pagamento com \ncartão de crédito), até a data limite de encerramento das inscrições. \n \n FIQUE ATENTO! \n \n \nOs candidatos farão a opção do curso no momento da inscrição deste Processo Seletivo e te- \nrão até o prazo mínimo do núcleo básico do eixo correspondente para confirmar essa opção \nou se transferir para outro curso do mesmo eixo.\n\nUNIVESP • Vestibular 2026 \n \n \n \n \n \nTAXA DE INSCRIÇÃO \n \n \n \n \n \n \nOU \n \n \n \n \n \n \nA taxa de inscrição será no valor de R$ 47,50 (quarenta e sete reais e cinquenta centavos) e terá validade \nsomente para o presente Processo Seletivo Vestibular 2026. \n \nSerão indeferidas as inscrições cuja data de pagamento for posterior à data limite de inscrição do presen- \nte Processo Seletivo Vestibular, não havendo, em hipótese alguma, a devolução da taxa de inscrição. \nNão poderá participar do Processo Seletivo Vestibular o candidato que não completar a sua inscrição \naté as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de \n12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia"
+      },
+      {
+        "rank": 2,
+        "score": 0.8077,
+        "chunk_id": "02_portaria_01_2026_normas_c0028",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 7,
+        "page_end": 7,
+        "text": "da análise dos requerimentos de isenção do pagamento da\ninscrição.\n§ 5º - O candidato que tiver seu requerimento de isenção de pagamento do valor da inscrição\ndeferido estará automaticamente inscrito.\n§ 6º - No caso de indeferimento da isenção do pagamento da inscrição, o candidato poderá interpor\nrecurso no site vestibular.univesp.br, dias 26/02 e 27/02/2026, sendo o resultado dos recursos\ndivulgado no mesmo endereço eletrônico na data prevista de 06/03/2026.\n§ 7º - Após análise recursal, no caso de indeferimento da isenção do pagamento da inscrição, os\ncandidatos deverão acessar a área do candidato, no site vestibular.univesp.br , imprimir o boleto\nbancário e efetuar o pagamento da taxa de inscrição, no valor integral de R$ 47,50 (quarenta e sete\nreais e cinquenta centavos), até o dia 12/03/2026.\n \n \nArtigo 10 - Candidatos com deficiência ou com mobilidade reduzida, que necessitarem de\natendimento específico e especializado deverão, além de se inscrever pela internet e declarar a sua\nnecessidade na ficha de inscrição, encaminhar à Fundação VUNESP, via upload, conforme previsto\nno §5º e seus incisos, estritamente no período das inscrições, laudo emitido por especialista,"
+      },
+      {
+        "rank": 3,
+        "score": 0.801,
+        "chunk_id": "02_portaria_01_2026_normas_c0025",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 6,
+        "page_end": 7,
+        "text": "com\nassinatura de duas testemunhas, com RG e endereço.\n§ 5º - A Fundação VUNESP analisará a documentação enviada e divulgará o resultado da redução\naté o dia 25/02/2026 no site vestibular.univesp.br.\n§ 6º - Os candidatos que obtiverem redução parcial da taxa deverão acessar a área do candidato, no\nsite vestibular.univesp.br e imprimir o boleto bancário com a taxa de inscrição reduzida e efetuar o\npagamento até o dia 12/03/2026.\n§ 7º - No caso de indeferimento da solicitação de redução, o candidato poderá interpor recurso no\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 6\n\nsite vestibular.univesp.br, dias 26/02 e 27/02/2026, sendo o resultado dos recursos divulgado no\nmesmo endereço eletrônico na data prevista de 06/03/2026.\n§ 8º - Após análise recursal, no caso de indeferimento da solicitação de redução, os candidatos\ndeverão acessar a área do candidato, no site vestibular.univesp.br e imprimir o boleto bancário e\nefetuar o pagamento, no valor integral de R$ 47,50 (quarenta e sete reais e cinquenta centavos), até\no dia 12/03/2026."
+      },
+      {
+        "rank": 4,
+        "score": 0.8006,
+        "chunk_id": "02_portaria_01_2026_normas_c0014",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 4,
+        "page_end": 4,
+        "text": "crição\ndo presente Processo Seletivo Vestibular, não havendo, em hipótese alguma, a devolução da taxa\nde inscrição. Não poderá participar do Processo Seletivo Vestibular, o candidato que não completar\na sua inscrição até as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do\nexpediente bancário de 12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e\ncompensado até o dia 12/03/2026.\n§ 7º - Não serão aceitos, em hipótese alguma, recolhimentos da taxa de inscrição efetuados pelas\nseguintes opções: agendamento de pagamento de título de cobrança; pagamento de conta por\nenvelope; transferência eletrônica; DOC e DOC eletrônico; TED; PIX; ordem de pagamento ou\ndepósito comum em conta e Cartão de Crédito fora da ferramenta disponibilizada no site do\nprocesso seletivo.\n§ 8º - Para obtenção de 2ª via do boleto bancário, caso opte por essa modalidade, o candidato\ndeverá acessar o site vestibular.univesp.br, na Área do Candidato, no link “2ª via do boleto bancário”\ne imprimir o referido boleto, o qual estará disponível até as 20h da data limite do encerramento das\ninscrições, ou seja, até as 20h do dia 12/03/2026."
+      },
+      {
+        "rank": 5,
+        "score": 0.7987,
+        "chunk_id": "02_portaria_01_2026_normas_c0026",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 7,
+        "page_end": 7,
+        "text": "área do candidato, no site vestibular.univesp.br e imprimir o boleto bancário e\nefetuar o pagamento, no valor integral de R$ 47,50 (quarenta e sete reais e cinquenta centavos), até\no dia 12/03/2026.\n \nArtigo 9º - Será concedida a isenção do pagamento da taxa de inscrição nos casos previstos nos\nDecretos Federal nº 6.593 e 6.135, de 02 de outubro de 2008 e 26 de junho de 2007\nrespectivamente;\n§ 1º - O benefício da isenção será concedido aos candidatos cadastrados no Cadastro Único Para\nProgramas Sociais do Governo Federal - gerido pelo Ministério do Desenvolvimento e Assistência\nSocial, Família e Combate à Fome e considerados de família de baixa de renda, segundo o disposto\nno artigo 4º do decreto federal nº 6.135, de 26 de junho de 2007, ou seja:\nI. Com renda familiar mensal per capita de até meio salário-mínimo ou que possua renda familiar\nmensal de até três salários-mínimos;\nII. Considera-se renda familiar a soma dos rendimentos brutos auferidos por todos os membros da\nfamília e renda familiar per capita a divisão da renda familiar pelo total de pessoas da família;\nIII. A comprovação se dará pelo CadÚnico gerido pelo Ministério do Desenvolvimento e Assistência"
+      },
+      {
+        "rank": 6,
+        "score": 0.7955,
+        "chunk_id": "01_manual_candidato_2026_c0027",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 16,
+        "page_end": 16,
+        "text": "nscrição \naté as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de \n12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia \n12/03/2026. \n \nTAXA DE INSCRIÇÃO REDUZIDA \n \nSerá concedida redução de 50% do valor da taxa de inscrição, em conformidade com a Lei Estadual nº 12.782, \nde 20 de dezembro de 2007, para candidatos que preencham, CUMULATIVAMENTE, os seguintes requisitos: \n \n• Estejam regularmente matriculados no ensino médio ou equivalente, no 3º Semestre da Educação de \nJovens e Adultos (EJA), em curso pré-vestibular ou em curso superior, em nível de graduação ou pós-\ngraduação; \n \n• Recebam remuneração mensal inferior a 2 (dois) salários-mínimos ou estejam desempregados. Será \nconsiderado desempregado o candidato que, tendo estado empregado, estiver sem trabalho no mo- \nmento e no período de até 12 meses anteriores à data da solicitação da redução da taxa. \n \nConfira o cronograma para realizar a solicitação. \n \nISENÇÃO DA TAXA DE INSCRIÇÃO \n \nSerá concedido o benefício da isenção do pagamento da taxa de inscrição nos casos previstos nos De-"
+      },
+      {
+        "rank": 7,
+        "score": 0.7926,
+        "chunk_id": "02_portaria_01_2026_normas_c0012",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 3,
+        "page_end": 3,
+        "text": "ato da inscrição eletrônica\nou via internet, através do banco do candidato ou ainda por meio da ferramenta getnet (pagamento\ncom cartão de crédito) até a data limite de encerramento das inscrições.\n \n§ 4º - A taxa de inscrição será no valor de R$ 47,50 (quarenta e sete reais e cinquenta centavos).\nI. O candidato poderá obter a confirmação do pagamento e a efetivação de sua inscrição, no site do\nProcesso Seletivo (vestibular.univesp.br) na “Área do Candidato”, depois de 5 (cinco) dias úteis após\no pagamento da taxa de inscrição. Caso constate algum problema, o candidato deverá contatar a\ncentral de atendimento ao candidato, em dias úteis, das 08h às 18h, pelo telefone (11) 3874-6300.\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 3"
+      },
+      {
+        "rank": 8,
+        "score": 0.7758,
+        "chunk_id": "02_portaria_01_2026_normas_c0013",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 3,
+        "page_end": 4,
+        "text": "ndidato, em dias úteis, das 08h às 18h, pelo telefone (11) 3874-6300.\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 3\n\nII. O boleto bancário e o comprovante de pagamento da taxa de inscrição têm a finalidade de dirimir\ndúvidas quanto à comprovação da efetivação do pagamento, portanto, é recomendável imprimir e\nguardar os documentos originais até o final do processo.\nIII. Não haverá remessa postal ou eletrônica de quaisquer documentos comprobatórios de efetivação\nde inscrições, horários e locais de provas, sendo de integral responsabilidade dos candidatos a\nobtenção destas informações.\n§ 5º - A taxa de inscrição terá validade para o presente Processo Seletivo Vestibular e, uma vez\npaga, não será devolvida, ainda que efetuada a mais ou em duplicidade.\n§ 6º - Serão indeferidas as inscrições cuja data de pagamento for posterior à data limite de inscrição\ndo presente Processo Seletivo Vestibular, não havendo, em hipótese alguma, a devolução da taxa\nde inscrição. Não poderá participar do Processo Seletivo Vestibular, o candidato que não completar"
+      }
+    ],
+    "C02": [
+      {
+        "rank": 1,
+        "score": 0.804,
+        "chunk_id": "01_manual_candidato_2026_c0031",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 17,
+        "page_end": 18,
+        "text": "verá contatar a central de atendimento ao candidato via chat online, \nmensagem para o Fale Conosco do site vestibular.univesp.br ou, ainda, pelo telefone (11) 3874-6300 em dias úteis, das 08h às \n18h.\n\nCONTEÚDO DE PROVA \n \n \nO exame deste Processo Seletivo Vestibular 2026 terá \nduas partes: \n \nI. Uma redação. \n \nII. Uma prova com 56 (cinquenta e seis) questões, cada \numa com 5 (cinco) alternativas (A, B, C, D e E), sendo: \n \na) Matemática – 10 (dez) questões; \nb) Língua Portuguesa – 10 (dez) questões; \nc) Língua Inglesa – 6 (seis) questões; \nd) História – 6 (seis) questões; \ne) Geografia – 6 (seis) questões; \nf) Química – 6 (seis) questões; \ng) Biologia – 6 (seis) questões; \nh) Física – 6 (seis) questões. \n \nO ANEXO II - Conteúdo programático deste Manual contém todos os tópicos cobrados na prova. Clique aqui \npara acessá-lo. \n \n \n \n \n \n \n \n \n \n \n \n \n \nORIENTAÇÕES SOBRE A PROVA \n \n \nO Exame referente a este Processo Seletivo Vestibular será realizado no dia 26/04/2026, com início pre- \nvisto para as 13h, e terá duração de 5 (cinco) horas. Os portões de acesso aos prédios onde serão \nrealizadas as provas serão abertos às 12h e fechados às 12h40, não sendo permitido o ingresso de"
+      },
+      {
+        "rank": 2,
+        "score": 0.7848,
+        "chunk_id": "02_portaria_01_2026_normas_c0087",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 39,
+        "page_end": 40,
+        "text": "10h Publicação oficial dos locais de prova e Convocação para a Prova\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 39\n\n26/04/2026\nAplicação da Prova e RedaçãoAbertura dos portões a partir das\n12hFechamento dos portões as 12h40minInício da Prova\nObjetiva e de Redação as 13h\n27/04/2026 a partir das 15h Divulgação do Gabarito Oficial\nDe 28/04 até 29/04/2026 Recurso referente ao Gabarito Oficial\n01/06/2026 a partir das 15h Divulgação da análise dos recursos contra o Gabarito Oficial\n01/06/2026 a partir das 15h Publicação do resultado oficial e da 1a chamada\n02/06 a 08/06/2026 Data para os candidatos convocados na 1ª chamada efetivarem a matrícula\n10/06/2026 a partir das 15h Publicação da 2ª chamada\n11/06 a 15/06/2026 Data para os candidatos convocados na 2ª chamada efetivarem a matrícula\n17/06/2026 a partir das 15h Publicação da 3ª chamada\n18/06 e 19/06/2025 Data para os candidatos convocados na 3ª chamada efetivarem a matrícula\n22/06/2026 Previsão de Início do período letivo\n \nANEXO III - Programa das Provas para o Processo Seletivo Vestibular Univesp\n \nLÍNGUA PORTUGUESA"
+      },
+      {
+        "rank": 3,
+        "score": 0.7828,
+        "chunk_id": "01_manual_candidato_2026_c0032",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 18,
+        "page_end": 18,
+        "text": "e- \nvisto para as 13h, e terá duração de 5 (cinco) horas. Os portões de acesso aos prédios onde serão \nrealizadas as provas serão abertos às 12h e fechados às 12h40, não sendo permitido o ingresso de \ncandidatos após o seu fechamento. Prepare-se para este dia! \n \nOnde encontrar meu local de prova? \n \nA partir do dia 15/04/2026 o local de prova estará disponível na Área do Candidato do site \nvestibular.univesp.br. O candidato fará a prova do Processo Seletivo Vestibular, preferencialmente, na \ncidade sede do polo de 1ª opção ou, caso não seja possível, em outro município/cidade indicado pelo \ncandidato no ato da inscrição em opções de Polo. \n \nComo consigo uma declaração que comprove meu comparecimento no dia da prova? \n \nOs documentos que atestam o comparecimento do aluno para fins de justificativa de trabalho deverão \nser solicitados junto aos fiscais de sala no dia do exame ou posteriormente junto à Fundação VUNESP. \n \nUNIVESP • Vestibular 2026 | 18"
+      },
+      {
+        "rank": 4,
+        "score": 0.7633,
+        "chunk_id": "02_portaria_01_2026_normas_c0044",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 11,
+        "page_end": 12,
+        "text": "uguesa – 10 (dez) questões;\nc) Língua Inglesa – 6 (seis) questões;\nd) História – 6 (seis) questões;\ne) Geografia – 6 (seis) questões;\nf) Química – 6 (seis) questões;\ng) Biologia – 6 (seis) questões; e\nh) Física – 6 (seis) questões.\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 11\n\nParágrafo único - O programa das disciplinas é apresentado no Anexo III desta Portaria.\n \nArtigo 16 - A nota final do candidato será calculada conforme indicado no Anexo IV desta Portaria.\n§ 1º - Na hipótese de anulação de alguma questão-teste, será atribuído ponto a todos os candidatos\nque realizarem a prova.\n§ 2º - No caso de as notas finais serem iguais, o desempate ocorrerá, prevalecendo a maior nota na\nseguinte ordem de desempate, conforme segue:\na) Conjunto de questões de Português.\nb) Conjunto de questões de Matemática.\nc) Conjunto de questões de Física.\nd) Conjunto de questões de Biologia.\ne) Conjunto de questões de Química.\nf) Conjunto de questões de História.\ng) Conjunto de questões de Geografia.\nh) Conjunto de questões de Inglês.\ni) Prova de Redação.\nj) Candidato de maior idade.\nk) Sorteio."
+      },
+      {
+        "rank": 5,
+        "score": 0.7607,
+        "chunk_id": "02_portaria_01_2026_normas_c0034",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 9,
+        "page_end": 9,
+        "text": "jetiva, podendo ocasionar inclusive a não participação do candidato neste Processo Seletivo\nVestibular.\n§ 13 - O candidato deverá acompanhar o deferimento/indeferimento da sua solicitação pelo site do\nProcesso Seletivo vestibular.univesp.br, a partir das 10h do dia 01/04/2026. No caso de\nindeferimento, o candidato poderá interpor recurso no site vestibular.univesp.br, dias 02/04 e\n03/04/2026, sendo o resultado dos recursos divulgado no mesmo endereço eletrônico, na data\nprevista de 10/04/2026.\n \nArtigo 11 - O Exame referente a este Processo Seletivo Vestibular será realizado no dia 26/04/2026,\ncom início previsto às 13 horas, e terá duração de 5 (cinco) horas e permanência mínima de 2h.\n§ 1º - O candidato deverá comparecer ao local da prova munido de documento oficial de identidade\noriginal, impresso ou digital e com foto atualizada conforme orientações do artigo 13.\nI - O candidato, ao entrar no prédio, deve dirigir-se imediatamente à sala de prova. É proibida a\npermanência em saguões, corredores, áreas externas etc.;\n§ 2º - Somente será admitido na sala ou local de prova o candidato que apresentar um dos"
+      },
+      {
+        "rank": 6,
+        "score": 0.7535,
+        "chunk_id": "01_manual_candidato_2026_c0019",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 13,
+        "page_end": 13,
+        "text": "1/04/2026 a partir das 10h \nRecurso referente ao indeferimento do pedido de atendimento \ndiferenciado e utilização de nome social 02/04 e 03/04/2026 \nDivulgação da análise dos recursos dos pedidos de \natendimento diferenciado e utilização de nome social 10/04/2026 a partir das 10h \nPublicação oficial dos locais de prova e Convocação para a Prova 15/04/2026 \nAplicação da Prova e Redação \n26/04/2026 às 13h com abertura \ndos portões a partir das 12h e \nfechamento às 12h40 \nDivulgação do Gabarito Oficial 27/04/2026 a partir das 15h \nRecurso referente ao Gabarito Oficia de 28/04 até 29/04/2026 \nDivulgação da análise dos recursos contra o Gabarito Oficial 01/06/2026 a partir das 15h \nPublicação do resultado oficial e da 1ª chamada 01/06/2026 a partir das 15h \nData para os candidatos convocados na 1ª chamada efetivarem a \nmatrícula 02/06 a 08/06/2026 \nPublicação da 2ª chamada 10/06/2026 a partir das 15h \nData para os candidatos convocados na 2ª chamada efetivarem a \nmatrícula 11/06 a 15/06/2026 \nPublicação da 3ª chamada 17/06/2026 a partir das 15h \nData para os candidatos convocados na 3ª chamada efetivarem a \nmatrícula 18/06 e 19/06/2026 \nInício do período letivo (Previsão) 22/06/2026"
+      },
+      {
+        "rank": 7,
+        "score": 0.7531,
+        "chunk_id": "02_portaria_01_2026_normas_c0043",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 11,
+        "page_end": 11,
+        "text": "e de aplicação durante a realização do exame.\nXIV. Se recusar a retirar a máscara (se for o caso) para o procedimento de identificação, conforme\nestabelecido no artigo 11, § 2º, inciso I, deste Edital\nAssinar e/ou se identificar na Folha de Redação.\nObtiver zero (0) no conjunto de questões de Português – Prova objetiva.\nObtiver zero (0) no conjunto de questões de Matemática – Prova objetiva.\nObtiver zero (0) na Redação.\n§ 1º - Detectada a tentativa ou fraude, por meio de vigilância eletrônica ou pelos Fiscais, o candidato\nestará automaticamente desclassificado e sujeito a processo civil/criminal.\n§ 2º - Não serão divulgadas, em hipótese alguma, as notas dos candidatos desclassificados.\n \nArtigo 15 - O Exame referente ao presente Processo Seletivo Vestibular será constituído de duas\npartes a saber:\nUma redação;\nUma prova com 56 (cinquenta e seis) questões, cada uma com 5 (cinco) alternativas (A, B, C, D e\nE), sendo:\na) Matemática – 10 (dez) questões;\nb) Língua Portuguesa – 10 (dez) questões;\nc) Língua Inglesa – 6 (seis) questões;\nd) História – 6 (seis) questões;\ne) Geografia – 6 (seis) questões;\nf) Química – 6 (seis) questões;\ng) Biologia – 6 (seis) questões; e"
+      },
+      {
+        "rank": 8,
+        "score": 0.7521,
+        "chunk_id": "02_portaria_01_2026_normas_c0045",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 12,
+        "page_end": 12,
+        "text": "to de questões de Química.\nf) Conjunto de questões de História.\ng) Conjunto de questões de Geografia.\nh) Conjunto de questões de Inglês.\ni) Prova de Redação.\nj) Candidato de maior idade.\nk) Sorteio.\n \nArtigo 17 - O gabarito oficial da prova será divulgado a partir das 15h do dia 27/04/2026, no site\nvestibular.univesp.br.\n§ 1º - O prazo para a interposição de recursos em face do gabarito da prova objetiva será de dois\ndias úteis, contados da divulgação, ou seja, do dia 28/04/2026 até às 23h59 do dia 29/04/2026. Para\ntanto, os candidatos deverão acessar o site vestibular.univesp.br e seguir as instruções nele\ncontidas.\n§ 2º - O recurso deverá ser elaborado de forma individualizada, ou seja, 01 (um) recurso para cada\nquestão, devidamente fundamentado e a decisão será tomada mediante parecer técnico da Banca\nExaminadora.\n§ 3º - O recurso interposto fora da forma e dos prazos estipulados neste Artigo não será conhecido,\nbem como não será conhecido aquele que não apresentar fundamentação e embasamento, ou\naquele que não atender às instruções constantes do link “Recursos” na página específica do\nProcesso Seletivo."
+      }
+    ],
+    "C03": [
+      {
+        "rank": 1,
+        "score": 0.7792,
+        "chunk_id": "01_manual_candidato_2026_c0020",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 13,
+        "page_end": 14,
+        "text": "2026 \nPublicação da 3ª chamada 17/06/2026 a partir das 15h \nData para os candidatos convocados na 3ª chamada efetivarem a \nmatrícula 18/06 e 19/06/2026 \nInício do período letivo (Previsão) 22/06/2026 \nTodas as datas mencionadas são prováveis, sujeitas a alterações, sendo de inteira responsabilidade do candidato acom - \npanhar os eventos. Caso haja alterações, estas serão para datas posteriores, sendo divulgadas com antecedência.\n\nUNIVESP • Vestibular 2026 14 \n \n \n \nPROCESSO SELETIVO VESTIBULAR 2026 \n \nA Univesp realiza o ingresso em seus cursos superiores por meio do Processo Seletivo Vestibular, um \nprocedimento classificatório que oferece mais de 24 mil (vinte e quatro mil) vagas distribuídas em mais de \n450 (quatrocentos e cinquenta) polos da Univesp neste ano de 2026, conforme o Anexo I deste Manual do \nCandidato e Portaria Univesp PR nº 01/2026. \n \nA realização do Processo Seletivo Vestibular Univesp 2026 é responsabilidade da Univesp, com suporte \ntécnico da Fundação VUNESP, que divulgará com a antecedência necessária datas, locais de realização \nde prova e outras informações pertinentes no site vestibular.univesp.br."
+      },
+      {
+        "rank": 2,
+        "score": 0.7769,
+        "chunk_id": "01_manual_candidato_2026_c0019",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 13,
+        "page_end": 13,
+        "text": "1/04/2026 a partir das 10h \nRecurso referente ao indeferimento do pedido de atendimento \ndiferenciado e utilização de nome social 02/04 e 03/04/2026 \nDivulgação da análise dos recursos dos pedidos de \natendimento diferenciado e utilização de nome social 10/04/2026 a partir das 10h \nPublicação oficial dos locais de prova e Convocação para a Prova 15/04/2026 \nAplicação da Prova e Redação \n26/04/2026 às 13h com abertura \ndos portões a partir das 12h e \nfechamento às 12h40 \nDivulgação do Gabarito Oficial 27/04/2026 a partir das 15h \nRecurso referente ao Gabarito Oficia de 28/04 até 29/04/2026 \nDivulgação da análise dos recursos contra o Gabarito Oficial 01/06/2026 a partir das 15h \nPublicação do resultado oficial e da 1ª chamada 01/06/2026 a partir das 15h \nData para os candidatos convocados na 1ª chamada efetivarem a \nmatrícula 02/06 a 08/06/2026 \nPublicação da 2ª chamada 10/06/2026 a partir das 15h \nData para os candidatos convocados na 2ª chamada efetivarem a \nmatrícula 11/06 a 15/06/2026 \nPublicação da 3ª chamada 17/06/2026 a partir das 15h \nData para os candidatos convocados na 3ª chamada efetivarem a \nmatrícula 18/06 e 19/06/2026 \nInício do período letivo (Previsão) 22/06/2026"
+      },
+      {
+        "rank": 3,
+        "score": 0.7765,
+        "chunk_id": "03_portaria_28_2026_matricula_c0012",
+        "source_file": "03_portaria_28_2026_matricula.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 28/2026 (Normas de Matrícula)",
+        "page_start": 4,
+        "page_end": 5,
+        "text": "ª e\naté a 3ª lista, outras poderão ser afixadas, convocando os classificados, em ordem decrescente\nda classificação geral, seguida pela escolha de polo, EXCLUSIVAMENTE no site\nvestibular.univesp.br.\n \nDOE: Portaria (Seção 1 - Normativo) PR 28/2026 - Normas para o Vestibular Univesp (0108989382) SEI 253.00000279/2025-34 / pg. 4\n\nDatas Evento\n01/06/2026 a partir das 15h Divulgação dos candidatos aprovados na 1ª chamada\nDas 10h de 02/06 às 18h de 08/06/2026 Matrícula da 1ª chamada\n10/06/2026 a partir das 15h Divulgação dos candidatos aprovados na 2ª chamada\nDas 10h de 11/06 às 18h de 15/06/2026 Matrícula - 2ª chamada\n17/06/2026 a partir das 15h Divulgação dos candidatos aprovados na 3ª chamada\nDas 10h de 18/06 às 18h de 19/06/2026 Matrícula - 3ª chamada\n \n§ 6º - Para a 1ª chamada, nos polos que não atingirem a quantidade mínima de vagas para\nmatrícula das eventuais vagas disponíveis em cada eixo e polo, poderão ser convocados\ncandidatos em ordem decrescente da classificação geral, seguida pela escolha de polo.\n \nArtigo 6º - Todas as datas mencionadas no Cronograma são prováveis, sujeitas a alterações,"
+      },
+      {
+        "rank": 4,
+        "score": 0.7731,
+        "chunk_id": "03_portaria_28_2026_matricula_c0011",
+        "source_file": "03_portaria_28_2026_matricula.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 28/2026 (Normas de Matrícula)",
+        "page_start": 4,
+        "page_end": 4,
+        "text": "cada eixo e polo,\nserá em ordem decrescente da classificação geral, seguida pela escolha de polo e será\ndivulgada no site vestibular.univesp.br, no dia 10/06/2026 a partir das 15 horas e a respectiva\nmatrícula deverá ser realizada e finalizada EXCLUSIVAMENTE nos dias 11/06/2026 das 10\nhoras a 15/06/2026 às 18 horas.\n \n§ 3º - A 3ª lista, se houver, para matrícula das eventuais vagas disponíveis em cada eixo e polo,\nserá em ordem decrescente da classificação geral, seguida pela escolha de polo e será\ndivulgada no site vestibular.univesp.br, no dia 17/06/2026 a partir das 15 horas e a respectiva\nmatrícula deverá ser realizada e finalizada EXCLUSIVAMENTE nos dias 18/06/2026 das 10\nhoras a 19/06/2026 às 18 horas.\n \n§ 4º - É de inteira responsabilidade do candidato a verificação das listas de classificação, de\nconvocação e orientações e procedimentos para matrícula, nas datas estipuladas.\n \n§ 5º - Caso as vagas oferecidas não sejam preenchidas pelos candidatos convocados na 1ª e\naté a 3ª lista, outras poderão ser afixadas, convocando os classificados, em ordem decrescente\nda classificação geral, seguida pela escolha de polo, EXCLUSIVAMENTE no site\nvestibular.univesp.br."
+      },
+      {
+        "rank": 5,
+        "score": 0.7705,
+        "chunk_id": "02_portaria_01_2026_normas_c0048",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 13,
+        "page_end": 13,
+        "text": "AMENTE entre os dias 02/06/2026 e 08/06/2026. O processamento desta chamada\nocorrerá em até duas etapas:\nI – Inicialmente, as vagas de cada Polo serão preenchidas pelos candidatos que indicaram aquele\nPolo como 1ª opção, obedecendo à ordem decrescente da Nota Final.\nII – Havendo vagas remanescentes em polo(s) e eixo(s), o sistema recorrerá à Lista de\nClassificação Geral do Polo e Eixo e o candidato mais bem classificado ainda não atendido (no item\nI) terá suas opções verificadas sequencialmente (da 1ª à 5ª opção) até encontrar uma possível vaga\ndisponível.\n \n§ 2º – Da Segunda Chamada: A 2ª lista, se houver, será divulgada no site vestibular.univesp.br no\nd i a 10/06/2026 a partir das 15 horas, e a respectiva matrícula deverá ser realizada\nEXCLUSIVAMENTE nos dias 11/06/2026 a 15/06/2026. O processamento obedecerá à Lista de\nClassificação Geral do Polo e Eixo, verificando-se para cada candidato, do maior para o menor\ndesempenho, a disponibilidade de vaga nos Polos indicados na ordem de sua preferência (1ª a 5ª\nopção).\n \n§ 3º – Da Terceira Chamada: A 3ª lista, se houver, será divulgada no site vestibular.univesp.br no"
+      },
+      {
+        "rank": 6,
+        "score": 0.7696,
+        "chunk_id": "02_portaria_01_2026_normas_c0087",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 39,
+        "page_end": 40,
+        "text": "10h Publicação oficial dos locais de prova e Convocação para a Prova\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 39\n\n26/04/2026\nAplicação da Prova e RedaçãoAbertura dos portões a partir das\n12hFechamento dos portões as 12h40minInício da Prova\nObjetiva e de Redação as 13h\n27/04/2026 a partir das 15h Divulgação do Gabarito Oficial\nDe 28/04 até 29/04/2026 Recurso referente ao Gabarito Oficial\n01/06/2026 a partir das 15h Divulgação da análise dos recursos contra o Gabarito Oficial\n01/06/2026 a partir das 15h Publicação do resultado oficial e da 1a chamada\n02/06 a 08/06/2026 Data para os candidatos convocados na 1ª chamada efetivarem a matrícula\n10/06/2026 a partir das 15h Publicação da 2ª chamada\n11/06 a 15/06/2026 Data para os candidatos convocados na 2ª chamada efetivarem a matrícula\n17/06/2026 a partir das 15h Publicação da 3ª chamada\n18/06 e 19/06/2025 Data para os candidatos convocados na 3ª chamada efetivarem a matrícula\n22/06/2026 Previsão de Início do período letivo\n \nANEXO III - Programa das Provas para o Processo Seletivo Vestibular Univesp\n \nLÍNGUA PORTUGUESA"
+      },
+      {
+        "rank": 7,
+        "score": 0.7661,
+        "chunk_id": "02_portaria_01_2026_normas_c0047",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 12,
+        "page_end": 13,
+        "text": "ionado será responsável pelas\nconsequências advindas de sua omissão.\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 12\n\n§ 10 - Quando da publicação do resultado das provas, serão disponibilizados os espelhos das folhas\ndefinitivas de respostas das provas objetivas, bem como a grade de correção da Redação.\n \nArtigo 18 – A convocação para matrícula dos candidatos classificados para o Processo Seletivo\nVestibular será realizada por Eixo escolhido, via lista elaborada com base na classificação por meio\nda nota final obtida pelos candidatos. O preenchimento das vagas seguirá a ordem de preferência\nindicada pelo candidato (1ª a 5ª opção), conforme as regras e datas estipuladas a seguir:\n \n§ 1º – Da Primeira Chamada: A 1ª lista de convocados será divulgada no site\nvestibular.univesp.br, no dia 01/06/2026 a partir das 15 horas, e a matrícula será realizada\nEXCLUSIVAMENTE entre os dias 02/06/2026 e 08/06/2026. O processamento desta chamada\nocorrerá em até duas etapas:\nI – Inicialmente, as vagas de cada Polo serão preenchidas pelos candidatos que indicaram aquele"
+      },
+      {
+        "rank": 8,
+        "score": 0.7655,
+        "chunk_id": "02_portaria_01_2026_normas_c0049",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 13,
+        "page_end": 13,
+        "text": "empenho, a disponibilidade de vaga nos Polos indicados na ordem de sua preferência (1ª a 5ª\nopção).\n \n§ 3º – Da Terceira Chamada: A 3ª lista, se houver, será divulgada no site vestibular.univesp.br no\nd i a 17/06/2026 a partir das 15 horas, e a respectiva matrícula deverá ser realizada\nEXCLUSIVAMENTE nos dias 18/06/2026 e 19/06/2026. O processamento seguirá os mesmos\ncritérios de classificação estabelecidos para a segunda chamada.\n \n§ 4º – Da convocação única:\nI – O candidato convocado para matrícula em qualquer uma das suas opções de Polo (seja na 1ª,\n2ª ou 3ª chamada) será considerado atendido e automaticamente excluído da lista de espera das\ndemais opções. Não haverá remanejamento de candidato já convocado para uma opção de\nmaior preferência em listas futuras.\nII – O candidato convocado que não efetivar a matrícula no prazo estipulado perderá o direito à\nvaga e será excluído do Processo Seletivo.\n§ 5º – Não serão fornecidas informações a respeito das listas de convocados por telefone, por carta\nou por e-mail.\n§ 6º – Os resultados deste Processo Seletivo Vestibular serão válidos apenas esse processo seletivo\na que se refere."
+      }
+    ],
+    "C04": [
+      {
+        "rank": 1,
+        "score": 0.7903,
+        "chunk_id": "02_portaria_01_2026_normas_c0058",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 15,
+        "page_end": 15,
+        "text": "ota final obtida no exame seletivo, nos\npercentuais abaixo, ao candidato que:\nI. se autodeclarar, preto, pardo ou indígena (PPI) - 3%;\nII. cursou todo o Ensino Médio em Escola Pública no Brasil - 10%;\nIII. atender cumulativamente os incisos I e II - 13%.\n§ 1º - Compreendem-se como PPI, os pretos, pardos e indígenas, assim definidos, quando\nnecessário, por autodeclaração.\n§ 2º - Candidatos a esse Processo Seletivo Vestibular, que não se enquadrem nos Incisos I a III\nacima e os que não declararem essa condição na inscrição, não terão direito ao bônus.\n§ 3º - Entende-se por instituições públicas aquelas criadas e mantidas pelo poder público federal,\nestadual, municipal ou pelo Distrito Federal, nos termos do inciso I, do art. 19, da Lei nº 9.394, de 20\nde dezembro de 1996. A gratuidade do ensino não indica, necessariamente, que a escola seja\npública. Escolas vinculadas a fundações, cooperativas, Sistema S (SESI, SENAI, SESC, SENAC)\netc., embora gratuitas, SÃO CONSIDERADAS PARTICULARES em função de sua dependência\nadministrativa junto ao setor privado, do mesmo modo, bolsas de estudo em Instituições particulares,"
+      },
+      {
+        "rank": 2,
+        "score": 0.783,
+        "chunk_id": "01_manual_candidato_2026_c0044",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 24,
+        "page_end": 26,
+        "text": "constantes dos documentos, sujeitar-se-á o infrator às penalidades previstas na legislação \ncivil e penal e terá cancelada sua matrícula junto à respectiva instituição.” Não será possível abdicar dos \npontos de maneira que estes sejam retirados do cômputo da nota, tampouco haverá possibilidade de \nreclassificação. \n \n \n \nQuem NÃO tem direito à \npontuação acrescida? \n \nCandidato que tenha cursa- \ndo pelo menos uma das sé- \nries do ensino médio ou \npar- te dela em escola \nparticular \n \n \n \n \n \n \n \n \n \n \nUNIVESP • Vestibular 2026 | 24 \n \ntivas, Sistema S \n(SESI, SENAI, SESC, SENAC) etc., embora gratuitas, SÃO CONSIDERADAS \nPARTICULARES em função de sua\n\nANEXOS \nPara mais informações, consulte a \nPortaria Univesp PR nº 01/2026\n\nUNIVESP • Vestibular 2026 26 \n \n \n \n \nANEXO I - POLOS E NÚMERO DE VAGAS \nSugere-se que o candidato consulte no site da Univesp (www.univesp.br/polos) o endereço do polo \nantes de efetuar a sua inscrição. \n \n \nPOLO CIDADE EIXO DE \nCOMPUTAÇÃO \nEIXO DE \nNEGÓCIOS E \nPRODUÇÃO \nEIXO DE \nLICENCIATURA \nVAGAS TOTAL \nADAMANTINA ADAMANTINA 8 8 10 26 \nAGUAI AGUAI 8 8 10 26 \nÁGUAS DE LINDOIA ÁGUAS DE LINDOIA 8 8 10 26 \nAGUDOS AGUDOS 8 8 10 26 \nALAMBARI ALAMBARI 8 8 10 26"
+      },
+      {
+        "rank": 3,
+        "score": 0.7819,
+        "chunk_id": "01_manual_candidato_2026_c0043",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 23,
+        "page_end": 24,
+        "text": "V deste Manual. \n \nQuem tem direito \nà pontuação acrescida? \n \nCandidato tenha cursado \ntodas as séries do ensino \nmédio em escola(s) pública(s) \nbrasileiras, sendo necessária a \ncomprovação dos dados\n\nCaso o candidato que optou pelo Sistema de Pontuação Acrescida pelo item “escolaridade pública” tenha \ncursado pelo menos uma das séries do ensino médio ou parte dela em escola particular, não terá direito à Pontuação \nAcrescida, sendo IMPEDIDO DE REALIZAR SUA MATRÍCULA. \n \nCandidato que, embora atenda aos critérios, já tenha concluído curso de graduação e/ou pós-graduação em \nInstituições de Ensino Superior – IES públicas brasileiras (municipais, estaduais ou federais) com o benefício do \nSistema de Pontuação Acrescida, NÃO PODERÁ se beneficiar novamente dessa vantagem, pois já recebeu \nfinanciamento estatal para inclusão social previsto. \n \nConforme Artigo 6º do Decreto Estadual 49.602/05: “...constatada, a qualquer tempo, a falsidade das \ninforma- ções constantes dos documentos, sujeitar-se-á o infrator às penalidades previstas na legislação \ncivil e penal e terá cancelada sua matrícula junto à respectiva instituição.” Não será possível abdicar dos"
+      },
+      {
+        "rank": 4,
+        "score": 0.7815,
+        "chunk_id": "02_portaria_01_2026_normas_c0059",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 15,
+        "page_end": 16,
+        "text": "AI, SESC, SENAC)\netc., embora gratuitas, SÃO CONSIDERADAS PARTICULARES em função de sua dependência\nadministrativa junto ao setor privado, do mesmo modo, bolsas de estudo em Instituições particulares,\nainda que integrais, não conferem o direito à bonificação pelo item “escolaridade pública”.\n§ 4º - Todo candidato que utilizou o Sistema de Pontuação Acrescida, pelo item “escolaridade\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 15\n\npública”, deverá, obrigatoriamente, apresentar, NO ATO DA MATRÍCULA, histórico escolar OU\ndeclaração escolar, em papel timbrado da unidade de ensino, contendo o detalhamento de todas as\nséries cursadas no ensino médio, com o(s) nome(s) da(s) escola(s) pública(s) e que comprovem que\no candidato concluiu o curso em escola pública em todo território nacional, como por exemplo o\nHistórico Escolar completo do ensino médio regular que conste a conclusão dos alunos em todas as\nséries ou os certificados do ENEM, ENCEEJA, EJA ou CEEJA.\n§ 5º - Em caso de apresentação de declaração escolar, esta deverá ser elaborada conforme modelo\ndisponibilizado no Anexo VI desta Portaria."
+      },
+      {
+        "rank": 5,
+        "score": 0.7758,
+        "chunk_id": "01_manual_candidato_2026_c0042",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 23,
+        "page_end": 23,
+        "text": "a de Pontuação Acrescida pelo item “escolaridade pública” deverá apresentar também \nhistórico escolar OU declaração escolar contendo o detalhamento das séries cursadas e o(s) nome(s) da(s) escola(s), \ncomprovando, assim, ter cursado TODAS as séries do ensino médio em instituições públicas no território nacional \nbrasileiro, como por exemplo o Histórico Escolar completo do ensino médio regular em que conste a conclusão do aluno \nem todas as séries, ou os certificados do ENEM, ENCEEJA, EJA ou CEEJA. Em caso de apresentação de declaração escolar, \nesta deverá ser elaborada conforme modelo disponibilizado no Anexo V deste Manual. \n \nQuem tem direito \nà pontuação acrescida? \n \nCandidato tenha cursado \ntodas as séries do ensino \nmédio em escola(s) pública(s) \nbrasileiras, sendo necessária a \ncomprovação dos dados"
+      },
+      {
+        "rank": 6,
+        "score": 0.7641,
+        "chunk_id": "01_manual_candidato_2026_c0041",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 23,
+        "page_end": 23,
+        "text": "iras de órgãos de registro de categoria (COREN, CREA \netc.) para comprovação da conclusão do ensino médio. \n \nEnsino Médio cursado no exterior (todo ou em parte): deverá ser apresentado um parecer de \nequivalência de estudos da Secretaria Estadual de Educação. Os documentos em língua es- \ntrangeira deverão estar visados pela autoridade consular brasileira no país de origem e acom- \npanhados da respectiva tradução oficial. \n \n \nPONTUAÇÃO ACRESCIDA \n \n \nO Sistema de Pontuação Acrescida implica em acréscimo de pontos à nota final obtida no Processo Sele- \ntivo Vestibular 2026, conforme percentuais calculados na forma do Anexo III deste Manual. Terá acesso \nà bonificação o candidato que: \n \nI. se autodeclarar preto, pardo ou indígena (PPI) - 3%; \nII. cursou todo o Ensino Médio em Escola Pública no Brasil - 10%; \nIII. atender cumulativamente os incisos I e II - 13%. \n \nO candidato que utilizar o Sistema de Pontuação Acrescida pelo item “escolaridade pública” deverá apresentar também \nhistórico escolar OU declaração escolar contendo o detalhamento das séries cursadas e o(s) nome(s) da(s) escola(s),"
+      },
+      {
+        "rank": 7,
+        "score": 0.751,
+        "chunk_id": "02_portaria_01_2026_normas_c0060",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 16,
+        "page_end": 16,
+        "text": "as\nséries ou os certificados do ENEM, ENCEEJA, EJA ou CEEJA.\n§ 5º - Em caso de apresentação de declaração escolar, esta deverá ser elaborada conforme modelo\ndisponibilizado no Anexo VI desta Portaria.\n§ 6º - O candidato que utilizar o Sistema de Pontuação Acrescida, pelo item “escolaridade pública”,\ncaso não comprove ter cursado integralmente o ensino médio em instituições públicas no território\nnacional brasileiro, será impedido de efetivar a matrícula, não sendo possível abdicar do bônus para\nretirada posterior dos pontos do cômputo da nota.\n§ 7º - Constatada, a qualquer tempo, a falsidade das informações constantes dos documentos,\nsujeitar-se-á o infrator às penalidades previstas na legislação civil e penal e terá cancelada sua\nmatrícula junto à respectiva instituição”, não havendo possibilidade de reclassificação, e bem como o\nseu diploma, caso tenha concluído o curso.\n§ 8º - Não poderão se beneficiar do Sistema de Pontuação Acrescida previsto nos incisos II e III os\ncandidatos que tenham realizado o ensino médio, no todo ou em parte, no exterior, ainda que tais\nestudos venham a ser reconhecidos como equivalentes, uma vez que a bonificação por"
+      },
+      {
+        "rank": 8,
+        "score": 0.7392,
+        "chunk_id": "02_portaria_01_2026_normas_c0057",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 15,
+        "page_end": 15,
+        "text": "colaridade pública cursada em instituições públicas no território nacional brasileiro, nos termos do\nEdital.\n§ 10 – O candidato formado em curso técnico deverá apresentar documentação que comprove, de\nforma expressa, a equivalência ao ensino médio e/ou a conclusão do nível médio, quando o\ncertificado/diploma técnico não evidenciar de modo inequívoco essa condição, podendo ser exigida\ndocumentação complementar.\n§ 11 – Não serão aceitos documentos de responsáveis para substituir os documentos dos\ncandidatos, como, por exemplo, CPF do pai ou da mãe.\n§ 12 – Conforme Lei nº 12.089, de 11 de novembro de 2009, é proibida a matrícula simultânea em\nmais de um curso de graduação em instituições públicas de ensino.\n§ 13 – O candidato deverá dar ciência das regras da Univesp, em termo a ser assinado no ato da\nmatrícula.\n \nArtigo 20 - O presente Processo Seletivo Vestibular oferece Sistema de Pontuação Acrescida\n(bonificações), implicando em acréscimo de pontos à nota final obtida no exame seletivo, nos\npercentuais abaixo, ao candidato que:\nI. se autodeclarar, preto, pardo ou indígena (PPI) - 3%;\nII. cursou todo o Ensino Médio em Escola Pública no Brasil - 10%;"
+      }
+    ],
+    "C05": [
+      {
+        "rank": 1,
+        "score": 0.7992,
+        "chunk_id": "02_portaria_01_2026_normas_c0025",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 6,
+        "page_end": 7,
+        "text": "com\nassinatura de duas testemunhas, com RG e endereço.\n§ 5º - A Fundação VUNESP analisará a documentação enviada e divulgará o resultado da redução\naté o dia 25/02/2026 no site vestibular.univesp.br.\n§ 6º - Os candidatos que obtiverem redução parcial da taxa deverão acessar a área do candidato, no\nsite vestibular.univesp.br e imprimir o boleto bancário com a taxa de inscrição reduzida e efetuar o\npagamento até o dia 12/03/2026.\n§ 7º - No caso de indeferimento da solicitação de redução, o candidato poderá interpor recurso no\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 6\n\nsite vestibular.univesp.br, dias 26/02 e 27/02/2026, sendo o resultado dos recursos divulgado no\nmesmo endereço eletrônico na data prevista de 06/03/2026.\n§ 8º - Após análise recursal, no caso de indeferimento da solicitação de redução, os candidatos\ndeverão acessar a área do candidato, no site vestibular.univesp.br e imprimir o boleto bancário e\nefetuar o pagamento, no valor integral de R$ 47,50 (quarenta e sete reais e cinquenta centavos), até\no dia 12/03/2026."
+      },
+      {
+        "rank": 2,
+        "score": 0.7854,
+        "chunk_id": "01_manual_candidato_2026_c0027",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 16,
+        "page_end": 16,
+        "text": "nscrição \naté as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de \n12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia \n12/03/2026. \n \nTAXA DE INSCRIÇÃO REDUZIDA \n \nSerá concedida redução de 50% do valor da taxa de inscrição, em conformidade com a Lei Estadual nº 12.782, \nde 20 de dezembro de 2007, para candidatos que preencham, CUMULATIVAMENTE, os seguintes requisitos: \n \n• Estejam regularmente matriculados no ensino médio ou equivalente, no 3º Semestre da Educação de \nJovens e Adultos (EJA), em curso pré-vestibular ou em curso superior, em nível de graduação ou pós-\ngraduação; \n \n• Recebam remuneração mensal inferior a 2 (dois) salários-mínimos ou estejam desempregados. Será \nconsiderado desempregado o candidato que, tendo estado empregado, estiver sem trabalho no mo- \nmento e no período de até 12 meses anteriores à data da solicitação da redução da taxa. \n \nConfira o cronograma para realizar a solicitação. \n \nISENÇÃO DA TAXA DE INSCRIÇÃO \n \nSerá concedido o benefício da isenção do pagamento da taxa de inscrição nos casos previstos nos De-"
+      },
+      {
+        "rank": 3,
+        "score": 0.7695,
+        "chunk_id": "01_manual_candidato_2026_c0028",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 16,
+        "page_end": 17,
+        "text": "ão da taxa. \n \nConfira o cronograma para realizar a solicitação. \n \nISENÇÃO DA TAXA DE INSCRIÇÃO \n \nSerá concedido o benefício da isenção do pagamento da taxa de inscrição nos casos previstos nos De- \ncretos Federais nº 6.593 de 02 de outubro de 2008 e 6.135 de 26 de junho de 2007 aos candidatos cadas- \ntrados no CadÚnico gerido pelo Ministério do Desenvolvimento Social e Combate à Fome para \nProgramas Sociais e considerados de família de baixa de renda. As informações prestadas no \nrequerimento de isenção serão de inteira responsabilidade do candidato, respondendo civil e \ncriminalmente pelo teor das afirmativas. Confira o cronograma para realizar a solicitação.\n\nUNIVESP • Vestibular 2026 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nNOME SOCIAL \n \nO candidato transexual, travesti ou não-binário que desejar ser tratado pelo nome social (nome pelo \nqual prefere ser chamado/se identifica e é socialmente reconhecido), deverá, no ato da inscrição: \n \n• Informar o nome social completo (nome e sobrenome); \n• Encaminhar até as 20h de 12/03/2026, por meio digital (upload), o requerimento da utilização do \nnome social, emitido quando do preenchimento da ficha de inscrição, juntamente com a cópia do"
+      },
+      {
+        "rank": 4,
+        "score": 0.7634,
+        "chunk_id": "02_portaria_01_2026_normas_c0024",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 6,
+        "page_end": 6,
+        "text": "ações:\nI. Empregado: cópia de contracheque de algum mês do ano de 2026.\nII. Aposentado e pensionista: cópia do comprovante mensal de recebimento de aposentadoria ou\npensão de algum mês do ano de 2026.\na) Caso o pensionista esteja empregado, este deverá apresentar cópia do contracheque de algum\nmês do ano de 2026, juntamente com o comprovante mensal de recebimento de pensão.\nb) Se o pensionista estiver desempregado, deverá apresentar também a declaração de\ndesempregado, juntamente com o comprovante mensal de recebimento de pensão.\nIII. Desempregado: folhas de rosto da carteira profissional (folha onde consta a foto e a folha onde\nconsta a qualificação civil) e a folha da carteira profissional onde está registrado o último contrato de\ntrabalho com a devida baixa/saída/dispensa ou declaração de desempregado.\nIV. Trabalhador autônomo ou informal ou eventual: declaração especificando a renda mensal, com\nassinatura de duas testemunhas, com RG e endereço.\n§ 5º - A Fundação VUNESP analisará a documentação enviada e divulgará o resultado da redução\naté o dia 25/02/2026 no site vestibular.univesp.br."
+      },
+      {
+        "rank": 5,
+        "score": 0.763,
+        "chunk_id": "02_portaria_01_2026_normas_c0028",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 7,
+        "page_end": 7,
+        "text": "da análise dos requerimentos de isenção do pagamento da\ninscrição.\n§ 5º - O candidato que tiver seu requerimento de isenção de pagamento do valor da inscrição\ndeferido estará automaticamente inscrito.\n§ 6º - No caso de indeferimento da isenção do pagamento da inscrição, o candidato poderá interpor\nrecurso no site vestibular.univesp.br, dias 26/02 e 27/02/2026, sendo o resultado dos recursos\ndivulgado no mesmo endereço eletrônico na data prevista de 06/03/2026.\n§ 7º - Após análise recursal, no caso de indeferimento da isenção do pagamento da inscrição, os\ncandidatos deverão acessar a área do candidato, no site vestibular.univesp.br , imprimir o boleto\nbancário e efetuar o pagamento da taxa de inscrição, no valor integral de R$ 47,50 (quarenta e sete\nreais e cinquenta centavos), até o dia 12/03/2026.\n \n \nArtigo 10 - Candidatos com deficiência ou com mobilidade reduzida, que necessitarem de\natendimento específico e especializado deverão, além de se inscrever pela internet e declarar a sua\nnecessidade na ficha de inscrição, encaminhar à Fundação VUNESP, via upload, conforme previsto\nno §5º e seus incisos, estritamente no período das inscrições, laudo emitido por especialista,"
+      },
+      {
+        "rank": 6,
+        "score": 0.7623,
+        "chunk_id": "02_portaria_01_2026_normas_c0021",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 5,
+        "page_end": 6,
+        "text": "tida ao candidato a alteração dos campos de inscrição após efetivação da inscrição, até a data\nfinal do período.\n§ 23 – O candidato que tiver mais de uma inscrição paga e/ou deferida na solicitação de\nisenção/redução, terá somente a última inscrição validada, sendo as demais canceladas.\n \nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 5\n\nArtigo 8º - Será concedida redução de 50% do valor da taxa de inscrição, em conformidade com a\nLei Estadual nº 12.782, de 20 de dezembro de 2007, para candidatos que preencham,\nCUMULATIVAMENTE, os seguintes requisitos:\nI. Estejam regularmente matriculados no ensino médio ou equivalente, ou no 3º Semestre da\nEducação de Jovens e Adultos (EJA), ou em curso pré-vestibular ou em curso superior, em nível de\ngraduação ou pós-graduação;\nII. Recebam remuneração mensal inferior a 2 (dois) salários-mínimos ou estejam desempregados.\nSerá considerado desempregado o candidato que, tendo estado empregado, estiver sem trabalho no\nmomento e no período de até 12 meses anteriores à data da solicitação da redução da taxa."
+      },
+      {
+        "rank": 7,
+        "score": 0.7575,
+        "chunk_id": "02_portaria_01_2026_normas_c0022",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 6,
+        "page_end": 6,
+        "text": "desempregados.\nSerá considerado desempregado o candidato que, tendo estado empregado, estiver sem trabalho no\nmomento e no período de até 12 meses anteriores à data da solicitação da redução da taxa.\n§ 1º - O candidato que desejar solicitar o referido direito deverá acessar, no período das 10 horas de\n02/02/2026 às 23h59 de 06/02/2026, o link próprio do Processo Seletivo Vestibular, no endereço\neletrônico vestibular.univesp.br. No formulário de inscrição optar pela opção “Redução de Taxa” ao\nresponder à pergunta sobre a opção de pagamento da taxa de inscrição e preencher com os dados\nali solicitados.\n§ 2º - Após os procedimentos previstos no Artigo 8º, ao invés da impressão do boleto para\npagamento, o candidato que pretende obter redução de taxa deverá, até às 23h59 de 06/02/2026,\nacessar novamente a Área do Candidato, selecionar o link “Envio de Documentos” e realizar o envio\ndos documentos que comprovem o atendimento ao disposto nos incisos deste artigo, por meio digital\n(upload), atentando para o que segue:\nI. Os documentos selecionados para envio deverão ser digitalizados com tamanho de até 2MB e em\numa das seguintes extensões: “pdf” ou “png” ou “jpg” ou “jpeg”."
+      },
+      {
+        "rank": 8,
+        "score": 0.7455,
+        "chunk_id": "02_portaria_01_2026_normas_c0027",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 7,
+        "page_end": 7,
+        "text": "os da\nfamília e renda familiar per capita a divisão da renda familiar pelo total de pessoas da família;\nIII. A comprovação se dará pelo CadÚnico gerido pelo Ministério do Desenvolvimento e Assistência\nSocial, Família e Combate à Fome.\n§ 2º - O candidato que desejar solicitar o referido direito deverá acessar, no período das 10h do dia\n02/02/2026 até as 23h59 do dia 06/02/2026, o link próprio do Processo Seletivo Vestibular, no\nendereço eletrônico vestibular.univesp.br, no formulário de inscrição escolher a opção “Isenção” ao\nresponder à pergunta sobre a opção de pagamento da taxa de inscrição e indicar o Número de\nIdentificação Social - NIS, atribuído pelo CadÚnico.\n§ 3º - As informações prestadas no requerimento de isenção serão de inteira responsabilidade do\ncandidato, respondendo civil e criminalmente pelo teor das afirmativas.\n§ 4 º - A partir de 25/02/2026 o candidato deverá verificar no endereço eletrônico\nvestibular.univesp.br o resultado da análise dos requerimentos de isenção do pagamento da\ninscrição.\n§ 5º - O candidato que tiver seu requerimento de isenção de pagamento do valor da inscrição\ndeferido estará automaticamente inscrito."
+      }
+    ],
+    "C06": [
+      {
+        "rank": 1,
+        "score": 0.7374,
+        "chunk_id": "01_manual_candidato_2026_c0003",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 3,
+        "page_end": 3,
+        "text": "Atualmente, o atendimento presencial aos alunos se dá em polos localizados em todas as re- \ngiões do estado e nos quais os estudantes se reúnem e realizam, principalmente, as atividades \navaliativas. \nNo Vestibular de 2026, a UNIVESP oferece mais de 24 mil (vinte e quatro mil) vagas distribuídas \nem mais de 450 polos de apoio, com três possibilidades de entrada: Eixo de Licenciatura \n(Licenciatura em Letras, Licenciatura em Matemática e Licenciatura em Pedagogia), Eixo de \nComputação (Bacharel em Tecnologia da Informação, Bacharel em Ciência de Dados, Bacharel \nem Inteligência Artificial e Bacharel em Engenharia de Computação) e Eixo de Negócios e \nProdução (Tecnologia em Processos Gerenciais, Bacharel em Administração e Bacharel em \nEngenharia de Produção). \n \nPara ler a Portaria Univesp PR nº 01/2026 completa, clique aqui."
+      },
+      {
+        "rank": 2,
+        "score": 0.7232,
+        "chunk_id": "02_portaria_01_2026_normas_c0082",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 35,
+        "page_end": 36,
+        "text": "o 21 21 25 67\nSAO PAULO -\nPINHEIRINHO Sao Paulo 25 25 30 80\nSAO PAULO -\nQUINTA DO SOL Sao Paulo 25 25 30 80\nSAO PAULO - ROSA\nDA CHINA Sao Paulo 25 25 30 80\nSAO PAULO - SAO\nMATEUS Sao Paulo 25 25 30 80\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 35\n\nSAO PAULO - SÃO\nMIGUEL Sao Paulo 30 30 30 90\nSAO PAULO - SAO\nPEDRO Sao Paulo 25 25 30 80\nSAO PAULO - SAO\nRAFAEL Sao Paulo 25 25 30 80\nSAO PAULO -\nSAPOPEMBA Sao Paulo 25 25 30 80\nSAO PAULO -\nTIQUATIRA Sao Paulo 29 29 35 93\nSAO PAULO -\nTREMEMBÉ Sao Paulo 30 30 30 90\nSAO PAULO - TRES\nLAGOS Sao Paulo 25 25 30 80\nSAO PAULO - TRES\nPONTES Sao Paulo 25 25 30 80\nSAO PAULO -\nUIRAPURU Sao Paulo 25 25 30 80\nSAO PAULO - VILA\nALPINA Sao Paulo 30 30 30 90\nSAO PAULO - VILA\nATLANTICA Sao Paulo 25 25 30 80\nSAO PAULO - VILA\nCURUCA Sao Paulo 25 25 30 80\nSAO PAULO - VILA\nDO SOL Sao Paulo 25 25 30 80\nSAO PAULO - VILA\nRUBI Sao Paulo 25 25 30 80\nSAO PEDRO Sao Pedro 8 8 10 26\nSAO PEDRO DO\nTURVO\nSao Pedro Do\nTurvo 8 8 10 26\nSAO ROQUE Sao Roque 25 25 30 80\nSAO SEBASTIAO Sao Sebastiao 25 25 30 80"
+      },
+      {
+        "rank": 3,
+        "score": 0.7216,
+        "chunk_id": "01_manual_candidato_2026_c0057",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 34,
+        "page_end": 35,
+        "text": "PINHAL SANTO ANTÔNIO DO PINHAL 8 8 10 26 \nSANTO EXPEDITO SANTO EXPEDITO 8 8 10 26 \nSANTÓPOLIS DO AGUAPEÍ SANTÓPOLIS DO AGUAPEÍ 8 8 10 26 \nSANTOS SANTOS 42 42 50 134 \nSANTOS – EMBARÉ SANTOS 8 8 10 26 \nSANTOS - MORRO SÃO BENTO SANTOS 17 17 20 54\n\nUNIVESP • Vestibular 2026 35 \n \n \nSANTOS - SAMBÓDROMO SANTOS 42 42 50 134 \nSANTOS - SÃO MANOEL SANTOS 8 8 10 26 \nSÃO BERNARDO DO CAMPO SÃO BERNARDO DO CAMPO 42 42 50 134 \nSÃO CAETANO DO SUL SÃO CAETANO DO SUL 21 21 27 69 \nSÃO CARLOS SÃO CARLOS 34 34 40 108 \nSÃO JOÃO DA BOA VISTA SÃO JOÃO DA BOA VISTA 25 25 30 80 \nSÃO JOSÉ DO BARREIRO SÃO JOSÉ DO BARREIRO 8 8 10 26 \nSÃO JOSÉ DO RIO PARDO SÃO JOSÉ DO RIO PARDO 17 17 20 54 \nSÃO JOSÉ DO RIO PRETO SÃO JOSÉ DO RIO PRETO 42 42 50 134 \nSÃO JOSÉ DOS CAMPOS SÃO JOSÉ DOS CAMPOS 42 42 50 134 \nSÃO JOSÉ DOS CAMPOS - \nPARQUE DE INOVAÇÃO \nTECNOLÓGICA (ANTIGO \nPARQUE TECNOLÓGICO) \nSÃO JOSÉ DOS CAMPOS 42 42 50 134 \nSÃO JOSÉ DOS CAMPOS - SÃO \nFRANCISCO XAVIER \nSÁO JOSÉ DOS CAMPOS 8 8 10 26 \nSÃO LOURENÇO DA SERRA SÃO LOURENÇO DA SERRA 8 8 10 26 \nSÃO LUIZ DO PARAITINGA SÃO LUIS DO PARAITINGA 8 8 10 26 \nSÃO MIGUEL ARCANJO SÃO MIGUEL ARCANJO 8 8 10 26 \nSÃO PAULO - ÁGUA AZUL SÃO PAULO 25 25 30 80"
+      },
+      {
+        "rank": 4,
+        "score": 0.7203,
+        "chunk_id": "01_manual_candidato_2026_c0046",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 26,
+        "page_end": 27,
+        "text": "AS ARARAS 34 34 40 108 \nAREALVA AREALVA 8 8 10 26 \nAREIAS AREIAS 8 8 10 26 \nAREIÓPOLIS AREIÓPOLIS 8 8 10 26 \nARTUR NOGUEIRA ARTUR NOGUEIRA 17 17 20 54 \nARUJÁ ARUJÁ 25 25 30 80 \nASSIS ASSIS 21 21 25 67\n\nUNIVESP • Vestibular 2026 27 \n \n \n \n \n \nATIBAIA ATIBAIA 42 42 50 134 \nAVARÉ AVARÉ 25 25 30 80 \nBÁLSAMO BÁLSAMO 8 8 10 26 \nBANANAL BANANAL 8 8 10 26 \nBARÃO DE ANTONINA BARÃO DE ANTONINA 8 8 10 26 \nBARBOSA BARBOSA 8 8 10 26 \nBARIRI BARIRI 8 8 10 26 \nBARRA BONITA BARRA BONITA 8 8 10 26 \nBARRETOS BARRETOS 34 34 40 108 \nBARRINHA BARRINHA 8 8 10 26 \nBASTOS BASTOS 8 8 10 26 \nBAURU BAURU 17 17 20 54 \nBERNARDINO DE CAMPOS BERNARDINO DE CAMPOS 8 8 10 26 \nBERTIOGA BERTIOGA 17 17 20 54 \nBOA ESPERANÇA DO SUL BOA ESPERANÇA DO SUL 8 8 10 26 \nBOCAINA BOCAINA 8 8 10 26 \nBOFETE BOFETE 8 8 10 26 \nBOITUVA BOITUVA 8 8 10 26 \nBOM JESUS DOS PERDÕES BOM JESUS DOS PERDÕES 8 8 10 26 \nBORBOREMA BORBOREMA 8 8 10 26 \nBOTUCATU BOTUCATU 42 42 50 134 \nBRAGANÇA PAULISTA BRAGANÇA PAULISTA 34 34 40 108 \nBRAÚNA BRAÚNA 8 8 10 26 \nBRODOWSKI BRODOWSKI 8 8 10 26 \nBROTAS BROTAS 8 8 10 26 \nBURI BURI 8 8 10 26 \nCABREÚVA CABREÚVA 12 12 15 39 \nCAÇAPAVA CAÇAPAVA 29 29 35 93 \nCACHOEIRA PAULISTA CACHOEIRA PAULISTA 8 8 10 26"
+      },
+      {
+        "rank": 5,
+        "score": 0.7201,
+        "chunk_id": "02_portaria_01_2026_normas_c0063",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 16,
+        "page_end": 17,
+        "text": "r na data de sua publicação.\n \nSão Paulo, 30 de janeiro de 2026.\n \n \nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 16\n\nMarcos Augusto Francisco Borges\nPresidente\n \n \n-------------------------------------------------------------------------------------------------------------------------------------------------------\n------------------------------\n \n \nANEXO I - Polos e número de vagas\n \n \nPolo Cidade Eixo de Computação\nEixo de\nNegócios\ne\nProdução\nEixo de\nLicenciatura\nVagas\nTotal\nADAMANTINA Adamantina 8 8 10 26\nAGUAI Aguai 8 8 10 26\nÁGUAS DE LINDOIA Águas de Lindoia 8 8 10 26\nAGUDOS Agudos 8 8 10 26\nALAMBARI Alambari 8 8 10 26\nALTINOPOLIS Altinopolis 8 8 10 26\nALUMINIO Aluminio 8 8 10 26\nALVARES\nMACHADO\nAlvares\nMachado 8 8 10 26\nALVINLANDIA Alvinlandia 8 8 10 26\nAMERICANA Americana 42 42 50 134\nAMERICO\nBRASILIENSE\nAmerico\nBrasiliense 8 8 10 26\nAMPARO Amparo 21 21 25 67\nANALANDIA Analandia 8 8 10 26\nANDRADINA Andradina 17 17 20 54\nANHEMBI Anhembi 8 8 10 26\nAPARECIDA Aparecida 8 8 10 26"
+      },
+      {
+        "rank": 6,
+        "score": 0.7197,
+        "chunk_id": "02_portaria_01_2026_normas_c0076",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 29,
+        "page_end": 30,
+        "text": "RIBEIRA Ribeira 8 8 10 26\nRIBEIRAO BONITO Ribeirao Bonito 8 8 10 26\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 29\n\nRIBEIRAO\nCORRENTE\nRibeirao\nCorrente 8 8 10 26\nRIBEIRAO PRETO Ribeirao Preto 17 17 20 54\nRINCAO Rincao 8 8 10 26\nRINOPOLIS Rinopolis 8 8 10 26\nRIO CLARO Rio Claro 8 8 10 26\nRIO DAS PEDRAS Rio Das Pedras 8 8 10 26\nRIOLANDIA Riolandia 8 8 10 26\nROSANA Rosana 8 8 10 26\nSALES Sales 8 8 10 26\nSALESOPOLIS Salesopolis 8 8 10 26\nSALTINHO Saltinho 8 8 10 26\nSALTO Salto 25 25 30 80\nSALTO DE\nPIRAPORA\nSalto De\nPirapora 12 12 15 39\nSANDOVALINA Sandovalina 8 8 10 26\nSANTA ADELIA Santa Adelia 8 8 10 26\nSANTA BARBARA\nDOESTE\nSanta Barbara\nD'Oeste 12 12 20 44\nSANTA BRANCA Santa Branca 8 8 10 26\nSANTA CRUZ DA\nCONCEICAO\nSanta Cruz Da\nConceicao 8 8 10 26\nSANTA CRUZ DA\nESPERANCA\nSanta Cruz Da\nEsperanca 8 8 10 26\nSANTA CRUZ DAS\nPALMEIRAS\nSanta Cruz Das\nPalmeiras 8 8 10 26\nSANTA CRUZ DO\nRIO PARDO\nSanta Cruz Do\nRio Pardo 12 12 15 39\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 30"
+      },
+      {
+        "rank": 7,
+        "score": 0.7189,
+        "chunk_id": "02_portaria_01_2026_normas_c0078",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 31,
+        "page_end": 32,
+        "text": "MBARE Santos 8 8 10 26\nSANTOS - MORRO\nSÃO BENTO Santos 17 17 20 54\nSANTOS -\nSAMBODROMO Santos 42 42 50 134\nSANTOS - SAO\nMANOEL Santos 8 8 10 26\nSAO BERNARDO DO\nCAMPO\nSao Bernardo\nDo Campo 42 42 50 134\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 31\n\nSAO CAETANO DO\nSUL\nSao Caetano Do\nSul 21 21 27 69\nSAO CARLOS Sao Carlos 34 34 40 108\nSAO JOAO DA BOA\nVISTA\nSao Joao Da\nBoa Vista 25 25 30 80\nSAO JOSE DO\nBARREIRO\nSao Jose Do\nBarreiro 8 8 10 26\nSAO JOSE DO RIO\nPARDO\nSao Jose Do\nRio Pardo 17 17 20 54\nSAO JOSE DO RIO\nPRETO\nSao Jose Do\nRio Preto\n42 42 50 134\nSAO JOSE DOS\nCAMPOS\nSao Jose Dos\nCampos 42 42 50 134\nSAO JOSE DOS\nCAMPOS - PARQUE\nDE INOVACAO\nTECNOLOGICA\n(ANTIGO PARQUE\nTECNOLOGICO)\nSao Jose Dos\nCampos 42 42 50 134\nSAO JOSE DOS\nCAMPOS - SAO\nFRANCISCO XAVIER\nSao Jose Dos\nCampos (Distrito\nde São\nFrancisco\nXavier)\n8 8 10 26\nSAO LOURENCO DA\nSERRA\nSao Lourenco\nDa Serra 8 8 10 26\nSAO LUIZ DO\nPARAITINGA\nSao Luis Do\nParaitinga 8 8 10 26\nSAO MIGUEL\nARCANJO\nSao Miguel\nArcanjo 8 8 10 26\nSAO PAULO - AGUA\nAZUL Sao Paulo 25 25 30 80\nSAO PAULO - ALTO\nALEGRE Sao Paulo 25 25 30 80\nSAO PAULO -"
+      },
+      {
+        "rank": 8,
+        "score": 0.7184,
+        "chunk_id": "01_manual_candidato_2026_c0062",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 37,
+        "page_end": 38,
+        "text": "E 17 17 20 54 \nSARAPUÍ SARAPUÍ 8 8 10 26 \nSEBASTIANÓPOLIS DO SUL SEBASTIANÓPOLIS DO SUL 8 8 10 26 \nSERRA NEGRA SERRA NEGRA 8 8 10 26 \nSERRANA SERRANA 12 12 15 39 \nSERTÃOZINHO SERTÃOZINHO 34 34 40 108 \nSETE BARRAS SETE BARRAS 8 8 10 26 \nSEVERINIA SEVERINIA 8 8 10 26 \nSOCORRO SOCORRO 12 12 15 39 \nSOROCABA SOROCABA 42 42 50 134 \nSUD MENNUCCI SUD MENNUCCI 8 8 10 26 \nSUMARÉ SUMARÉ 42 42 50 134 \nSUZANÁPOLIS SUZANÁPOLIS 8 8 10 26 \nSUZANO SUZANO 2 2 10 14 \nTABATINGA TABATINGA 8 8 10 26 \nTACIBA TACIBA 8 8 10 26 \nTAMBAÚ TAMBAÚ 8 8 10 26 \nTAPIRATIBA TAPIRATIBA 8 8 10 26 \nTAQUARAL TAQUARAL 8 8 10 26 \nTAQUARITINGA TAQUARITINGA 17 17 20 54 \nTAQUARITUBA TAQUARITUBA 8 8 10 26 \nTAQUARIVAÍ TAQUARIVAÍ 8 8 10 26\n\nUNIVESP • Vestibular 2026 38 \n \n \nTARABAI TARABAI 8 8 10 26 \nTARUMÃ TARUMÃ 8 8 10 26 \nTATUÍ TATUÍ 34 34 40 108 \nTAUBATÉ TAUBATÉ 25 25 30 80 \nTEODORO SAMPAIO TEODORO SAMPAIO 8 8 10 26 \nTIETÊ TIETÊ 12 12 15 39 \nTORRINHA TORRINHA 8 8 10 26 \nTREMEMBÉ TREMEMBÉ 12 12 15 39 \nTUPÃ TUPÃ 17 17 20 54 \nUBATUBA UBATUBA 25 25 30 80 \nURU URU 8 8 10 26 \nURUPÊS URUPÊS 8 8 10 26 \nVALINHOS VALINHOS 34 34 40 108 \nVALPARAÍSO VALPARAÍSO 8 8 10 26 \nVARGEM GRANDE DO SUL VARGEM GRANDE DO SUL 12 12 15 39"
+      }
+    ],
+    "C07": [
+      {
+        "rank": 1,
+        "score": 0.7233,
+        "chunk_id": "02_portaria_01_2026_normas_c0022",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 6,
+        "page_end": 6,
+        "text": "desempregados.\nSerá considerado desempregado o candidato que, tendo estado empregado, estiver sem trabalho no\nmomento e no período de até 12 meses anteriores à data da solicitação da redução da taxa.\n§ 1º - O candidato que desejar solicitar o referido direito deverá acessar, no período das 10 horas de\n02/02/2026 às 23h59 de 06/02/2026, o link próprio do Processo Seletivo Vestibular, no endereço\neletrônico vestibular.univesp.br. No formulário de inscrição optar pela opção “Redução de Taxa” ao\nresponder à pergunta sobre a opção de pagamento da taxa de inscrição e preencher com os dados\nali solicitados.\n§ 2º - Após os procedimentos previstos no Artigo 8º, ao invés da impressão do boleto para\npagamento, o candidato que pretende obter redução de taxa deverá, até às 23h59 de 06/02/2026,\nacessar novamente a Área do Candidato, selecionar o link “Envio de Documentos” e realizar o envio\ndos documentos que comprovem o atendimento ao disposto nos incisos deste artigo, por meio digital\n(upload), atentando para o que segue:\nI. Os documentos selecionados para envio deverão ser digitalizados com tamanho de até 2MB e em\numa das seguintes extensões: “pdf” ou “png” ou “jpg” ou “jpeg”."
+      },
+      {
+        "rank": 2,
+        "score": 0.7061,
+        "chunk_id": "01_manual_candidato_2026_c0027",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 16,
+        "page_end": 16,
+        "text": "nscrição \naté as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de \n12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia \n12/03/2026. \n \nTAXA DE INSCRIÇÃO REDUZIDA \n \nSerá concedida redução de 50% do valor da taxa de inscrição, em conformidade com a Lei Estadual nº 12.782, \nde 20 de dezembro de 2007, para candidatos que preencham, CUMULATIVAMENTE, os seguintes requisitos: \n \n• Estejam regularmente matriculados no ensino médio ou equivalente, no 3º Semestre da Educação de \nJovens e Adultos (EJA), em curso pré-vestibular ou em curso superior, em nível de graduação ou pós-\ngraduação; \n \n• Recebam remuneração mensal inferior a 2 (dois) salários-mínimos ou estejam desempregados. Será \nconsiderado desempregado o candidato que, tendo estado empregado, estiver sem trabalho no mo- \nmento e no período de até 12 meses anteriores à data da solicitação da redução da taxa. \n \nConfira o cronograma para realizar a solicitação. \n \nISENÇÃO DA TAXA DE INSCRIÇÃO \n \nSerá concedido o benefício da isenção do pagamento da taxa de inscrição nos casos previstos nos De-"
+      },
+      {
+        "rank": 3,
+        "score": 0.7048,
+        "chunk_id": "02_portaria_01_2026_normas_c0025",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 6,
+        "page_end": 7,
+        "text": "com\nassinatura de duas testemunhas, com RG e endereço.\n§ 5º - A Fundação VUNESP analisará a documentação enviada e divulgará o resultado da redução\naté o dia 25/02/2026 no site vestibular.univesp.br.\n§ 6º - Os candidatos que obtiverem redução parcial da taxa deverão acessar a área do candidato, no\nsite vestibular.univesp.br e imprimir o boleto bancário com a taxa de inscrição reduzida e efetuar o\npagamento até o dia 12/03/2026.\n§ 7º - No caso de indeferimento da solicitação de redução, o candidato poderá interpor recurso no\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 6\n\nsite vestibular.univesp.br, dias 26/02 e 27/02/2026, sendo o resultado dos recursos divulgado no\nmesmo endereço eletrônico na data prevista de 06/03/2026.\n§ 8º - Após análise recursal, no caso de indeferimento da solicitação de redução, os candidatos\ndeverão acessar a área do candidato, no site vestibular.univesp.br e imprimir o boleto bancário e\nefetuar o pagamento, no valor integral de R$ 47,50 (quarenta e sete reais e cinquenta centavos), até\no dia 12/03/2026."
+      },
+      {
+        "rank": 4,
+        "score": 0.6978,
+        "chunk_id": "02_portaria_01_2026_normas_c0023",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 6,
+        "page_end": 6,
+        "text": "tal\n(upload), atentando para o que segue:\nI. Os documentos selecionados para envio deverão ser digitalizados com tamanho de até 2MB e em\numa das seguintes extensões: “pdf” ou “png” ou “jpg” ou “jpeg”.\nII. Não serão avaliados os documentos ilegíveis e/ou com rasuras ou proveniente de arquivo\ncorrompido.\nIII. Não serão considerados os documentos enviados pelos correios, por e-mail ou por quaisquer\noutras formas não especificadas.\n§ 3º - Para comprovação do disposto no Inciso I do presente artigo, o candidato deverá apresentar\ncertidão ou declaração expedida pela Instituição de ensino, em papel timbrado, assinada e com o\ncarimbo do responsável pela Instituição, comprovando ser estudante regularmente matriculado no\nensino médio ou equivalente, ou no 3º Semestre da Educação de Jovens e Adultos (EJA), ou em\ncurso pré-vestibular ou em curso superior, em nível de graduação ou pós-graduação.\n§ 4º - Para comprovação de rendimento, o candidato deverá estar em uma das seguintes situações:\nI. Empregado: cópia de contracheque de algum mês do ano de 2026.\nII. Aposentado e pensionista: cópia do comprovante mensal de recebimento de aposentadoria ou\npensão de algum mês do ano de 2026."
+      },
+      {
+        "rank": 5,
+        "score": 0.6972,
+        "chunk_id": "01_manual_candidato_2026_c0028",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 16,
+        "page_end": 17,
+        "text": "ão da taxa. \n \nConfira o cronograma para realizar a solicitação. \n \nISENÇÃO DA TAXA DE INSCRIÇÃO \n \nSerá concedido o benefício da isenção do pagamento da taxa de inscrição nos casos previstos nos De- \ncretos Federais nº 6.593 de 02 de outubro de 2008 e 6.135 de 26 de junho de 2007 aos candidatos cadas- \ntrados no CadÚnico gerido pelo Ministério do Desenvolvimento Social e Combate à Fome para \nProgramas Sociais e considerados de família de baixa de renda. As informações prestadas no \nrequerimento de isenção serão de inteira responsabilidade do candidato, respondendo civil e \ncriminalmente pelo teor das afirmativas. Confira o cronograma para realizar a solicitação.\n\nUNIVESP • Vestibular 2026 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nNOME SOCIAL \n \nO candidato transexual, travesti ou não-binário que desejar ser tratado pelo nome social (nome pelo \nqual prefere ser chamado/se identifica e é socialmente reconhecido), deverá, no ato da inscrição: \n \n• Informar o nome social completo (nome e sobrenome); \n• Encaminhar até as 20h de 12/03/2026, por meio digital (upload), o requerimento da utilização do \nnome social, emitido quando do preenchimento da ficha de inscrição, juntamente com a cópia do"
+      },
+      {
+        "rank": 6,
+        "score": 0.6923,
+        "chunk_id": "02_portaria_01_2026_normas_c0026",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 7,
+        "page_end": 7,
+        "text": "área do candidato, no site vestibular.univesp.br e imprimir o boleto bancário e\nefetuar o pagamento, no valor integral de R$ 47,50 (quarenta e sete reais e cinquenta centavos), até\no dia 12/03/2026.\n \nArtigo 9º - Será concedida a isenção do pagamento da taxa de inscrição nos casos previstos nos\nDecretos Federal nº 6.593 e 6.135, de 02 de outubro de 2008 e 26 de junho de 2007\nrespectivamente;\n§ 1º - O benefício da isenção será concedido aos candidatos cadastrados no Cadastro Único Para\nProgramas Sociais do Governo Federal - gerido pelo Ministério do Desenvolvimento e Assistência\nSocial, Família e Combate à Fome e considerados de família de baixa de renda, segundo o disposto\nno artigo 4º do decreto federal nº 6.135, de 26 de junho de 2007, ou seja:\nI. Com renda familiar mensal per capita de até meio salário-mínimo ou que possua renda familiar\nmensal de até três salários-mínimos;\nII. Considera-se renda familiar a soma dos rendimentos brutos auferidos por todos os membros da\nfamília e renda familiar per capita a divisão da renda familiar pelo total de pessoas da família;\nIII. A comprovação se dará pelo CadÚnico gerido pelo Ministério do Desenvolvimento e Assistência"
+      },
+      {
+        "rank": 7,
+        "score": 0.6888,
+        "chunk_id": "02_portaria_01_2026_normas_c0013",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 3,
+        "page_end": 4,
+        "text": "ndidato, em dias úteis, das 08h às 18h, pelo telefone (11) 3874-6300.\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 3\n\nII. O boleto bancário e o comprovante de pagamento da taxa de inscrição têm a finalidade de dirimir\ndúvidas quanto à comprovação da efetivação do pagamento, portanto, é recomendável imprimir e\nguardar os documentos originais até o final do processo.\nIII. Não haverá remessa postal ou eletrônica de quaisquer documentos comprobatórios de efetivação\nde inscrições, horários e locais de provas, sendo de integral responsabilidade dos candidatos a\nobtenção destas informações.\n§ 5º - A taxa de inscrição terá validade para o presente Processo Seletivo Vestibular e, uma vez\npaga, não será devolvida, ainda que efetuada a mais ou em duplicidade.\n§ 6º - Serão indeferidas as inscrições cuja data de pagamento for posterior à data limite de inscrição\ndo presente Processo Seletivo Vestibular, não havendo, em hipótese alguma, a devolução da taxa\nde inscrição. Não poderá participar do Processo Seletivo Vestibular, o candidato que não completar"
+      },
+      {
+        "rank": 8,
+        "score": 0.6871,
+        "chunk_id": "02_portaria_01_2026_normas_c0024",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 6,
+        "page_end": 6,
+        "text": "ações:\nI. Empregado: cópia de contracheque de algum mês do ano de 2026.\nII. Aposentado e pensionista: cópia do comprovante mensal de recebimento de aposentadoria ou\npensão de algum mês do ano de 2026.\na) Caso o pensionista esteja empregado, este deverá apresentar cópia do contracheque de algum\nmês do ano de 2026, juntamente com o comprovante mensal de recebimento de pensão.\nb) Se o pensionista estiver desempregado, deverá apresentar também a declaração de\ndesempregado, juntamente com o comprovante mensal de recebimento de pensão.\nIII. Desempregado: folhas de rosto da carteira profissional (folha onde consta a foto e a folha onde\nconsta a qualificação civil) e a folha da carteira profissional onde está registrado o último contrato de\ntrabalho com a devida baixa/saída/dispensa ou declaração de desempregado.\nIV. Trabalhador autônomo ou informal ou eventual: declaração especificando a renda mensal, com\nassinatura de duas testemunhas, com RG e endereço.\n§ 5º - A Fundação VUNESP analisará a documentação enviada e divulgará o resultado da redução\naté o dia 25/02/2026 no site vestibular.univesp.br."
+      }
+    ],
+    "C08": [
+      {
+        "rank": 1,
+        "score": 0.701,
+        "chunk_id": "02_portaria_01_2026_normas_c0080",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 33,
+        "page_end": 34,
+        "text": "90\nSAO PAULO -\nCIDADE DUTRA Sao Paulo 29 29 35 93\nSAO PAULO -\nCIDADE LIDER Sao Paulo 30 30 30 90\nSAO PAULO -\nCORETO DE TAIPAS Sao Paulo 30 30 30 90\nSAO PAULO -\nERMELINO\nMATARAZZO\nSao Paulo 30 30 30 90\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 33\n\nSAO PAULO -\nESCOLA DA\nINCLUSAO PEFI\n(PARQUE\nESTADUAL FONTES\nDO IPIRANGA)\nSao Paulo 8 8 10 26\nSAO PAULO -\nFEITICO DA VILA Sao Paulo 25 25 30 80\nSAO PAULO -\nFORMOSA Sao Paulo 25 25 30 80\nSAO PAULO -\nFREGUESIA DO O Sao Paulo 29 29 35 93\nSAO PAULO -\nGUARAPIRANGA Sao Paulo 29 29 35 93\nSAO PAULO -\nHELIOPOLIS Sao Paulo 25 25 30 80\nSAO PAULO -\nHORIZONTE AZUL Sao Paulo 30 30 30 90\nSAO PAULO -\nINACIO MONTEIRO Sao Paulo 25 25 30 80\nSAO PAULO -\nJACANA Sao Paulo 25 25 30 80\nSAO PAULO -\nJAGUARE Sao Paulo 25 25 30 80\nSAO PAULO -\nJAMBEIRO Sao Paulo 25 25 30 80\nSAO PAULO -\nJARDIM\nIMPERADOR\nSao Paulo 30 30 30 90\nSAO PAULO -\nJARDIM\nPAULISTANO\nSao Paulo 25 25 30 80\nSAO PAULO -\nLAJEADO Sao Paulo 25 25 30 80\nSAO PAULO -\nMENINOS Sao Paulo 25 25 30 80"
+      },
+      {
+        "rank": 2,
+        "score": 0.693,
+        "chunk_id": "02_portaria_01_2026_normas_c0076",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 29,
+        "page_end": 30,
+        "text": "RIBEIRA Ribeira 8 8 10 26\nRIBEIRAO BONITO Ribeirao Bonito 8 8 10 26\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 29\n\nRIBEIRAO\nCORRENTE\nRibeirao\nCorrente 8 8 10 26\nRIBEIRAO PRETO Ribeirao Preto 17 17 20 54\nRINCAO Rincao 8 8 10 26\nRINOPOLIS Rinopolis 8 8 10 26\nRIO CLARO Rio Claro 8 8 10 26\nRIO DAS PEDRAS Rio Das Pedras 8 8 10 26\nRIOLANDIA Riolandia 8 8 10 26\nROSANA Rosana 8 8 10 26\nSALES Sales 8 8 10 26\nSALESOPOLIS Salesopolis 8 8 10 26\nSALTINHO Saltinho 8 8 10 26\nSALTO Salto 25 25 30 80\nSALTO DE\nPIRAPORA\nSalto De\nPirapora 12 12 15 39\nSANDOVALINA Sandovalina 8 8 10 26\nSANTA ADELIA Santa Adelia 8 8 10 26\nSANTA BARBARA\nDOESTE\nSanta Barbara\nD'Oeste 12 12 20 44\nSANTA BRANCA Santa Branca 8 8 10 26\nSANTA CRUZ DA\nCONCEICAO\nSanta Cruz Da\nConceicao 8 8 10 26\nSANTA CRUZ DA\nESPERANCA\nSanta Cruz Da\nEsperanca 8 8 10 26\nSANTA CRUZ DAS\nPALMEIRAS\nSanta Cruz Das\nPalmeiras 8 8 10 26\nSANTA CRUZ DO\nRIO PARDO\nSanta Cruz Do\nRio Pardo 12 12 15 39\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 30"
+      },
+      {
+        "rank": 3,
+        "score": 0.6914,
+        "chunk_id": "01_manual_candidato_2026_c0044",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 24,
+        "page_end": 26,
+        "text": "constantes dos documentos, sujeitar-se-á o infrator às penalidades previstas na legislação \ncivil e penal e terá cancelada sua matrícula junto à respectiva instituição.” Não será possível abdicar dos \npontos de maneira que estes sejam retirados do cômputo da nota, tampouco haverá possibilidade de \nreclassificação. \n \n \n \nQuem NÃO tem direito à \npontuação acrescida? \n \nCandidato que tenha cursa- \ndo pelo menos uma das sé- \nries do ensino médio ou \npar- te dela em escola \nparticular \n \n \n \n \n \n \n \n \n \n \nUNIVESP • Vestibular 2026 | 24 \n \ntivas, Sistema S \n(SESI, SENAI, SESC, SENAC) etc., embora gratuitas, SÃO CONSIDERADAS \nPARTICULARES em função de sua\n\nANEXOS \nPara mais informações, consulte a \nPortaria Univesp PR nº 01/2026\n\nUNIVESP • Vestibular 2026 26 \n \n \n \n \nANEXO I - POLOS E NÚMERO DE VAGAS \nSugere-se que o candidato consulte no site da Univesp (www.univesp.br/polos) o endereço do polo \nantes de efetuar a sua inscrição. \n \n \nPOLO CIDADE EIXO DE \nCOMPUTAÇÃO \nEIXO DE \nNEGÓCIOS E \nPRODUÇÃO \nEIXO DE \nLICENCIATURA \nVAGAS TOTAL \nADAMANTINA ADAMANTINA 8 8 10 26 \nAGUAI AGUAI 8 8 10 26 \nÁGUAS DE LINDOIA ÁGUAS DE LINDOIA 8 8 10 26 \nAGUDOS AGUDOS 8 8 10 26 \nALAMBARI ALAMBARI 8 8 10 26"
+      },
+      {
+        "rank": 4,
+        "score": 0.69,
+        "chunk_id": "02_portaria_01_2026_normas_c0081",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 34,
+        "page_end": 35,
+        "text": "o 25 25 30 80\nSAO PAULO -\nJARDIM\nIMPERADOR\nSao Paulo 30 30 30 90\nSAO PAULO -\nJARDIM\nPAULISTANO\nSao Paulo 25 25 30 80\nSAO PAULO -\nLAJEADO Sao Paulo 25 25 30 80\nSAO PAULO -\nMENINOS Sao Paulo 25 25 30 80\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 34\n\nSAO PAULO -\nNAVEGANTES Sao Paulo 25 25 30 80\nSAO PAULO -\nPARAISOPOLIS Sao Paulo 25 25 30 80\nSAO PAULO -\nPARELHEIROS Sao Paulo 25 25 30 80\nSAO PAULO -\nPARQUE\nANHANGUERA\nSao Paulo 25 25 30 80\nSAO PAULO -\nPARQUE BRISTOL Sao Paulo 25 25 30 80\nSAO PAULO -\nPARQUE DO\nCARMO Sao Paulo 25 25 30 80\nSAO PAULO -\nPARQUE NOVO\nMUNDO\nSao Paulo 25 25 30 80\nSAO PAULO -\nPARQUE SAO\nCARLOS\nSao Paulo 25 25 30 80\nSAO PAULO -\nPARQUE VEREDAS Sao Paulo 25 25 30 80\nSAO PAULO - PAZ Sao Paulo 25 25 30 80\nSAO PAULO - PERA\nMARMELO Sao Paulo 25 25 30 80\nSAO PAULO -\nPERUS Sao Paulo 21 21 25 67\nSAO PAULO -\nPINHEIRINHO Sao Paulo 25 25 30 80\nSAO PAULO -\nQUINTA DO SOL Sao Paulo 25 25 30 80\nSAO PAULO - ROSA\nDA CHINA Sao Paulo 25 25 30 80\nSAO PAULO - SAO\nMATEUS Sao Paulo 25 25 30 80"
+      },
+      {
+        "rank": 5,
+        "score": 0.6886,
+        "chunk_id": "02_portaria_01_2026_normas_c0083",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 36,
+        "page_end": 37,
+        "text": "30 80\nSAO PAULO - VILA\nRUBI Sao Paulo 25 25 30 80\nSAO PEDRO Sao Pedro 8 8 10 26\nSAO PEDRO DO\nTURVO\nSao Pedro Do\nTurvo 8 8 10 26\nSAO ROQUE Sao Roque 25 25 30 80\nSAO SEBASTIAO Sao Sebastiao 25 25 30 80\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 36\n\nSAO SIMAO Sao Simao 8 8 10 26\nSAO VICENTE -\nCONTINENTAL Sao Vicente 17 17 20 54\nSAO VICENTE -\nINSULAR Sao Vicente 17 17 20 54\nSARAPUI Sarapui 8 8 10 26\nSEBASTIANOPOLIS\nDO SUL\nSebastianopolis\nDo Sul 8 8 10 26\nSERRA NEGRA Serra negra 8 8 10 26\nSERRANA Serrana 12 12 15 39\nSERTAOZINHO Sertaozinho 34 34 40 108\nSETE BARRAS Sete Barras 8 8 10 26\nSEVERINIA Severinia 8 8 10 26\nSOCORRO Socorro 12 12 15 39\nSOROCABA Sorocaba 42 42 50 134\nSUD MENNUCCI Sud Mennucci 8 8 10 26\nSUMARE Sumare 42 42 50 134\nSUZANAPOLIS Suzanapolis 8 8 10 26\nSUZANO Suzano 2 2 10 14\nTABATINGA Tabatinga 8 8 10 26\nTACIBA Taciba 8 8 10 26\nTAMBAU Tambau 8 8 10 26\nTAPIRATIBA Tapiratiba 8 8 10 26\nTAQUARAL Taquaral 8 8 10 26\nTAQUARITINGA Taquaritinga 17 17 20 54\nTAQUARITUBA Taquarituba 8 8 10 26"
+      },
+      {
+        "rank": 6,
+        "score": 0.687,
+        "chunk_id": "02_portaria_01_2026_normas_c0082",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 35,
+        "page_end": 36,
+        "text": "o 21 21 25 67\nSAO PAULO -\nPINHEIRINHO Sao Paulo 25 25 30 80\nSAO PAULO -\nQUINTA DO SOL Sao Paulo 25 25 30 80\nSAO PAULO - ROSA\nDA CHINA Sao Paulo 25 25 30 80\nSAO PAULO - SAO\nMATEUS Sao Paulo 25 25 30 80\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 35\n\nSAO PAULO - SÃO\nMIGUEL Sao Paulo 30 30 30 90\nSAO PAULO - SAO\nPEDRO Sao Paulo 25 25 30 80\nSAO PAULO - SAO\nRAFAEL Sao Paulo 25 25 30 80\nSAO PAULO -\nSAPOPEMBA Sao Paulo 25 25 30 80\nSAO PAULO -\nTIQUATIRA Sao Paulo 29 29 35 93\nSAO PAULO -\nTREMEMBÉ Sao Paulo 30 30 30 90\nSAO PAULO - TRES\nLAGOS Sao Paulo 25 25 30 80\nSAO PAULO - TRES\nPONTES Sao Paulo 25 25 30 80\nSAO PAULO -\nUIRAPURU Sao Paulo 25 25 30 80\nSAO PAULO - VILA\nALPINA Sao Paulo 30 30 30 90\nSAO PAULO - VILA\nATLANTICA Sao Paulo 25 25 30 80\nSAO PAULO - VILA\nCURUCA Sao Paulo 25 25 30 80\nSAO PAULO - VILA\nDO SOL Sao Paulo 25 25 30 80\nSAO PAULO - VILA\nRUBI Sao Paulo 25 25 30 80\nSAO PEDRO Sao Pedro 8 8 10 26\nSAO PEDRO DO\nTURVO\nSao Pedro Do\nTurvo 8 8 10 26\nSAO ROQUE Sao Roque 25 25 30 80\nSAO SEBASTIAO Sao Sebastiao 25 25 30 80"
+      },
+      {
+        "rank": 7,
+        "score": 0.6859,
+        "chunk_id": "02_portaria_01_2026_normas_c0077",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 30,
+        "page_end": 31,
+        "text": "8 10 26\nSANTA CRUZ DO\nRIO PARDO\nSanta Cruz Do\nRio Pardo 12 12 15 39\nDOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 30\n\nSANTA GERTRUDES Santa Gertrudes 8 8 10 26\nSANTA ISABEL Santa Isabel 17 17 20 54\nSANTA MARIA DA\nSERRA\nSanta Maria da\nSerra 8 8 10 26\nSANTA ROSA DE\nVITERBO\nSanta Rosa de\nViterbo 8 8 10 26\nSANTANA DE\nPARNAIBA\nSantana De\nParnaiba 42 42 50 134\nSANTO ANASTACIO Santo Anastacio 8 8 10 26\nSANTO ANDRE Santo Andre 34 34 40 108\nSANTO ANDRE -\nCITE Santo Andre 30 30 30 90\nSANTO ANTONIO DA\nALEGRIA\nSanto Antonio\nDa Alegria 8 8 10 26\nSANTO ANTONIO\nDO ARACANGUA\nSanto Antonio\ndo Aracangua 10 10 10 30\nSANTO ANTONIO\nDO PINHAL\nSanto Antonio\ndo Pinhal 8 8 10 26\nSANTO EXPEDITO Santo Expedito 8 8 10 26\nSANTOPOLIS DO\nAGUAPEI\nSantopolis Do\nAguapei 8 8 10 26\nSANTOS Santos 42 42 50 134\nSANTOS - EMBARE Santos 8 8 10 26\nSANTOS - MORRO\nSÃO BENTO Santos 17 17 20 54\nSANTOS -\nSAMBODROMO Santos 42 42 50 134\nSANTOS - SAO\nMANOEL Santos 8 8 10 26\nSAO BERNARDO DO\nCAMPO\nSao Bernardo\nDo Campo 42 42 50 134"
+      },
+      {
+        "rank": 8,
+        "score": 0.6853,
+        "chunk_id": "01_manual_candidato_2026_c0059",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 35,
+        "page_end": 36,
+        "text": "SÃO PAULO 30 30 30 90 \nSÃO PAULO – CORETO DE \nTAIPAS \nSÃO PAULO 30 30 30 90 \nSÃO PAULO – ERMELINO \nMATARAZZO \nSÃO PAULO 30 30 30 90 \nSÃO PAULO – ESCOLA DA \nINCLUSÃO – PEFI (PARQUE \nSÃO PAULO 8 8 10 26\n\nUNIVESP • Vestibular 2026 36 \n \n \nESTADUAL FONTES DO \nIPIRANGA) \nSÃO PAULO - FEITIÇO DA VILA SÃO PAULO 25 25 30 80 \nSÃO PAULO - FORMOSA SÃO PAULO 25 25 30 80 \nSÃO PAULO - FREGUESIA DO Ó SÃO PAULO 29 29 35 93 \nSÃO PAULO - GUARAPIRANGA SÃO PAULO 29 29 35 93 \nSÃO PAULO - HELIOPOLIS SÃO PAULO 25 25 30 80 \nSÃO PAULO – HORIZONTE AZUL SÃO PAULO 30 30 30 90 \nSÃO PAULO - INACIO MONTEIRO SÃO PAULO 25 25 30 80 \nSÃO PAULO - JACANA SÃO PAULO 25 25 30 80 \nSÃO PAULO - JAGUARE SÃO PAULO 25 25 30 80 \nSÃO PAULO - JAMBEIRO SÃO PAULO 25 25 30 80 \nSÃO PAULO – JARDIM \nIMPERADOR \nSÃO PAULO 30 30 30 90 \nSÃO PAULO - JARDIM \nPAULISTANO \nSÃO PAULO 25 25 30 80 \nSÃO PAULO - LAJEADO SÃO PAULO 25 25 30 80 \nSÃO PAULO - MENINOS SÃO PAULO 25 25 30 80 \nSÃO PAULO - NAVEGANTES SÃO PAULO 25 25 30 80 \nSÃO PAULO - PARAISOPOLIS SÃO PAULO 25 25 30 80 \nSÃO PAULO - PARELHEIROS SÃO PAULO 25 25 30 80 \nSÃO PAULO - PARQUE \nANHANGUERA \nSÃO PAULO 25 25 30 80 \nSÃO PAULO - PARQUE BRISTOL SÃO PAULO 25 25 30 80 \nSÃO PAULO - PARQUE DO"
+      }
+    ],
+    "C09": [
+      {
+        "rank": 1,
+        "score": 0.7592,
+        "chunk_id": "01_manual_candidato_2026_c0026",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 15,
+        "page_end": 16,
+        "text": "ca, ou via \ninternet, através do banco do candidato, ou ainda por meio da ferramenta getnet (pagamento com \ncartão de crédito), até a data limite de encerramento das inscrições. \n \n FIQUE ATENTO! \n \n \nOs candidatos farão a opção do curso no momento da inscrição deste Processo Seletivo e te- \nrão até o prazo mínimo do núcleo básico do eixo correspondente para confirmar essa opção \nou se transferir para outro curso do mesmo eixo.\n\nUNIVESP • Vestibular 2026 \n \n \n \n \n \nTAXA DE INSCRIÇÃO \n \n \n \n \n \n \nOU \n \n \n \n \n \n \nA taxa de inscrição será no valor de R$ 47,50 (quarenta e sete reais e cinquenta centavos) e terá validade \nsomente para o presente Processo Seletivo Vestibular 2026. \n \nSerão indeferidas as inscrições cuja data de pagamento for posterior à data limite de inscrição do presen- \nte Processo Seletivo Vestibular, não havendo, em hipótese alguma, a devolução da taxa de inscrição. \nNão poderá participar do Processo Seletivo Vestibular o candidato que não completar a sua inscrição \naté as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de \n12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia"
+      },
+      {
+        "rank": 2,
+        "score": 0.7583,
+        "chunk_id": "03_portaria_28_2026_matricula_c0006",
+        "source_file": "03_portaria_28_2026_matricula.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 28/2026 (Normas de Matrícula)",
+        "page_start": 2,
+        "page_end": 3,
+        "text": "o aceitos históricos, certificados e/ou diplomas de nível superior, tampouco\ncarteiras de órgãos de registro de categoria (COREN, CREA etc.) para comprovação da\nconclusão ou histórico do ensino médio.\nDOE: Portaria (Seção 1 - Normativo) PR 28/2026 - Normas para o Vestibular Univesp (0108989382) SEI 253.00000279/2025-34 / pg. 2\n\n§ 6º - O candidato que tenha realizado estudos equivalentes ao ensino médio, no todo ou em\nparte, no exterior, deverá apresentar parecer de equivalência de estudos da Secretaria Estadual\nde Educação.\n \n§ 7º - Os documentos em língua estrangeira deverão estar visados pela autoridade consular\nbrasileira no país de origem e acompanhados da respectiva tradução oficial.\n \n§ 8º - O menor de 18 anos deverá apresentar o documento mencionado no inciso V deste\nartigo, tão logo esteja de posse do título de eleitor.\n \n§ 9º - Não serão aceitos, em hipótese alguma, documentos por via postal, por e-mail, via fax,\nfisicamente ou fora do prazo.\n \n§ 10º - Caso necessário, o candidato que tiver dificuldades poderá ir ao Polo no qual foi\nconvocado para receber suporte no processo de matrícula."
+      },
+      {
+        "rank": 3,
+        "score": 0.7554,
+        "chunk_id": "01_manual_candidato_2026_c0025",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 15,
+        "page_end": 15,
+        "text": "da que integrais, não conferem o \ndireito à bonificação pelo item “escolaridade pública”. \n \nVIII. Indicar o Eixo e Polo de apoio presencial escolhido que pretende utilizar como 1ª opção. Se desejar, \nindicar da 2ª à 5ª opção de Polo e, ainda, indicar o curso que pretende cursar. \n \nIX. Indicar outra possibilidade de município para a realização do exame do Processo Seletivo Vestibular. \n \nX. Conferir todos os dados fornecidos na Ficha de Inscrição e no questionário socioeconômico, ler aten- \ntamente o “requerimento de inscrição” e confirmar as informações. \n \nXI. O candidato deverá assinar digitalmente “li e concordo” com as informações sobre os documentos \nobrigatórios para efetivação da matrícula, conforme previsto no artigo 21 da Portaria Univesp PR nº 01/2026. \n \nXII. Efetuar o pagamento da taxa de inscrição, em dinheiro, na agência bancária de sua preferência, no \nhorário de expediente, mediante a apresentação do boleto gerado no ato da inscrição eletrônica, ou via \ninternet, através do banco do candidato, ou ainda por meio da ferramenta getnet (pagamento com \ncartão de crédito), até a data limite de encerramento das inscrições. \n \n FIQUE ATENTO!"
+      },
+      {
+        "rank": 4,
+        "score": 0.7522,
+        "chunk_id": "01_manual_candidato_2026_c0027",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 16,
+        "page_end": 16,
+        "text": "nscrição \naté as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de \n12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia \n12/03/2026. \n \nTAXA DE INSCRIÇÃO REDUZIDA \n \nSerá concedida redução de 50% do valor da taxa de inscrição, em conformidade com a Lei Estadual nº 12.782, \nde 20 de dezembro de 2007, para candidatos que preencham, CUMULATIVAMENTE, os seguintes requisitos: \n \n• Estejam regularmente matriculados no ensino médio ou equivalente, no 3º Semestre da Educação de \nJovens e Adultos (EJA), em curso pré-vestibular ou em curso superior, em nível de graduação ou pós-\ngraduação; \n \n• Recebam remuneração mensal inferior a 2 (dois) salários-mínimos ou estejam desempregados. Será \nconsiderado desempregado o candidato que, tendo estado empregado, estiver sem trabalho no mo- \nmento e no período de até 12 meses anteriores à data da solicitação da redução da taxa. \n \nConfira o cronograma para realizar a solicitação. \n \nISENÇÃO DA TAXA DE INSCRIÇÃO \n \nSerá concedido o benefício da isenção do pagamento da taxa de inscrição nos casos previstos nos De-"
+      },
+      {
+        "rank": 5,
+        "score": 0.7516,
+        "chunk_id": "01_manual_candidato_2026_c0041",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 23,
+        "page_end": 23,
+        "text": "iras de órgãos de registro de categoria (COREN, CREA \netc.) para comprovação da conclusão do ensino médio. \n \nEnsino Médio cursado no exterior (todo ou em parte): deverá ser apresentado um parecer de \nequivalência de estudos da Secretaria Estadual de Educação. Os documentos em língua es- \ntrangeira deverão estar visados pela autoridade consular brasileira no país de origem e acom- \npanhados da respectiva tradução oficial. \n \n \nPONTUAÇÃO ACRESCIDA \n \n \nO Sistema de Pontuação Acrescida implica em acréscimo de pontos à nota final obtida no Processo Sele- \ntivo Vestibular 2026, conforme percentuais calculados na forma do Anexo III deste Manual. Terá acesso \nà bonificação o candidato que: \n \nI. se autodeclarar preto, pardo ou indígena (PPI) - 3%; \nII. cursou todo o Ensino Médio em Escola Pública no Brasil - 10%; \nIII. atender cumulativamente os incisos I e II - 13%. \n \nO candidato que utilizar o Sistema de Pontuação Acrescida pelo item “escolaridade pública” deverá apresentar também \nhistórico escolar OU declaração escolar contendo o detalhamento das séries cursadas e o(s) nome(s) da(s) escola(s),"
+      },
+      {
+        "rank": 6,
+        "score": 0.7515,
+        "chunk_id": "02_portaria_01_2026_normas_c0054",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 14,
+        "page_end": 14,
+        "text": "s sistemas da Univesp.\n§ 1º – O candidato deverá providenciar, com antecedência, a documentação necessária para a\nefetivação de sua matrícula, bem como acompanhar as normas e orientações publicadas em\nvestibular.univesp.br, não sendo realizada a matrícula do candidato convocado cuja documentação\nesteja incompleta ou irregular, hipótese em que a respectiva vaga será destinada aos próximos\nclassificados, nos termos do Edital.\n§ 2º – Não serão aceitos, para comprovação de conclusão do ensino médio, históricos, certificados\ne/ou diplomas de nível superior (graduação e/ou pós-graduação), tampouco carteiras de órgãos de\nregistro de categoria profissional (COREN, CREA etc.), em hipótese alguma.\n§ 3º – O candidato que tenha realizado estudos equivalentes ao ensino médio, no todo ou em parte,\nno exterior, deverá apresentar parecer de equivalência de estudos emitido pela Secretaria Estadual\nde Educação competente, nos termos das normas aplicáveis.\n§ 4º – Os documentos em língua estrangeira deverão estar visados pela autoridade consular\nbrasileira no país de origem e acompanhados da respectiva tradução oficial, quando exigível."
+      },
+      {
+        "rank": 7,
+        "score": 0.7503,
+        "chunk_id": "01_manual_candidato_2026_c0040",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 22,
+        "page_end": 23,
+        "text": "ara brasileiros do sexo masculino, do \ndia 1º de janeiro do ano em que o candidato completar 18 (dezoito) anos de idade até 31 de dezembro \ndo ano em que completar 45 (quarenta e cinco) anos de idade.\n\nUNIVESP • Vestibular 2026 23 \n \n \n \n \n \n FIQUE ATENTO! \n \n \nAproveitamento de Estudos: O candidato que pretenda obter aproveitamento de estudos em \ndisciplina(s) já realizada(s) em outro curso superior deverá apresentar a documentação \nreferente à carga horária, ementa e programa da(s) disciplina(s) cursada(s) e histórico escolar \nda instituição de ensino superior de origem, conforme regramento de aproveitamento de es- \ntudos, disponível no Manual do Aluno Univesp. A solicitação deverá ser realizada pelo aluno \nno Portal Acadêmico, após receber as credenciais de acesso aos sistemas da Univesp. \n \nComprovação da Conclusão do Ensino Médio: Não serão aceitos históricos, certificados e/ ou \ndiplomas de nível superior, tampouco carteiras de órgãos de registro de categoria (COREN, CREA \netc.) para comprovação da conclusão do ensino médio. \n \nEnsino Médio cursado no exterior (todo ou em parte): deverá ser apresentado um parecer de"
+      },
+      {
+        "rank": 8,
+        "score": 0.7494,
+        "chunk_id": "02_portaria_01_2026_normas_c0014",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 4,
+        "page_end": 4,
+        "text": "crição\ndo presente Processo Seletivo Vestibular, não havendo, em hipótese alguma, a devolução da taxa\nde inscrição. Não poderá participar do Processo Seletivo Vestibular, o candidato que não completar\na sua inscrição até as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do\nexpediente bancário de 12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e\ncompensado até o dia 12/03/2026.\n§ 7º - Não serão aceitos, em hipótese alguma, recolhimentos da taxa de inscrição efetuados pelas\nseguintes opções: agendamento de pagamento de título de cobrança; pagamento de conta por\nenvelope; transferência eletrônica; DOC e DOC eletrônico; TED; PIX; ordem de pagamento ou\ndepósito comum em conta e Cartão de Crédito fora da ferramenta disponibilizada no site do\nprocesso seletivo.\n§ 8º - Para obtenção de 2ª via do boleto bancário, caso opte por essa modalidade, o candidato\ndeverá acessar o site vestibular.univesp.br, na Área do Candidato, no link “2ª via do boleto bancário”\ne imprimir o referido boleto, o qual estará disponível até as 20h da data limite do encerramento das\ninscrições, ou seja, até as 20h do dia 12/03/2026."
+      }
+    ],
+    "C10": [
+      {
+        "rank": 1,
+        "score": 0.7262,
+        "chunk_id": "01_manual_candidato_2026_c0013",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 8,
+        "page_end": 8,
+        "text": "gência Artificial – 4 anos \nForma o profissional com sólida base científica e tecnológica para atuar na concepção, \ndesenvolvimento, avaliação e implementação de sistemas inteligentes. Preparado para \nintegrar equipes multidisciplinares, o egresso é capaz de projetar e gerenciar modelos de IA \naplicados a diferentes contextos, como automação, visão computacional, processamento de \nlinguagem natural e sistemas preditivos. Com visão crítica sobre a confiabilidade e viés dos \nalgoritmos, postura ética em governança de dados e capacidade de comunicar soluções \ncomplexas, poderá atuar como arquiteto de sistemas inteligentes ou especialista em \naprendizado profundo, contribuindo de maneira inovadora e sustentável para a criação de \nsoluções baseadas em IA em empresas, órgãos públicos, centros de pesquisa e startups de \ntecnologia."
+      },
+      {
+        "rank": 2,
+        "score": 0.7135,
+        "chunk_id": "01_manual_candidato_2026_c0012",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 8,
+        "page_end": 8,
+        "text": "os matriculados em cada habilitação para abertura de \nturmas. \nBacharel em Tecnologia da Informação – 3 anos \nForma o profissional para o desenvolvimento de soluções que envolvem software, web, nuvem \ne mobile. Os alunos aprofundarão conhecimento em banco de dados, programação e enge- \nnharia de software que facilitam o acesso, análise e gerenciamento de informações, além de \nnoção de negócios. \n \nBacharel em Ciência de Dados – 4 anos \nForma o profissional para trabalhar com ferramentas matemáticas, estatísticas e computa- \ncionais voltadas ao processo de extração de conhecimentos a partir de dados, que auxiliam nas \ntomadas de decisões. A atividade é muito procurada pelas grandes empresas. De acordo com \nrankings internacionais, a profissão está em destaque. Na avaliação sobre os melhores \nempregos do site carreercast.com, ela aparece na 7ª colocação; no glassdoor.com, surge como \na profissão número 1 dos Estados Unidos. \n \nBacharel em Inteligência Artificial – 4 anos \nForma o profissional com sólida base científica e tecnológica para atuar na concepção, \ndesenvolvimento, avaliação e implementação de sistemas inteligentes. Preparado para"
+      },
+      {
+        "rank": 3,
+        "score": 0.7123,
+        "chunk_id": "01_manual_candidato_2026_c0003",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 3,
+        "page_end": 3,
+        "text": "Atualmente, o atendimento presencial aos alunos se dá em polos localizados em todas as re- \ngiões do estado e nos quais os estudantes se reúnem e realizam, principalmente, as atividades \navaliativas. \nNo Vestibular de 2026, a UNIVESP oferece mais de 24 mil (vinte e quatro mil) vagas distribuídas \nem mais de 450 polos de apoio, com três possibilidades de entrada: Eixo de Licenciatura \n(Licenciatura em Letras, Licenciatura em Matemática e Licenciatura em Pedagogia), Eixo de \nComputação (Bacharel em Tecnologia da Informação, Bacharel em Ciência de Dados, Bacharel \nem Inteligência Artificial e Bacharel em Engenharia de Computação) e Eixo de Negócios e \nProdução (Tecnologia em Processos Gerenciais, Bacharel em Administração e Bacharel em \nEngenharia de Produção). \n \nPara ler a Portaria Univesp PR nº 01/2026 completa, clique aqui."
+      },
+      {
+        "rank": 4,
+        "score": 0.7083,
+        "chunk_id": "01_manual_candidato_2026_c0014",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 8,
+        "page_end": 9,
+        "text": "alista em \naprendizado profundo, contribuindo de maneira inovadora e sustentável para a criação de \nsoluções baseadas em IA em empresas, órgãos públicos, centros de pesquisa e startups de \ntecnologia.\n\nUNIVESP • Vestibular 2026 9 \n \n \n \nBacharel em Engenharia de Computação – 5 anos \nForma o profissional para atuar na análise, planejamento e desenvolvimento de sistemas \ncomputacionais centralizados e distribuídos, sistemas embarcados, desenvolvimento e uso de \ntecnologias de comunicação, sistemas multimídia e hipermídia, redes de computadores, bem \ncomo na gestão de sistemas industriais e comerciais e de empresas de computação, entre \noutras atividades. Com essa abrangente formação o profissional pode especificar, projetar, \nimplementar, integrar, testar e manter sistemas de hardware e software e, assim, trabalhar no \ndesenvolvimento de produtos, aplicações e serviços em qualquer área da informática e da \ntecnologia da informação, atendendo a demanda de indústrias, empresas, grupos financeiros, \ncentros de pesquisa e desenvolvimento, universidades, estabelecimentos de ensino e do setor \nde serviços públicos."
+      },
+      {
+        "rank": 5,
+        "score": 0.7016,
+        "chunk_id": "01_manual_candidato_2026_c0046",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 26,
+        "page_end": 27,
+        "text": "AS ARARAS 34 34 40 108 \nAREALVA AREALVA 8 8 10 26 \nAREIAS AREIAS 8 8 10 26 \nAREIÓPOLIS AREIÓPOLIS 8 8 10 26 \nARTUR NOGUEIRA ARTUR NOGUEIRA 17 17 20 54 \nARUJÁ ARUJÁ 25 25 30 80 \nASSIS ASSIS 21 21 25 67\n\nUNIVESP • Vestibular 2026 27 \n \n \n \n \n \nATIBAIA ATIBAIA 42 42 50 134 \nAVARÉ AVARÉ 25 25 30 80 \nBÁLSAMO BÁLSAMO 8 8 10 26 \nBANANAL BANANAL 8 8 10 26 \nBARÃO DE ANTONINA BARÃO DE ANTONINA 8 8 10 26 \nBARBOSA BARBOSA 8 8 10 26 \nBARIRI BARIRI 8 8 10 26 \nBARRA BONITA BARRA BONITA 8 8 10 26 \nBARRETOS BARRETOS 34 34 40 108 \nBARRINHA BARRINHA 8 8 10 26 \nBASTOS BASTOS 8 8 10 26 \nBAURU BAURU 17 17 20 54 \nBERNARDINO DE CAMPOS BERNARDINO DE CAMPOS 8 8 10 26 \nBERTIOGA BERTIOGA 17 17 20 54 \nBOA ESPERANÇA DO SUL BOA ESPERANÇA DO SUL 8 8 10 26 \nBOCAINA BOCAINA 8 8 10 26 \nBOFETE BOFETE 8 8 10 26 \nBOITUVA BOITUVA 8 8 10 26 \nBOM JESUS DOS PERDÕES BOM JESUS DOS PERDÕES 8 8 10 26 \nBORBOREMA BORBOREMA 8 8 10 26 \nBOTUCATU BOTUCATU 42 42 50 134 \nBRAGANÇA PAULISTA BRAGANÇA PAULISTA 34 34 40 108 \nBRAÚNA BRAÚNA 8 8 10 26 \nBRODOWSKI BRODOWSKI 8 8 10 26 \nBROTAS BROTAS 8 8 10 26 \nBURI BURI 8 8 10 26 \nCABREÚVA CABREÚVA 12 12 15 39 \nCAÇAPAVA CAÇAPAVA 29 29 35 93 \nCACHOEIRA PAULISTA CACHOEIRA PAULISTA 8 8 10 26"
+      },
+      {
+        "rank": 6,
+        "score": 0.7001,
+        "chunk_id": "02_portaria_01_2026_normas_c0001",
+        "source_file": "02_portaria_01_2026_normas.pdf",
+        "doc_label": "Portaria UNIVESP PR nº 01/2026 (Normas do Vestibular)",
+        "page_start": 1,
+        "page_end": 1,
+        "text": "Governo do Estado de São Paulo\nFundação Universidade Virtual do Estado de São Paulo\n \n \nPortaria PR 01/2026 - Estabelece as Normas do Processo Seletivo de 2026\nPORTARIA PR Nº 01\nDE 30 DE JANEIRO DE 2026\nEstabelece as normas operacionais do Processo Seletivo de 2026, para ingresso no curso de graduação da\nUnivesp e dispõe sobre assuntos correlatos. (NÚMERO SEI 253.00000279/2025-34).\n \nO Presidente da Fundação Universidade Virtual do Estado de São Paulo - Univesp, no uso de suas\natribuições legais expede a presente Portaria, que estabelece Edital com as normas operacionais do\nProcesso Seletivo Vestibular de 2026, para ingresso no curso de graduação no eixo de Licenciaturas\n(Licenciatura em Letras, Licenciatura em Matemática e Licenciatura em Pedagogia), Computação\n(Bacharel em Tecnologia da Informação, Bacharel em Ciência de Dados, Bacharel em Engenharia de\nComputação e Bacharel em Inteligência Artificial) e Negócios e Produção (Tecnologia em Processos\nGerenciais, Bacharel em Administração, Bacharel em Engenharia de Produção).\n \nArtigo 1º - O ingresso em um dos eixos de curso superior oferecido pela Univesp será realizado"
+      },
+      {
+        "rank": 7,
+        "score": 0.6985,
+        "chunk_id": "01_manual_candidato_2026_c0020",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 13,
+        "page_end": 14,
+        "text": "2026 \nPublicação da 3ª chamada 17/06/2026 a partir das 15h \nData para os candidatos convocados na 3ª chamada efetivarem a \nmatrícula 18/06 e 19/06/2026 \nInício do período letivo (Previsão) 22/06/2026 \nTodas as datas mencionadas são prováveis, sujeitas a alterações, sendo de inteira responsabilidade do candidato acom - \npanhar os eventos. Caso haja alterações, estas serão para datas posteriores, sendo divulgadas com antecedência.\n\nUNIVESP • Vestibular 2026 14 \n \n \n \nPROCESSO SELETIVO VESTIBULAR 2026 \n \nA Univesp realiza o ingresso em seus cursos superiores por meio do Processo Seletivo Vestibular, um \nprocedimento classificatório que oferece mais de 24 mil (vinte e quatro mil) vagas distribuídas em mais de \n450 (quatrocentos e cinquenta) polos da Univesp neste ano de 2026, conforme o Anexo I deste Manual do \nCandidato e Portaria Univesp PR nº 01/2026. \n \nA realização do Processo Seletivo Vestibular Univesp 2026 é responsabilidade da Univesp, com suporte \ntécnico da Fundação VUNESP, que divulgará com a antecedência necessária datas, locais de realização \nde prova e outras informações pertinentes no site vestibular.univesp.br."
+      },
+      {
+        "rank": 8,
+        "score": 0.6933,
+        "chunk_id": "01_manual_candidato_2026_c0052",
+        "source_file": "01_manual_candidato_2026.pdf",
+        "doc_label": "Manual do Candidato Vestibular UNIVESP 2026",
+        "page_start": 31,
+        "page_end": 32,
+        "text": "EIRA LIMEIRA 42 42 50 134 \nLINS LINS 21 21 25 67 \nLORENA LORENA 25 25 30 80 \nLOUVEIRA LOUVEIRA 12 12 15 39 \nLUCÉLIA LUCÉLIA 8 8 10 26 \nLUIZ ANTÔNIO LUIZ ANTÔNIO 8 8 10 26 \nMACATUBA MACATUBA 8 8 10 26 \nMAIRINQUE MAIRINQUE 12 12 15 39 \nMAIRIPORÃ MAIRIPORÃ 29 29 35 93 \nMANDURI MANDURI 8 8 10 26 \nMARACAÍ MARACAÍ 8 8 10 26 \nMARÍLIA MARÍLIA 29 29 35 93 \nMARTINÓPOLIS MARTINÓPOLIS 8 8 10 26 \nMATÃO MATÃO 25 25 30 80 \nMAUÁ MAUÁ 42 42 50 134 \nMIGUELÓPOLIS MIGUELÓPOLIS 8 8 10 26 \nMINEIROS DO TIETÊ MINEIROS DO TIETÊ 8 8 10 26 \nMIRACATU MIRACATU 8 8 10 26 \nMIRANTE DO PARANAPANEMA MIRANTE DO PARANAPANEMA 8 8 10 26 \nMIRASSOL MIRASSOL 17 17 20 54 \nMOCOCA MOCOCA 34 34 40 108\n\nUNIVESP • Vestibular 2026 32 \n \n \nMOGI DAS CRUZES MOGI DAS CRUZES 42 42 50 134 \nMOGI MIRIM MOGI MIRIM 12 12 15 39 \nMONGAGUÁ MONGAGUÁ 17 17 20 54 \nMONTE ALTO MONTE ALTO 12 12 15 39 \nMONTE AZUL PAULISTA MONTE AZUL PAULISTA 8 8 10 26 \nMONTE MOR MONTE MOR 17 17 20 54 \nMORRO AGUDO MORRO AGUDO 8 8 10 26 \nMORUNGABA MORUNGABA 8 8 10 26 \nMOTUCA MOTUCA 8 8 10 26 \nMURUTINGA DO SUL MURUTINGA DO SUL 8 8 10 26 \nNANTES NANTES 8 8 10 26 \nNARANDIBA NARANDIBA 8 8 10 26 \nNATIVIDADE DA SERRA NATIVIDADE DA SERRA 8 8 10 26"
+      }
+    ]
+  }
+}

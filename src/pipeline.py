@@ -116,6 +116,7 @@ def export_artifacts(
     configs: dict[str, GenerationConfigSpec],
     records: list[dict[str, Any]],
     results_dir: Path,
+    context_label: str = "sem RAG",
 ) -> dict[str, Path]:
     logs_dir = results_dir / "logs"
     logs_dir.mkdir(parents=True, exist_ok=True)
@@ -145,7 +146,7 @@ def export_artifacts(
                 row["retry_errors"] = " | ".join(row["retry_errors"])
             writer.writerow(row)
 
-    md_lines = [f"# Revisão das Respostas — {level_label} (sem RAG)\n"]
+    md_lines = [f"# Revisão das Respostas — {level_label} ({context_label})\n"]
     for case in cases:
         md_lines.append(f"## {case['case_id']} ({case['category']})\n")
         md_lines.append(f"**Pergunta:** {case['question']}\n")
@@ -189,6 +190,9 @@ def execute_experiment(
     sleep_fn: Callable[[float], None] = time.sleep,
     system_instruction: str = SYSTEM_INSTRUCTION_BASE,
     verbose: bool = True,
+    prompt_builder: Callable[[dict[str, Any]], str] | None = None,
+    case_metadata_fn: Callable[[dict[str, Any]], dict[str, Any]] | None = None,
+    context_label: str = "sem RAG",
 ) -> dict[str, Any]:
     out_dir = results_dir or RESULTS_DIR
     checkpoint_path = out_dir / "checkpoints" / f"{run_name}_checkpoint.jsonl"
@@ -228,8 +232,9 @@ def execute_experiment(
                     )
                 continue
 
+            prompt_text = prompt_builder(case) if prompt_builder else case["question"]
             res = call_llm(
-                prompt=case["question"],
+                prompt=prompt_text,
                 spec=spec,
                 system_instruction=system_instruction,
                 client=active_client,
@@ -263,6 +268,8 @@ def execute_experiment(
                 "retry_errors": res.retry_errors,
                 "response_text": res.raw_text,
             }
+            if case_metadata_fn:
+                rec.update(case_metadata_fn(case))
             store.save_record(rec)
             ordered_records.append(rec)
             executed_count += 1
@@ -285,6 +292,7 @@ def execute_experiment(
         configs=configs,
         records=ordered_records,
         results_dir=out_dir,
+        context_label=context_label,
     )
     summary = compute_operational_summary(ordered_records, list(configs.keys()))
 

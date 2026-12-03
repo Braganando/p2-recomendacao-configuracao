@@ -1,0 +1,124 @@
+{
+  "cfg_b_rag_json": {
+    "total_runs": 9,
+    "ok_count": 9,
+    "json_valid_count": 9,
+    "total_retries": 1,
+    "status_agreement_mean": 1.0,
+    "checks_rate_mean": 1.0,
+    "checks_rate_std": 0.0,
+    "full_pass_runs": 9,
+    "out_tokens_std_mean_by_case": 18.46,
+    "latency_median_ms": 7140.81,
+    "latency_p95_ms": 9091.91,
+    "cost_brl_total": 0.088571,
+    "by_case": {
+      "C05": {
+        "statuses": [
+          "respondido",
+          "respondido",
+          "respondido"
+        ],
+        "status_agreement": 1.0,
+        "checks_rate_mean": 1.0,
+        "checks_rate_std": 0.0,
+        "full_pass_runs": "3/3",
+        "out_tokens_mean": 409.33,
+        "out_tokens_std": 13.91,
+        "latency_median_ms": 8038.22,
+        "latency_std_ms": 3358.99
+      },
+      "C09": {
+        "statuses": [
+          "respondido",
+          "respondido",
+          "respondido"
+        ],
+        "status_agreement": 1.0,
+        "checks_rate_mean": 1.0,
+        "checks_rate_std": 0.0,
+        "full_pass_runs": "3/3",
+        "out_tokens_mean": 246.33,
+        "out_tokens_std": 32.97,
+        "latency_median_ms": 7140.81,
+        "latency_std_ms": 3345.44
+      },
+      "C10": {
+        "statuses": [
+          "informacao_ausente",
+          "informacao_ausente",
+          "informacao_ausente"
+        ],
+        "status_agreement": 1.0,
+        "checks_rate_mean": 1.0,
+        "checks_rate_std": 0.0,
+        "full_pass_runs": "3/3",
+        "out_tokens_mean": 115.0,
+        "out_tokens_std": 8.49,
+        "latency_median_ms": 1008.03,
+        "latency_std_ms": 3585.7
+      }
+    }
+  },
+  "cfg_c_rag_json_temp_0_7": {
+    "total_runs": 9,
+    "ok_count": 9,
+    "json_valid_count": 9,
+    "total_retries": 6,
+    "status_agreement_mean": 1.0,
+    "checks_rate_mean": 1.0,
+    "checks_rate_std": 0.0,
+    "full_pass_runs": 9,
+    "out_tokens_std_mean_by_case": 12.56,
+    "latency_median_ms": 2654.2,
+    "latency_p95_ms": 8088.71,
+    "cost_brl_total": 0.089927,
+    "by_case": {
+      "C05": {
+        "statuses": [
+          "respondido",
+          "respondido",
+          "respondido"
+        ],
+        "status_agreement": 1.0,
+        "checks_rate_mean": 1.0,
+        "checks_rate_std": 0.0,
+        "full_pass_runs": "3/3",
+        "out_tokens_mean": 438.0,
+        "out_tokens_std": 13.49,
+        "latency_median_ms": 7722.34,
+        "latency_std_ms": 2545.3
+      },
+      "C09": {
+        "statuses": [
+          "respondido",
+          "respondido",
+          "respondido"
+        ],
+        "status_agreement": 1.0,
+        "checks_rate_mean": 1.0,
+        "checks_rate_std": 0.0,
+        "full_pass_runs": "3/3",
+        "out_tokens_mean": 249.0,
+        "out_tokens_std": 10.03,
+        "latency_median_ms": 3041.08,
+        "latency_std_ms": 1770.61
+      },
+      "C10": {
+        "statuses": [
+          "informacao_ausente",
+          "informacao_ausente",
+          "informacao_ausente"
+        ],
+        "status_agreement": 1.0,
+        "checks_rate_mean": 1.0,
+        "checks_rate_std": 0.0,
+        "full_pass_runs": "3/3",
+        "out_tokens_mean": 116.0,
+        "out_tokens_std": 14.17,
+        "latency_median_ms": 1063.01,
+        "latency_std_ms": 281.98
+      }
+    }
+  }
+}

@@ -112,6 +112,43 @@ INTERMEDIARIO_CONFIGS: dict[str, GenerationConfigSpec] = {
 }
 
 
+RAG_RETRIEVAL_MODE = "dense"
+RAG_TOP_K = 8
+
+AVANCADO_CONFIGS: dict[str, GenerationConfigSpec] = {
+    "cfg_a_rag_texto": GenerationConfigSpec(
+        config_id="cfg_a_rag_texto",
+        description="RAG (Dense top_k=8) — saída em texto livre objetivo (temp=0.1)",
+        model=GEMINI_MODEL,
+        temperature=0.1,
+        top_p=0.95,
+        max_output_tokens=700,
+        output_format="text",
+        response_mime_type="text/plain",
+    ),
+    "cfg_b_rag_json": GenerationConfigSpec(
+        config_id="cfg_b_rag_json",
+        description="RAG (Dense top_k=8) — JSON estruturado via schema (temp=0.1)",
+        model=GEMINI_MODEL,
+        temperature=0.1,
+        top_p=0.95,
+        max_output_tokens=700,
+        output_format="json",
+        response_mime_type="application/json",
+    ),
+    "cfg_c_rag_json_temp_0_7": GenerationConfigSpec(
+        config_id="cfg_c_rag_json_temp_0_7",
+        description="RAG (Dense top_k=8) — JSON estruturado via schema (temp=0.7)",
+        model=GEMINI_MODEL,
+        temperature=0.7,
+        top_p=0.95,
+        max_output_tokens=700,
+        output_format="json",
+        response_mime_type="application/json",
+    ),
+}
+
+
 def load_pricing_reference() -> dict:
     rubric_path = CASES_DIR / "rubric.json"
     rubric = json.loads(rubric_path.read_text(encoding="utf-8"))

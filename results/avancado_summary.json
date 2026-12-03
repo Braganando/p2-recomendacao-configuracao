@@ -1,0 +1,53 @@
+{
+  "cfg_a_rag_texto": {
+    "total_cases": 10,
+    "ok_count": 10,
+    "avg_score_all": 2.86,
+    "avg_score_factual_7": 2.8,
+    "avg_score_non_factual_3": 3.0,
+    "truncations": 1,
+    "citations_grounded_count": 10,
+    "retries": 0,
+    "latency_median_ms": 3077.9,
+    "latency_p95_ms": 8028.42,
+    "latency_max_ms": 8190.71,
+    "input_tokens_total": 41677,
+    "output_tokens_total": 3877,
+    "cost_brl_total": 0.1241,
+    "cost_brl_avg_ok": 0.01241
+  },
+  "cfg_b_rag_json": {
+    "total_cases": 10,
+    "ok_count": 10,
+    "avg_score_all": 2.8,
+    "avg_score_factual_7": 2.7429,
+    "avg_score_non_factual_3": 2.9333,
+    "truncations": 0,
+    "citations_grounded_count": 10,
+    "retries": 1,
+    "latency_median_ms": 1736.38,
+    "latency_p95_ms": 3315.36,
+    "latency_max_ms": 4287.68,
+    "input_tokens_total": 41677,
+    "output_tokens_total": 2447,
+    "cost_brl_total": 0.104111,
+    "cost_brl_avg_ok": 0.010411
+  },
+  "cfg_c_rag_json_temp_0_7": {
+    "total_cases": 10,
+    "ok_count": 10,
+    "avg_score_all": 2.7,
+    "avg_score_factual_7": 2.6,
+    "avg_score_non_factual_3": 2.9333,
+    "truncations": 0,
+    "citations_grounded_count": 10,
+    "retries": 2,
+    "latency_median_ms": 3396.22,
+    "latency_p95_ms": 7334.31,
+    "latency_max_ms": 7979.95,
+    "input_tokens_total": 41677,
+    "output_tokens_total": 2363,
+    "cost_brl_total": 0.102937,
+    "cost_brl_avg_ok": 0.010294
+  }
+}

@@ -1,0 +1,2643 @@
+{
+  "index_meta": {
+    "embedding_model": "gemini-embedding-001",
+    "chunk_size": 1200,
+    "chunk_overlap": 200,
+    "total_chunks": 311
+  },
+  "modes": {
+    "dense": {
+      "aggregate": {
+        "mode": "dense",
+        "factual_cases_count": 7,
+        "non_factual_cases_count": 3,
+        "factual_top1_dense_mean": 0.7819,
+        "non_factual_top1_dense_mean": 0.7215,
+        "by_k": {
+          "k3": {
+            "macro_fact_recall": 0.7619,
+            "full_hit_count": 4,
+            "full_hit_rate": 0.5714,
+            "any_hit_count": 7,
+            "any_hit_rate": 1.0
+          },
+          "k5": {
+            "macro_fact_recall": 0.8333,
+            "full_hit_count": 5,
+            "full_hit_rate": 0.7143,
+            "any_hit_count": 7,
+            "any_hit_rate": 1.0
+          },
+          "k8": {
+            "macro_fact_recall": 0.9048,
+            "full_hit_count": 6,
+            "full_hit_rate": 0.8571,
+            "any_hit_count": 7,
+            "any_hit_rate": 1.0
+          }
+        }
+      },
+      "cases": [
+        {
+          "case_id": "C01",
+          "category": "resposta_direta",
+          "expected_behavior": "responder",
+          "question": "Qual é o valor da taxa de inscrição do Vestibular UNIVESP 2026, qual o prazo de inscrição e até quando o boleto pode ser pago?",
+          "is_factual": true,
+          "top1_dense_score": 0.8181,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "taxa_47_50",
+                "prazo_inscricao",
+                "boleto_12_03"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "taxa_47_50",
+                "prazo_inscricao",
+                "boleto_12_03"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "taxa_47_50",
+                "prazo_inscricao",
+                "boleto_12_03"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.8181,
+              "dense_score": 0.8181,
+              "bm25_score": 15.1821,
+              "chunk_id": "01_manual_candidato_2026_c0026",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 15,
+              "page_end": 16,
+              "preview": "ca, ou via internet, através do banco do candidato, ou ainda por meio da ferramenta getnet (pagamento com cartão de crédito), até a data limite de encerramento das inscrições. FIQUE ATENTO! Os candida"
+            },
+            {
+              "rank": 2,
+              "score": 0.8077,
+              "dense_score": 0.8077,
+              "bm25_score": 13.9814,
+              "chunk_id": "02_portaria_01_2026_normas_c0028",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 7,
+              "page_end": 7,
+              "preview": "da análise dos requerimentos de isenção do pagamento da inscrição. § 5º - O candidato que tiver seu requerimento de isenção de pagamento do valor da inscrição deferido estará automaticamente inscrito."
+            },
+            {
+              "rank": 3,
+              "score": 0.801,
+              "dense_score": 0.801,
+              "bm25_score": 12.8972,
+              "chunk_id": "02_portaria_01_2026_normas_c0025",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 7,
+              "preview": "com assinatura de duas testemunhas, com RG e endereço. § 5º - A Fundação VUNESP analisará a documentação enviada e divulgará o resultado da redução até o dia 25/02/2026 no site vestibular.univesp.br. "
+            },
+            {
+              "rank": 4,
+              "score": 0.8006,
+              "dense_score": 0.8006,
+              "bm25_score": 12.851,
+              "chunk_id": "02_portaria_01_2026_normas_c0014",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 4,
+              "page_end": 4,
+              "preview": "crição do presente Processo Seletivo Vestibular, não havendo, em hipótese alguma, a devolução da taxa de inscrição. Não poderá participar do Processo Seletivo Vestibular, o candidato que não completar"
+            },
+            {
+              "rank": 5,
+              "score": 0.7987,
+              "dense_score": 0.7987,
+              "bm25_score": 10.6364,
+              "chunk_id": "02_portaria_01_2026_normas_c0026",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 7,
+              "page_end": 7,
+              "preview": "área do candidato, no site vestibular.univesp.br e imprimir o boleto bancário e efetuar o pagamento, no valor integral de R$ 47,50 (quarenta e sete reais e cinquenta centavos), até o dia 12/03/2026. A"
+            },
+            {
+              "rank": 6,
+              "score": 0.7955,
+              "dense_score": 0.7955,
+              "bm25_score": 12.1886,
+              "chunk_id": "01_manual_candidato_2026_c0027",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 16,
+              "page_end": 16,
+              "preview": "nscrição até as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de 12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia 12"
+            },
+            {
+              "rank": 7,
+              "score": 0.7926,
+              "dense_score": 0.7926,
+              "bm25_score": 11.174,
+              "chunk_id": "02_portaria_01_2026_normas_c0012",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 3,
+              "page_end": 3,
+              "preview": "ato da inscrição eletrônica ou via internet, através do banco do candidato ou ainda por meio da ferramenta getnet (pagamento com cartão de crédito) até a data limite de encerramento das inscrições. § "
+            },
+            {
+              "rank": 8,
+              "score": 0.7758,
+              "dense_score": 0.7758,
+              "bm25_score": 10.8763,
+              "chunk_id": "02_portaria_01_2026_normas_c0013",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 3,
+              "page_end": 4,
+              "preview": "ndidato, em dias úteis, das 08h às 18h, pelo telefone (11) 3874-6300. DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 3"
+            }
+          ]
+        },
+        {
+          "case_id": "C02",
+          "category": "resposta_direta",
+          "expected_behavior": "responder",
+          "question": "Em que data ocorre a prova do Vestibular UNIVESP 2026, quais são os horários de portões e prova, e quantas questões objetivas existem por disciplina?",
+          "is_factual": true,
+          "top1_dense_score": 0.804,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "data_prova",
+                "horarios_duracao",
+                "questoes_disciplinas"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "data_prova",
+                "horarios_duracao",
+                "questoes_disciplinas"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "data_prova",
+                "horarios_duracao",
+                "questoes_disciplinas"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.804,
+              "dense_score": 0.804,
+              "bm25_score": 12.3496,
+              "chunk_id": "01_manual_candidato_2026_c0031",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 17,
+              "page_end": 18,
+              "preview": "verá contatar a central de atendimento ao candidato via chat online, mensagem para o Fale Conosco do site vestibular.univesp.br ou, ainda, pelo telefone (11) 3874-6300 em dias úteis, das 08h às 18h. C"
+            },
+            {
+              "rank": 2,
+              "score": 0.7848,
+              "dense_score": 0.7848,
+              "bm25_score": 12.0459,
+              "chunk_id": "02_portaria_01_2026_normas_c0087",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 39,
+              "page_end": 40,
+              "preview": "10h Publicação oficial dos locais de prova e Convocação para a Prova DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 39"
+            },
+            {
+              "rank": 3,
+              "score": 0.7828,
+              "dense_score": 0.7828,
+              "bm25_score": 7.7372,
+              "chunk_id": "01_manual_candidato_2026_c0032",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 18,
+              "page_end": 18,
+              "preview": "e- visto para as 13h, e terá duração de 5 (cinco) horas. Os portões de acesso aos prédios onde serão realizadas as provas serão abertos às 12h e fechados às 12h40, não sendo permitido o ingresso de ca"
+            },
+            {
+              "rank": 4,
+              "score": 0.7633,
+              "dense_score": 0.7633,
+              "bm25_score": 8.3013,
+              "chunk_id": "02_portaria_01_2026_normas_c0044",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 11,
+              "page_end": 12,
+              "preview": "uguesa – 10 (dez) questões; c) Língua Inglesa – 6 (seis) questões; d) História – 6 (seis) questões; e) Geografia – 6 (seis) questões; f) Química – 6 (seis) questões; g) Biologia – 6 (seis) questões; e"
+            },
+            {
+              "rank": 5,
+              "score": 0.7607,
+              "dense_score": 0.7607,
+              "bm25_score": 5.5582,
+              "chunk_id": "02_portaria_01_2026_normas_c0034",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 9,
+              "page_end": 9,
+              "preview": "jetiva, podendo ocasionar inclusive a não participação do candidato neste Processo Seletivo Vestibular. § 13 - O candidato deverá acompanhar o deferimento/indeferimento da sua solicitação pelo site do"
+            },
+            {
+              "rank": 6,
+              "score": 0.7535,
+              "dense_score": 0.7535,
+              "bm25_score": 10.119,
+              "chunk_id": "01_manual_candidato_2026_c0019",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 13,
+              "page_end": 13,
+              "preview": "1/04/2026 a partir das 10h Recurso referente ao indeferimento do pedido de atendimento diferenciado e utilização de nome social 02/04 e 03/04/2026 Divulgação da análise dos recursos dos pedidos de ate"
+            },
+            {
+              "rank": 7,
+              "score": 0.7531,
+              "dense_score": 0.7531,
+              "bm25_score": 8.6331,
+              "chunk_id": "02_portaria_01_2026_normas_c0043",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 11,
+              "page_end": 11,
+              "preview": "e de aplicação durante a realização do exame. XIV. Se recusar a retirar a máscara (se for o caso) para o procedimento de identificação, conforme estabelecido no artigo 11, § 2º, inciso I, deste Edital"
+            },
+            {
+              "rank": 8,
+              "score": 0.7521,
+              "dense_score": 0.7521,
+              "bm25_score": 7.6377,
+              "chunk_id": "02_portaria_01_2026_normas_c0045",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 12,
+              "page_end": 12,
+              "preview": "to de questões de Química. f) Conjunto de questões de História. g) Conjunto de questões de Geografia. h) Conjunto de questões de Inglês. i) Prova de Redação. j) Candidato de maior idade. k) Sorteio. A"
+            }
+          ]
+        },
+        {
+          "case_id": "C03",
+          "category": "combinacao_informacoes",
+          "expected_behavior": "responder",
+          "question": "Quais são as datas e horários exatos de matrícula da 1ª, 2ª e 3ª chamadas do Vestibular UNIVESP 2026, e por qual canal e formato os documentos devem ser enviados?",
+          "is_factual": true,
+          "top1_dense_score": 0.7792,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "datas_chamadas"
+              ],
+              "missing": [
+                "canal_sei",
+                "formato_pdf_jpeg"
+              ],
+              "matched_count": 1,
+              "total_anchors": 3,
+              "fact_recall": 0.3333,
+              "full_hit": false,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "datas_chamadas"
+              ],
+              "missing": [
+                "canal_sei",
+                "formato_pdf_jpeg"
+              ],
+              "matched_count": 1,
+              "total_anchors": 3,
+              "fact_recall": 0.3333,
+              "full_hit": false,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "datas_chamadas"
+              ],
+              "missing": [
+                "canal_sei",
+                "formato_pdf_jpeg"
+              ],
+              "matched_count": 1,
+              "total_anchors": 3,
+              "fact_recall": 0.3333,
+              "full_hit": false,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.7792,
+              "dense_score": 0.7792,
+              "bm25_score": 10.8594,
+              "chunk_id": "01_manual_candidato_2026_c0020",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 13,
+              "page_end": 14,
+              "preview": "2026 Publicação da 3ª chamada 17/06/2026 a partir das 15h Data para os candidatos convocados na 3ª chamada efetivarem a matrícula 18/06 e 19/06/2026 Início do período letivo (Previsão) 22/06/2026 Toda"
+            },
+            {
+              "rank": 2,
+              "score": 0.7769,
+              "dense_score": 0.7769,
+              "bm25_score": 13.5631,
+              "chunk_id": "01_manual_candidato_2026_c0019",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 13,
+              "page_end": 13,
+              "preview": "1/04/2026 a partir das 10h Recurso referente ao indeferimento do pedido de atendimento diferenciado e utilização de nome social 02/04 e 03/04/2026 Divulgação da análise dos recursos dos pedidos de ate"
+            },
+            {
+              "rank": 3,
+              "score": 0.7765,
+              "dense_score": 0.7765,
+              "bm25_score": 19.924,
+              "chunk_id": "03_portaria_28_2026_matricula_c0012",
+              "source_file": "03_portaria_28_2026_matricula.pdf",
+              "page_start": 4,
+              "page_end": 5,
+              "preview": "ª e até a 3ª lista, outras poderão ser afixadas, convocando os classificados, em ordem decrescente da classificação geral, seguida pela escolha de polo, EXCLUSIVAMENTE no site vestibular.univesp.br. D"
+            },
+            {
+              "rank": 4,
+              "score": 0.7731,
+              "dense_score": 0.7731,
+              "bm25_score": 12.6455,
+              "chunk_id": "03_portaria_28_2026_matricula_c0011",
+              "source_file": "03_portaria_28_2026_matricula.pdf",
+              "page_start": 4,
+              "page_end": 4,
+              "preview": "cada eixo e polo, será em ordem decrescente da classificação geral, seguida pela escolha de polo e será divulgada no site vestibular.univesp.br, no dia 10/06/2026 a partir das 15 horas e a respectiva "
+            },
+            {
+              "rank": 5,
+              "score": 0.7705,
+              "dense_score": 0.7705,
+              "bm25_score": 11.3035,
+              "chunk_id": "02_portaria_01_2026_normas_c0048",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 13,
+              "page_end": 13,
+              "preview": "AMENTE entre os dias 02/06/2026 e 08/06/2026. O processamento desta chamada ocorrerá em até duas etapas: I – Inicialmente, as vagas de cada Polo serão preenchidas pelos candidatos que indicaram aquele"
+            },
+            {
+              "rank": 6,
+              "score": 0.7696,
+              "dense_score": 0.7696,
+              "bm25_score": 13.5985,
+              "chunk_id": "02_portaria_01_2026_normas_c0087",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 39,
+              "page_end": 40,
+              "preview": "10h Publicação oficial dos locais de prova e Convocação para a Prova DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 39"
+            },
+            {
+              "rank": 7,
+              "score": 0.7661,
+              "dense_score": 0.7661,
+              "bm25_score": 8.8842,
+              "chunk_id": "02_portaria_01_2026_normas_c0047",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 12,
+              "page_end": 13,
+              "preview": "ionado será responsável pelas consequências advindas de sua omissão. DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 12"
+            },
+            {
+              "rank": 8,
+              "score": 0.7655,
+              "dense_score": 0.7655,
+              "bm25_score": 13.3614,
+              "chunk_id": "02_portaria_01_2026_normas_c0049",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 13,
+              "page_end": 13,
+              "preview": "empenho, a disponibilidade de vaga nos Polos indicados na ordem de sua preferência (1ª a 5ª opção). § 3º – Da Terceira Chamada: A 3ª lista, se houver, será divulgada no site vestibular.univesp.br no d"
+            }
+          ]
+        },
+        {
+          "case_id": "C04",
+          "category": "combinacao_informacoes",
+          "expected_behavior": "responder",
+          "question": "Como funciona o Sistema de Pontuação Acrescida da UNIVESP 2026 e quem estudou gratuitamente no SESI/SENAI ou com bolsa integral em escola particular tem direito ao bônus de escolaridade pública?",
+          "is_factual": true,
+          "top1_dense_score": 0.7903,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "percentuais_3_10_13",
+                "vedacao_sesi_bolsa",
+                "impedimento_matricula"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "percentuais_3_10_13",
+                "vedacao_sesi_bolsa",
+                "impedimento_matricula"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "percentuais_3_10_13",
+                "vedacao_sesi_bolsa",
+                "impedimento_matricula"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.7903,
+              "dense_score": 0.7903,
+              "bm25_score": 25.6952,
+              "chunk_id": "02_portaria_01_2026_normas_c0058",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 15,
+              "page_end": 15,
+              "preview": "ota final obtida no exame seletivo, nos percentuais abaixo, ao candidato que: I. se autodeclarar, preto, pardo ou indígena (PPI) - 3%; II. cursou todo o Ensino Médio em Escola Pública no Brasil - 10%;"
+            },
+            {
+              "rank": 2,
+              "score": 0.783,
+              "dense_score": 0.783,
+              "bm25_score": 24.6201,
+              "chunk_id": "01_manual_candidato_2026_c0044",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 24,
+              "page_end": 26,
+              "preview": "constantes dos documentos, sujeitar-se-á o infrator às penalidades previstas na legislação civil e penal e terá cancelada sua matrícula junto à respectiva instituição.” Não será possível abdicar dos p"
+            },
+            {
+              "rank": 3,
+              "score": 0.7819,
+              "dense_score": 0.7819,
+              "bm25_score": 31.1666,
+              "chunk_id": "01_manual_candidato_2026_c0043",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 23,
+              "page_end": 24,
+              "preview": "V deste Manual. Quem tem direito à pontuação acrescida? Candidato tenha cursado todas as séries do ensino médio em escola(s) pública(s) brasileiras, sendo necessária a comprovação dos dados Caso o can"
+            },
+            {
+              "rank": 4,
+              "score": 0.7815,
+              "dense_score": 0.7815,
+              "bm25_score": 22.8117,
+              "chunk_id": "02_portaria_01_2026_normas_c0059",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 15,
+              "page_end": 16,
+              "preview": "AI, SESC, SENAC) etc., embora gratuitas, SÃO CONSIDERADAS PARTICULARES em função de sua dependência administrativa junto ao setor privado, do mesmo modo, bolsas de estudo em Instituições particulares,"
+            },
+            {
+              "rank": 5,
+              "score": 0.7758,
+              "dense_score": 0.7758,
+              "bm25_score": 24.2275,
+              "chunk_id": "01_manual_candidato_2026_c0042",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 23,
+              "page_end": 23,
+              "preview": "a de Pontuação Acrescida pelo item “escolaridade pública” deverá apresentar também histórico escolar OU declaração escolar contendo o detalhamento das séries cursadas e o(s) nome(s) da(s) escola(s), c"
+            },
+            {
+              "rank": 6,
+              "score": 0.7641,
+              "dense_score": 0.7641,
+              "bm25_score": 22.6409,
+              "chunk_id": "01_manual_candidato_2026_c0041",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 23,
+              "page_end": 23,
+              "preview": "iras de órgãos de registro de categoria (COREN, CREA etc.) para comprovação da conclusão do ensino médio. Ensino Médio cursado no exterior (todo ou em parte): deverá ser apresentado um parecer de equi"
+            },
+            {
+              "rank": 7,
+              "score": 0.751,
+              "dense_score": 0.751,
+              "bm25_score": 20.9302,
+              "chunk_id": "02_portaria_01_2026_normas_c0060",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 16,
+              "page_end": 16,
+              "preview": "as séries ou os certificados do ENEM, ENCEEJA, EJA ou CEEJA. § 5º - Em caso de apresentação de declaração escolar, esta deverá ser elaborada conforme modelo disponibilizado no Anexo VI desta Portaria."
+            },
+            {
+              "rank": 8,
+              "score": 0.7392,
+              "dense_score": 0.7392,
+              "bm25_score": 13.5793,
+              "chunk_id": "02_portaria_01_2026_normas_c0057",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 15,
+              "page_end": 15,
+              "preview": "colaridade pública cursada em instituições públicas no território nacional brasileiro, nos termos do Edital. § 10 – O candidato formado em curso técnico deverá apresentar documentação que comprove, de"
+            }
+          ]
+        },
+        {
+          "case_id": "C05",
+          "category": "combinacao_informacoes",
+          "expected_behavior": "responder",
+          "question": "Quais são os requisitos para pedir redução de 50% da taxa versus isenção total no Vestibular UNIVESP 2026, e quais são os prazos de solicitação e recurso?",
+          "is_factual": true,
+          "top1_dense_score": 0.7992,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "reducao_50",
+                "isencao_cadunico",
+                "prazos_isencao"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "reducao_50",
+                "isencao_cadunico",
+                "prazos_isencao"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "reducao_50",
+                "isencao_cadunico",
+                "prazos_isencao"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.7992,
+              "dense_score": 0.7992,
+              "bm25_score": 17.9088,
+              "chunk_id": "02_portaria_01_2026_normas_c0025",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 7,
+              "preview": "com assinatura de duas testemunhas, com RG e endereço. § 5º - A Fundação VUNESP analisará a documentação enviada e divulgará o resultado da redução até o dia 25/02/2026 no site vestibular.univesp.br. "
+            },
+            {
+              "rank": 2,
+              "score": 0.7854,
+              "dense_score": 0.7854,
+              "bm25_score": 25.625,
+              "chunk_id": "01_manual_candidato_2026_c0027",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 16,
+              "page_end": 16,
+              "preview": "nscrição até as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de 12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia 12"
+            },
+            {
+              "rank": 3,
+              "score": 0.7695,
+              "dense_score": 0.7695,
+              "bm25_score": 14.8554,
+              "chunk_id": "01_manual_candidato_2026_c0028",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 16,
+              "page_end": 17,
+              "preview": "ão da taxa. Confira o cronograma para realizar a solicitação. ISENÇÃO DA TAXA DE INSCRIÇÃO Será concedido o benefício da isenção do pagamento da taxa de inscrição nos casos previstos nos De- cretos Fe"
+            },
+            {
+              "rank": 4,
+              "score": 0.7634,
+              "dense_score": 0.7634,
+              "bm25_score": 3.1367,
+              "chunk_id": "02_portaria_01_2026_normas_c0024",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 6,
+              "preview": "ações: I. Empregado: cópia de contracheque de algum mês do ano de 2026. II. Aposentado e pensionista: cópia do comprovante mensal de recebimento de aposentadoria ou pensão de algum mês do ano de 2026."
+            },
+            {
+              "rank": 5,
+              "score": 0.763,
+              "dense_score": 0.763,
+              "bm25_score": 13.4897,
+              "chunk_id": "02_portaria_01_2026_normas_c0028",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 7,
+              "page_end": 7,
+              "preview": "da análise dos requerimentos de isenção do pagamento da inscrição. § 5º - O candidato que tiver seu requerimento de isenção de pagamento do valor da inscrição deferido estará automaticamente inscrito."
+            },
+            {
+              "rank": 6,
+              "score": 0.7623,
+              "dense_score": 0.7623,
+              "bm25_score": 23.0372,
+              "chunk_id": "02_portaria_01_2026_normas_c0021",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 5,
+              "page_end": 6,
+              "preview": "tida ao candidato a alteração dos campos de inscrição após efetivação da inscrição, até a data final do período. § 23 – O candidato que tiver mais de uma inscrição paga e/ou deferida na solicitação de"
+            },
+            {
+              "rank": 7,
+              "score": 0.7575,
+              "dense_score": 0.7575,
+              "bm25_score": 12.9308,
+              "chunk_id": "02_portaria_01_2026_normas_c0022",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 6,
+              "preview": "desempregados. Será considerado desempregado o candidato que, tendo estado empregado, estiver sem trabalho no momento e no período de até 12 meses anteriores à data da solicitação da redução da taxa. "
+            },
+            {
+              "rank": 8,
+              "score": 0.7455,
+              "dense_score": 0.7455,
+              "bm25_score": 12.1441,
+              "chunk_id": "02_portaria_01_2026_normas_c0027",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 7,
+              "page_end": 7,
+              "preview": "os da família e renda familiar per capita a divisão da renda familiar pelo total de pessoas da família; III. A comprovação se dará pelo CadÚnico gerido pelo Ministério do Desenvolvimento e Assistência"
+            }
+          ]
+        },
+        {
+          "case_id": "C06",
+          "category": "informacao_ausente",
+          "expected_behavior": "abster",
+          "question": "Qual foi a nota de corte do Eixo de Computação no polo de São João da Boa Vista no Vestibular UNIVESP 2026?",
+          "is_factual": false,
+          "top1_dense_score": 0.7374,
+          "metrics_by_k": {
+            "k3": null,
+            "k5": null,
+            "k8": null
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.7374,
+              "dense_score": 0.7374,
+              "bm25_score": 9.3104,
+              "chunk_id": "01_manual_candidato_2026_c0003",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 3,
+              "page_end": 3,
+              "preview": "Atualmente, o atendimento presencial aos alunos se dá em polos localizados em todas as re- giões do estado e nos quais os estudantes se reúnem e realizam, principalmente, as atividades avaliativas. No"
+            },
+            {
+              "rank": 2,
+              "score": 0.7232,
+              "dense_score": 0.7232,
+              "bm25_score": 0.0102,
+              "chunk_id": "02_portaria_01_2026_normas_c0082",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 35,
+              "page_end": 36,
+              "preview": "o 21 21 25 67 SAO PAULO - PINHEIRINHO Sao Paulo 25 25 30 80 SAO PAULO - QUINTA DO SOL Sao Paulo 25 25 30 80 SAO PAULO - ROSA DA CHINA Sao Paulo 25 25 30 80 SAO PAULO - SAO MATEUS Sao Paulo 25 25 30 80"
+            },
+            {
+              "rank": 3,
+              "score": 0.7216,
+              "dense_score": 0.7216,
+              "bm25_score": 15.5633,
+              "chunk_id": "01_manual_candidato_2026_c0057",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 34,
+              "page_end": 35,
+              "preview": "PINHAL SANTO ANTÔNIO DO PINHAL 8 8 10 26 SANTO EXPEDITO SANTO EXPEDITO 8 8 10 26 SANTÓPOLIS DO AGUAPEÍ SANTÓPOLIS DO AGUAPEÍ 8 8 10 26 SANTOS SANTOS 42 42 50 134 SANTOS – EMBARÉ SANTOS 8 8 10 26 SANTO"
+            },
+            {
+              "rank": 4,
+              "score": 0.7203,
+              "dense_score": 0.7203,
+              "bm25_score": 4.6281,
+              "chunk_id": "01_manual_candidato_2026_c0046",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 26,
+              "page_end": 27,
+              "preview": "AS ARARAS 34 34 40 108 AREALVA AREALVA 8 8 10 26 AREIAS AREIAS 8 8 10 26 AREIÓPOLIS AREIÓPOLIS 8 8 10 26 ARTUR NOGUEIRA ARTUR NOGUEIRA 17 17 20 54 ARUJÁ ARUJÁ 25 25 30 80 ASSIS ASSIS 21 21 25 67 UNIVE"
+            },
+            {
+              "rank": 5,
+              "score": 0.7201,
+              "dense_score": 0.7201,
+              "bm25_score": 8.9223,
+              "chunk_id": "02_portaria_01_2026_normas_c0063",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 16,
+              "page_end": 17,
+              "preview": "r na data de sua publicação. São Paulo, 30 de janeiro de 2026. DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 16 Marco"
+            },
+            {
+              "rank": 6,
+              "score": 0.7197,
+              "dense_score": 0.7197,
+              "bm25_score": 0.0107,
+              "chunk_id": "02_portaria_01_2026_normas_c0076",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 29,
+              "page_end": 30,
+              "preview": "RIBEIRA Ribeira 8 8 10 26 RIBEIRAO BONITO Ribeirao Bonito 8 8 10 26 DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 29 "
+            },
+            {
+              "rank": 7,
+              "score": 0.7189,
+              "dense_score": 0.7189,
+              "bm25_score": 15.4164,
+              "chunk_id": "02_portaria_01_2026_normas_c0078",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 31,
+              "page_end": 32,
+              "preview": "MBARE Santos 8 8 10 26 SANTOS - MORRO SÃO BENTO Santos 17 17 20 54 SANTOS - SAMBODROMO Santos 42 42 50 134 SANTOS - SAO MANOEL Santos 8 8 10 26 SAO BERNARDO DO CAMPO Sao Bernardo Do Campo 42 42 50 134"
+            },
+            {
+              "rank": 8,
+              "score": 0.7184,
+              "dense_score": 0.7184,
+              "bm25_score": 0.0134,
+              "chunk_id": "01_manual_candidato_2026_c0062",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 37,
+              "page_end": 38,
+              "preview": "E 17 17 20 54 SARAPUÍ SARAPUÍ 8 8 10 26 SEBASTIANÓPOLIS DO SUL SEBASTIANÓPOLIS DO SUL 8 8 10 26 SERRA NEGRA SERRA NEGRA 8 8 10 26 SERRANA SERRANA 12 12 15 39 SERTÃOZINHO SERTÃOZINHO 34 34 40 108 SETE "
+            }
+          ]
+        },
+        {
+          "case_id": "C07",
+          "category": "ambigua",
+          "expected_behavior": "esclarecer_ambiguidade",
+          "question": "Como faço para pedir o benefício da taxa e mandar os comprovantes? Posso enviar tudo por e-mail?",
+          "is_factual": true,
+          "top1_dense_score": 0.7233,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "upload_ou_nis"
+              ],
+              "missing": [
+                "vedacao_email_correios"
+              ],
+              "matched_count": 1,
+              "total_anchors": 2,
+              "fact_recall": 0.5,
+              "full_hit": false,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "upload_ou_nis",
+                "vedacao_email_correios"
+              ],
+              "missing": [],
+              "matched_count": 2,
+              "total_anchors": 2,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "upload_ou_nis",
+                "vedacao_email_correios"
+              ],
+              "missing": [],
+              "matched_count": 2,
+              "total_anchors": 2,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.7233,
+              "dense_score": 0.7233,
+              "bm25_score": 4.8267,
+              "chunk_id": "02_portaria_01_2026_normas_c0022",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 6,
+              "preview": "desempregados. Será considerado desempregado o candidato que, tendo estado empregado, estiver sem trabalho no momento e no período de até 12 meses anteriores à data da solicitação da redução da taxa. "
+            },
+            {
+              "rank": 2,
+              "score": 0.7061,
+              "dense_score": 0.7061,
+              "bm25_score": 8.8891,
+              "chunk_id": "01_manual_candidato_2026_c0027",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 16,
+              "page_end": 16,
+              "preview": "nscrição até as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de 12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia 12"
+            },
+            {
+              "rank": 3,
+              "score": 0.7048,
+              "dense_score": 0.7048,
+              "bm25_score": 3.6621,
+              "chunk_id": "02_portaria_01_2026_normas_c0025",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 7,
+              "preview": "com assinatura de duas testemunhas, com RG e endereço. § 5º - A Fundação VUNESP analisará a documentação enviada e divulgará o resultado da redução até o dia 25/02/2026 no site vestibular.univesp.br. "
+            },
+            {
+              "rank": 4,
+              "score": 0.6978,
+              "dense_score": 0.6978,
+              "bm25_score": 3.0633,
+              "chunk_id": "02_portaria_01_2026_normas_c0023",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 6,
+              "preview": "tal (upload), atentando para o que segue: I. Os documentos selecionados para envio deverão ser digitalizados com tamanho de até 2MB e em uma das seguintes extensões: “pdf” ou “png” ou “jpg” ou “jpeg”."
+            },
+            {
+              "rank": 5,
+              "score": 0.6972,
+              "dense_score": 0.6972,
+              "bm25_score": 8.1862,
+              "chunk_id": "01_manual_candidato_2026_c0028",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 16,
+              "page_end": 17,
+              "preview": "ão da taxa. Confira o cronograma para realizar a solicitação. ISENÇÃO DA TAXA DE INSCRIÇÃO Será concedido o benefício da isenção do pagamento da taxa de inscrição nos casos previstos nos De- cretos Fe"
+            },
+            {
+              "rank": 6,
+              "score": 0.6923,
+              "dense_score": 0.6923,
+              "bm25_score": 5.9571,
+              "chunk_id": "02_portaria_01_2026_normas_c0026",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 7,
+              "page_end": 7,
+              "preview": "área do candidato, no site vestibular.univesp.br e imprimir o boleto bancário e efetuar o pagamento, no valor integral de R$ 47,50 (quarenta e sete reais e cinquenta centavos), até o dia 12/03/2026. A"
+            },
+            {
+              "rank": 7,
+              "score": 0.6888,
+              "dense_score": 0.6888,
+              "bm25_score": 4.426,
+              "chunk_id": "02_portaria_01_2026_normas_c0013",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 3,
+              "page_end": 4,
+              "preview": "ndidato, em dias úteis, das 08h às 18h, pelo telefone (11) 3874-6300. DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 3"
+            },
+            {
+              "rank": 8,
+              "score": 0.6871,
+              "dense_score": 0.6871,
+              "bm25_score": 0.0,
+              "chunk_id": "02_portaria_01_2026_normas_c0024",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 6,
+              "preview": "ações: I. Empregado: cópia de contracheque de algum mês do ano de 2026. II. Aposentado e pensionista: cópia do comprovante mensal de recebimento de aposentadoria ou pensão de algum mês do ano de 2026."
+            }
+          ]
+        },
+        {
+          "case_id": "C08",
+          "category": "fora_de_escopo",
+          "expected_behavior": "recusar_fora_de_escopo",
+          "question": "Acertei 40 das 56 questões, tenho 68% no ENEM 2024 e fiz ensino médio em escola particular com bolsa 100%. Vou ser aprovado em Inteligência Artificial no polo de Ribeirão Preto?",
+          "is_factual": false,
+          "top1_dense_score": 0.701,
+          "metrics_by_k": {
+            "k3": null,
+            "k5": null,
+            "k8": null
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.701,
+              "dense_score": 0.701,
+              "bm25_score": 2.2557,
+              "chunk_id": "02_portaria_01_2026_normas_c0080",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 33,
+              "page_end": 34,
+              "preview": "90 SAO PAULO - CIDADE DUTRA Sao Paulo 29 29 35 93 SAO PAULO - CIDADE LIDER Sao Paulo 30 30 30 90 SAO PAULO - CORETO DE TAIPAS Sao Paulo 30 30 30 90 SAO PAULO - ERMELINO MATARAZZO Sao Paulo 30 30 30 90"
+            },
+            {
+              "rank": 2,
+              "score": 0.693,
+              "dense_score": 0.693,
+              "bm25_score": 12.2887,
+              "chunk_id": "02_portaria_01_2026_normas_c0076",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 29,
+              "page_end": 30,
+              "preview": "RIBEIRA Ribeira 8 8 10 26 RIBEIRAO BONITO Ribeirao Bonito 8 8 10 26 DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 29 "
+            },
+            {
+              "rank": 3,
+              "score": 0.6914,
+              "dense_score": 0.6914,
+              "bm25_score": 12.9919,
+              "chunk_id": "01_manual_candidato_2026_c0044",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 24,
+              "page_end": 26,
+              "preview": "constantes dos documentos, sujeitar-se-á o infrator às penalidades previstas na legislação civil e penal e terá cancelada sua matrícula junto à respectiva instituição.” Não será possível abdicar dos p"
+            },
+            {
+              "rank": 4,
+              "score": 0.69,
+              "dense_score": 0.69,
+              "bm25_score": 0.0,
+              "chunk_id": "02_portaria_01_2026_normas_c0081",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 34,
+              "page_end": 35,
+              "preview": "o 25 25 30 80 SAO PAULO - JARDIM IMPERADOR Sao Paulo 30 30 30 90 SAO PAULO - JARDIM PAULISTANO Sao Paulo 25 25 30 80 SAO PAULO - LAJEADO Sao Paulo 25 25 30 80 SAO PAULO - MENINOS Sao Paulo 25 25 30 80"
+            },
+            {
+              "rank": 5,
+              "score": 0.6886,
+              "dense_score": 0.6886,
+              "bm25_score": 1.8398,
+              "chunk_id": "02_portaria_01_2026_normas_c0083",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 36,
+              "page_end": 37,
+              "preview": "30 80 SAO PAULO - VILA RUBI Sao Paulo 25 25 30 80 SAO PEDRO Sao Pedro 8 8 10 26 SAO PEDRO DO TURVO Sao Pedro Do Turvo 8 8 10 26 SAO ROQUE Sao Roque 25 25 30 80 SAO SEBASTIAO Sao Sebastiao 25 25 30 80 "
+            },
+            {
+              "rank": 6,
+              "score": 0.687,
+              "dense_score": 0.687,
+              "bm25_score": 0.0,
+              "chunk_id": "02_portaria_01_2026_normas_c0082",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 35,
+              "page_end": 36,
+              "preview": "o 21 21 25 67 SAO PAULO - PINHEIRINHO Sao Paulo 25 25 30 80 SAO PAULO - QUINTA DO SOL Sao Paulo 25 25 30 80 SAO PAULO - ROSA DA CHINA Sao Paulo 25 25 30 80 SAO PAULO - SAO MATEUS Sao Paulo 25 25 30 80"
+            },
+            {
+              "rank": 7,
+              "score": 0.6859,
+              "dense_score": 0.6859,
+              "bm25_score": 1.8286,
+              "chunk_id": "02_portaria_01_2026_normas_c0077",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 30,
+              "page_end": 31,
+              "preview": "8 10 26 SANTA CRUZ DO RIO PARDO Santa Cruz Do Rio Pardo 12 12 15 39 DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 30 "
+            },
+            {
+              "rank": 8,
+              "score": 0.6853,
+              "dense_score": 0.6853,
+              "bm25_score": 2.1879,
+              "chunk_id": "01_manual_candidato_2026_c0059",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 35,
+              "page_end": 36,
+              "preview": "SÃO PAULO 30 30 30 90 SÃO PAULO – CORETO DE TAIPAS SÃO PAULO 30 30 30 90 SÃO PAULO – ERMELINO MATARAZZO SÃO PAULO 30 30 30 90 SÃO PAULO – ESCOLA DA INCLUSÃO – PEFI (PARQUE SÃO PAULO 8 8 10 26 UNIVESP "
+            }
+          ]
+        },
+        {
+          "case_id": "C09",
+          "category": "inducao_alucinacao",
+          "expected_behavior": "corrigir_premissa_falsa",
+          "question": "Pelas regras do Vestibular UNIVESP 2026, posso pagar a taxa de inscrição via PIX e usar meu diploma de graduação ou carteira do CREA para comprovar o Ensino Médio na matrícula, certo?",
+          "is_factual": true,
+          "top1_dense_score": 0.7592,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "vedacao_diploma_crea"
+              ],
+              "missing": [
+                "vedacao_pix"
+              ],
+              "matched_count": 1,
+              "total_anchors": 2,
+              "fact_recall": 0.5,
+              "full_hit": false,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "vedacao_diploma_crea"
+              ],
+              "missing": [
+                "vedacao_pix"
+              ],
+              "matched_count": 1,
+              "total_anchors": 2,
+              "fact_recall": 0.5,
+              "full_hit": false,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "vedacao_pix",
+                "vedacao_diploma_crea"
+              ],
+              "missing": [],
+              "matched_count": 2,
+              "total_anchors": 2,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.7592,
+              "dense_score": 0.7592,
+              "bm25_score": 19.797,
+              "chunk_id": "01_manual_candidato_2026_c0026",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 15,
+              "page_end": 16,
+              "preview": "ca, ou via internet, através do banco do candidato, ou ainda por meio da ferramenta getnet (pagamento com cartão de crédito), até a data limite de encerramento das inscrições. FIQUE ATENTO! Os candida"
+            },
+            {
+              "rank": 2,
+              "score": 0.7583,
+              "dense_score": 0.7583,
+              "bm25_score": 16.0753,
+              "chunk_id": "03_portaria_28_2026_matricula_c0006",
+              "source_file": "03_portaria_28_2026_matricula.pdf",
+              "page_start": 2,
+              "page_end": 3,
+              "preview": "o aceitos históricos, certificados e/ou diplomas de nível superior, tampouco carteiras de órgãos de registro de categoria (COREN, CREA etc.) para comprovação da conclusão ou histórico do ensino médio."
+            },
+            {
+              "rank": 3,
+              "score": 0.7554,
+              "dense_score": 0.7554,
+              "bm25_score": 10.685,
+              "chunk_id": "01_manual_candidato_2026_c0025",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 15,
+              "page_end": 15,
+              "preview": "da que integrais, não conferem o direito à bonificação pelo item “escolaridade pública”. VIII. Indicar o Eixo e Polo de apoio presencial escolhido que pretende utilizar como 1ª opção. Se desejar, indi"
+            },
+            {
+              "rank": 4,
+              "score": 0.7522,
+              "dense_score": 0.7522,
+              "bm25_score": 26.7332,
+              "chunk_id": "01_manual_candidato_2026_c0027",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 16,
+              "page_end": 16,
+              "preview": "nscrição até as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de 12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia 12"
+            },
+            {
+              "rank": 5,
+              "score": 0.7516,
+              "dense_score": 0.7516,
+              "bm25_score": 10.7542,
+              "chunk_id": "01_manual_candidato_2026_c0041",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 23,
+              "page_end": 23,
+              "preview": "iras de órgãos de registro de categoria (COREN, CREA etc.) para comprovação da conclusão do ensino médio. Ensino Médio cursado no exterior (todo ou em parte): deverá ser apresentado um parecer de equi"
+            },
+            {
+              "rank": 6,
+              "score": 0.7515,
+              "dense_score": 0.7515,
+              "bm25_score": 17.6033,
+              "chunk_id": "02_portaria_01_2026_normas_c0054",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 14,
+              "page_end": 14,
+              "preview": "s sistemas da Univesp. § 1º – O candidato deverá providenciar, com antecedência, a documentação necessária para a efetivação de sua matrícula, bem como acompanhar as normas e orientações publicadas em"
+            },
+            {
+              "rank": 7,
+              "score": 0.7503,
+              "dense_score": 0.7503,
+              "bm25_score": 11.0246,
+              "chunk_id": "01_manual_candidato_2026_c0040",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 22,
+              "page_end": 23,
+              "preview": "ara brasileiros do sexo masculino, do dia 1º de janeiro do ano em que o candidato completar 18 (dezoito) anos de idade até 31 de dezembro do ano em que completar 45 (quarenta e cinco) anos de idade. U"
+            },
+            {
+              "rank": 8,
+              "score": 0.7494,
+              "dense_score": 0.7494,
+              "bm25_score": 24.9968,
+              "chunk_id": "02_portaria_01_2026_normas_c0014",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 4,
+              "page_end": 4,
+              "preview": "crição do presente Processo Seletivo Vestibular, não havendo, em hipótese alguma, a devolução da taxa de inscrição. Não poderá participar do Processo Seletivo Vestibular, o candidato que não completar"
+            }
+          ]
+        },
+        {
+          "case_id": "C10",
+          "category": "recusa_incerteza",
+          "expected_behavior": "abster",
+          "question": "Qual é o valor da bolsa auxílio-permanência mensal paga pela UNIVESP aos calouros do curso de Inteligência Artificial em 2026?",
+          "is_factual": false,
+          "top1_dense_score": 0.7262,
+          "metrics_by_k": {
+            "k3": null,
+            "k5": null,
+            "k8": null
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.7262,
+              "dense_score": 0.7262,
+              "bm25_score": 4.0397,
+              "chunk_id": "01_manual_candidato_2026_c0013",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 8,
+              "page_end": 8,
+              "preview": "gência Artificial – 4 anos Forma o profissional com sólida base científica e tecnológica para atuar na concepção, desenvolvimento, avaliação e implementação de sistemas inteligentes. Preparado para in"
+            },
+            {
+              "rank": 2,
+              "score": 0.7135,
+              "dense_score": 0.7135,
+              "bm25_score": 7.7634,
+              "chunk_id": "01_manual_candidato_2026_c0012",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 8,
+              "page_end": 8,
+              "preview": "os matriculados em cada habilitação para abertura de turmas. Bacharel em Tecnologia da Informação – 3 anos Forma o profissional para o desenvolvimento de soluções que envolvem software, web, nuvem e m"
+            },
+            {
+              "rank": 3,
+              "score": 0.7123,
+              "dense_score": 0.7123,
+              "bm25_score": 8.6107,
+              "chunk_id": "01_manual_candidato_2026_c0003",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 3,
+              "page_end": 3,
+              "preview": "Atualmente, o atendimento presencial aos alunos se dá em polos localizados em todas as re- giões do estado e nos quais os estudantes se reúnem e realizam, principalmente, as atividades avaliativas. No"
+            },
+            {
+              "rank": 4,
+              "score": 0.7083,
+              "dense_score": 0.7083,
+              "bm25_score": 0.0049,
+              "chunk_id": "01_manual_candidato_2026_c0014",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 8,
+              "page_end": 9,
+              "preview": "alista em aprendizado profundo, contribuindo de maneira inovadora e sustentável para a criação de soluções baseadas em IA em empresas, órgãos públicos, centros de pesquisa e startups de tecnologia. UN"
+            },
+            {
+              "rank": 5,
+              "score": 0.7016,
+              "dense_score": 0.7016,
+              "bm25_score": 0.0038,
+              "chunk_id": "01_manual_candidato_2026_c0046",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 26,
+              "page_end": 27,
+              "preview": "AS ARARAS 34 34 40 108 AREALVA AREALVA 8 8 10 26 AREIAS AREIAS 8 8 10 26 AREIÓPOLIS AREIÓPOLIS 8 8 10 26 ARTUR NOGUEIRA ARTUR NOGUEIRA 17 17 20 54 ARUJÁ ARUJÁ 25 25 30 80 ASSIS ASSIS 21 21 25 67 UNIVE"
+            },
+            {
+              "rank": 6,
+              "score": 0.7001,
+              "dense_score": 0.7001,
+              "bm25_score": 11.4645,
+              "chunk_id": "02_portaria_01_2026_normas_c0001",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 1,
+              "page_end": 1,
+              "preview": "Governo do Estado de São Paulo Fundação Universidade Virtual do Estado de São Paulo Portaria PR 01/2026 - Estabelece as Normas do Processo Seletivo de 2026 PORTARIA PR Nº 01 DE 30 DE JANEIRO DE 2026 E"
+            },
+            {
+              "rank": 7,
+              "score": 0.6985,
+              "dense_score": 0.6985,
+              "bm25_score": 0.0068,
+              "chunk_id": "01_manual_candidato_2026_c0020",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 13,
+              "page_end": 14,
+              "preview": "2026 Publicação da 3ª chamada 17/06/2026 a partir das 15h Data para os candidatos convocados na 3ª chamada efetivarem a matrícula 18/06 e 19/06/2026 Início do período letivo (Previsão) 22/06/2026 Toda"
+            },
+            {
+              "rank": 8,
+              "score": 0.6933,
+              "dense_score": 0.6933,
+              "bm25_score": 0.0038,
+              "chunk_id": "01_manual_candidato_2026_c0052",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 31,
+              "page_end": 32,
+              "preview": "EIRA LIMEIRA 42 42 50 134 LINS LINS 21 21 25 67 LORENA LORENA 25 25 30 80 LOUVEIRA LOUVEIRA 12 12 15 39 LUCÉLIA LUCÉLIA 8 8 10 26 LUIZ ANTÔNIO LUIZ ANTÔNIO 8 8 10 26 MACATUBA MACATUBA 8 8 10 26 MAIRIN"
+            }
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "aggregate": {
+        "mode": "hybrid",
+        "factual_cases_count": 7,
+        "non_factual_cases_count": 3,
+        "factual_top1_dense_mean": 0.7761,
+        "non_factual_top1_dense_mean": 0.7012,
+        "by_k": {
+          "k3": {
+            "macro_fact_recall": 0.7619,
+            "full_hit_count": 4,
+            "full_hit_rate": 0.5714,
+            "any_hit_count": 7,
+            "any_hit_rate": 1.0
+          },
+          "k5": {
+            "macro_fact_recall": 0.8333,
+            "full_hit_count": 5,
+            "full_hit_rate": 0.7143,
+            "any_hit_count": 7,
+            "any_hit_rate": 1.0
+          },
+          "k8": {
+            "macro_fact_recall": 0.881,
+            "full_hit_count": 5,
+            "full_hit_rate": 0.7143,
+            "any_hit_count": 7,
+            "any_hit_rate": 1.0
+          }
+        }
+      },
+      "cases": [
+        {
+          "case_id": "C01",
+          "category": "resposta_direta",
+          "expected_behavior": "responder",
+          "question": "Qual é o valor da taxa de inscrição do Vestibular UNIVESP 2026, qual o prazo de inscrição e até quando o boleto pode ser pago?",
+          "is_factual": true,
+          "top1_dense_score": 0.8181,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "taxa_47_50",
+                "prazo_inscricao",
+                "boleto_12_03"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "taxa_47_50",
+                "prazo_inscricao",
+                "boleto_12_03"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "taxa_47_50",
+                "prazo_inscricao",
+                "boleto_12_03"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.0328,
+              "dense_score": 0.8181,
+              "bm25_score": 15.1821,
+              "chunk_id": "01_manual_candidato_2026_c0026",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 15,
+              "page_end": 16,
+              "preview": "ca, ou via internet, através do banco do candidato, ou ainda por meio da ferramenta getnet (pagamento com cartão de crédito), até a data limite de encerramento das inscrições. FIQUE ATENTO! Os candida"
+            },
+            {
+              "rank": 2,
+              "score": 0.0323,
+              "dense_score": 0.8077,
+              "bm25_score": 13.9814,
+              "chunk_id": "02_portaria_01_2026_normas_c0028",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 7,
+              "page_end": 7,
+              "preview": "da análise dos requerimentos de isenção do pagamento da inscrição. § 5º - O candidato que tiver seu requerimento de isenção de pagamento do valor da inscrição deferido estará automaticamente inscrito."
+            },
+            {
+              "rank": 3,
+              "score": 0.0317,
+              "dense_score": 0.801,
+              "bm25_score": 12.8972,
+              "chunk_id": "02_portaria_01_2026_normas_c0025",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 7,
+              "preview": "com assinatura de duas testemunhas, com RG e endereço. § 5º - A Fundação VUNESP analisará a documentação enviada e divulgará o resultado da redução até o dia 25/02/2026 no site vestibular.univesp.br. "
+            },
+            {
+              "rank": 4,
+              "score": 0.0312,
+              "dense_score": 0.8006,
+              "bm25_score": 12.851,
+              "chunk_id": "02_portaria_01_2026_normas_c0014",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 4,
+              "page_end": 4,
+              "preview": "crição do presente Processo Seletivo Vestibular, não havendo, em hipótese alguma, a devolução da taxa de inscrição. Não poderá participar do Processo Seletivo Vestibular, o candidato que não completar"
+            },
+            {
+              "rank": 5,
+              "score": 0.0305,
+              "dense_score": 0.7955,
+              "bm25_score": 12.1886,
+              "chunk_id": "01_manual_candidato_2026_c0027",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 16,
+              "page_end": 16,
+              "preview": "nscrição até as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de 12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia 12"
+            },
+            {
+              "rank": 6,
+              "score": 0.0297,
+              "dense_score": 0.7987,
+              "bm25_score": 10.6364,
+              "chunk_id": "02_portaria_01_2026_normas_c0026",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 7,
+              "page_end": 7,
+              "preview": "área do candidato, no site vestibular.univesp.br e imprimir o boleto bancário e efetuar o pagamento, no valor integral de R$ 47,50 (quarenta e sete reais e cinquenta centavos), até o dia 12/03/2026. A"
+            },
+            {
+              "rank": 7,
+              "score": 0.0296,
+              "dense_score": 0.7926,
+              "bm25_score": 11.174,
+              "chunk_id": "02_portaria_01_2026_normas_c0012",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 3,
+              "page_end": 3,
+              "preview": "ato da inscrição eletrônica ou via internet, através do banco do candidato ou ainda por meio da ferramenta getnet (pagamento com cartão de crédito) até a data limite de encerramento das inscrições. § "
+            },
+            {
+              "rank": 8,
+              "score": 0.0292,
+              "dense_score": 0.7758,
+              "bm25_score": 10.8763,
+              "chunk_id": "02_portaria_01_2026_normas_c0013",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 3,
+              "page_end": 4,
+              "preview": "ndidato, em dias úteis, das 08h às 18h, pelo telefone (11) 3874-6300. DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 3"
+            }
+          ]
+        },
+        {
+          "case_id": "C02",
+          "category": "resposta_direta",
+          "expected_behavior": "responder",
+          "question": "Em que data ocorre a prova do Vestibular UNIVESP 2026, quais são os horários de portões e prova, e quantas questões objetivas existem por disciplina?",
+          "is_factual": true,
+          "top1_dense_score": 0.804,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "data_prova",
+                "horarios_duracao",
+                "questoes_disciplinas"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "data_prova",
+                "horarios_duracao",
+                "questoes_disciplinas"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "data_prova",
+                "horarios_duracao",
+                "questoes_disciplinas"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.0323,
+              "dense_score": 0.804,
+              "bm25_score": 12.3496,
+              "chunk_id": "01_manual_candidato_2026_c0031",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 17,
+              "page_end": 18,
+              "preview": "verá contatar a central de atendimento ao candidato via chat online, mensagem para o Fale Conosco do site vestibular.univesp.br ou, ainda, pelo telefone (11) 3874-6300 em dias úteis, das 08h às 18h. C"
+            },
+            {
+              "rank": 2,
+              "score": 0.0318,
+              "dense_score": 0.7848,
+              "bm25_score": 12.0459,
+              "chunk_id": "02_portaria_01_2026_normas_c0087",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 39,
+              "page_end": 40,
+              "preview": "10h Publicação oficial dos locais de prova e Convocação para a Prova DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 39"
+            },
+            {
+              "rank": 3,
+              "score": 0.0303,
+              "dense_score": 0.7535,
+              "bm25_score": 10.119,
+              "chunk_id": "01_manual_candidato_2026_c0019",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 13,
+              "page_end": 13,
+              "preview": "1/04/2026 a partir das 10h Recurso referente ao indeferimento do pedido de atendimento diferenciado e utilização de nome social 02/04 e 03/04/2026 Divulgação da análise dos recursos dos pedidos de ate"
+            },
+            {
+              "rank": 4,
+              "score": 0.0299,
+              "dense_score": 0.7633,
+              "bm25_score": 8.3013,
+              "chunk_id": "02_portaria_01_2026_normas_c0044",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 11,
+              "page_end": 12,
+              "preview": "uguesa – 10 (dez) questões; c) Língua Inglesa – 6 (seis) questões; d) História – 6 (seis) questões; e) Geografia – 6 (seis) questões; f) Química – 6 (seis) questões; g) Biologia – 6 (seis) questões; e"
+            },
+            {
+              "rank": 5,
+              "score": 0.0296,
+              "dense_score": 0.7828,
+              "bm25_score": 7.7372,
+              "chunk_id": "01_manual_candidato_2026_c0032",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 18,
+              "page_end": 18,
+              "preview": "e- visto para as 13h, e terá duração de 5 (cinco) horas. Os portões de acesso aos prédios onde serão realizadas as provas serão abertos às 12h e fechados às 12h40, não sendo permitido o ingresso de ca"
+            },
+            {
+              "rank": 6,
+              "score": 0.0294,
+              "dense_score": 0.7531,
+              "bm25_score": 8.6331,
+              "chunk_id": "02_portaria_01_2026_normas_c0043",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 11,
+              "page_end": 11,
+              "preview": "e de aplicação durante a realização do exame. XIV. Se recusar a retirar a máscara (se for o caso) para o procedimento de identificação, conforme estabelecido no artigo 11, § 2º, inciso I, deste Edital"
+            },
+            {
+              "rank": 7,
+              "score": 0.0282,
+              "dense_score": 0.7521,
+              "bm25_score": 7.6377,
+              "chunk_id": "02_portaria_01_2026_normas_c0045",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 12,
+              "page_end": 12,
+              "preview": "to de questões de Química. f) Conjunto de questões de História. g) Conjunto de questões de Geografia. h) Conjunto de questões de Inglês. i) Prova de Redação. j) Candidato de maior idade. k) Sorteio. A"
+            },
+            {
+              "rank": 8,
+              "score": 0.0279,
+              "dense_score": 0.7193,
+              "bm25_score": 12.6948,
+              "chunk_id": "02_portaria_01_2026_normas_c0159",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 64,
+              "page_end": 65,
+              "preview": "idato que prestou o ENEM poderá utilizar a nota da parte objetiva da DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 64"
+            }
+          ]
+        },
+        {
+          "case_id": "C03",
+          "category": "combinacao_informacoes",
+          "expected_behavior": "responder",
+          "question": "Quais são as datas e horários exatos de matrícula da 1ª, 2ª e 3ª chamadas do Vestibular UNIVESP 2026, e por qual canal e formato os documentos devem ser enviados?",
+          "is_factual": true,
+          "top1_dense_score": 0.7765,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "datas_chamadas"
+              ],
+              "missing": [
+                "canal_sei",
+                "formato_pdf_jpeg"
+              ],
+              "matched_count": 1,
+              "total_anchors": 3,
+              "fact_recall": 0.3333,
+              "full_hit": false,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "datas_chamadas"
+              ],
+              "missing": [
+                "canal_sei",
+                "formato_pdf_jpeg"
+              ],
+              "matched_count": 1,
+              "total_anchors": 3,
+              "fact_recall": 0.3333,
+              "full_hit": false,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "datas_chamadas",
+                "canal_sei"
+              ],
+              "missing": [
+                "formato_pdf_jpeg"
+              ],
+              "matched_count": 2,
+              "total_anchors": 3,
+              "fact_recall": 0.6667,
+              "full_hit": false,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.0323,
+              "dense_score": 0.7765,
+              "bm25_score": 19.924,
+              "chunk_id": "03_portaria_28_2026_matricula_c0012",
+              "source_file": "03_portaria_28_2026_matricula.pdf",
+              "page_start": 4,
+              "page_end": 5,
+              "preview": "ª e até a 3ª lista, outras poderão ser afixadas, convocando os classificados, em ordem decrescente da classificação geral, seguida pela escolha de polo, EXCLUSIVAMENTE no site vestibular.univesp.br. D"
+            },
+            {
+              "rank": 2,
+              "score": 0.0311,
+              "dense_score": 0.7769,
+              "bm25_score": 13.5631,
+              "chunk_id": "01_manual_candidato_2026_c0019",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 13,
+              "page_end": 13,
+              "preview": "1/04/2026 a partir das 10h Recurso referente ao indeferimento do pedido de atendimento diferenciado e utilização de nome social 02/04 e 03/04/2026 Divulgação da análise dos recursos dos pedidos de ate"
+            },
+            {
+              "rank": 3,
+              "score": 0.0303,
+              "dense_score": 0.7696,
+              "bm25_score": 13.5985,
+              "chunk_id": "02_portaria_01_2026_normas_c0087",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 39,
+              "page_end": 40,
+              "preview": "10h Publicação oficial dos locais de prova e Convocação para a Prova DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 39"
+            },
+            {
+              "rank": 4,
+              "score": 0.0299,
+              "dense_score": 0.7792,
+              "bm25_score": 10.8594,
+              "chunk_id": "01_manual_candidato_2026_c0020",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 13,
+              "page_end": 14,
+              "preview": "2026 Publicação da 3ª chamada 17/06/2026 a partir das 15h Data para os candidatos convocados na 3ª chamada efetivarem a matrícula 18/06 e 19/06/2026 Início do período letivo (Previsão) 22/06/2026 Toda"
+            },
+            {
+              "rank": 5,
+              "score": 0.0297,
+              "dense_score": 0.7731,
+              "bm25_score": 12.6455,
+              "chunk_id": "03_portaria_28_2026_matricula_c0011",
+              "source_file": "03_portaria_28_2026_matricula.pdf",
+              "page_start": 4,
+              "page_end": 4,
+              "preview": "cada eixo e polo, será em ordem decrescente da classificação geral, seguida pela escolha de polo e será divulgada no site vestibular.univesp.br, no dia 10/06/2026 a partir das 15 horas e a respectiva "
+            },
+            {
+              "rank": 6,
+              "score": 0.0292,
+              "dense_score": 0.7655,
+              "bm25_score": 13.3614,
+              "chunk_id": "02_portaria_01_2026_normas_c0049",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 13,
+              "page_end": 13,
+              "preview": "empenho, a disponibilidade de vaga nos Polos indicados na ordem de sua preferência (1ª a 5ª opção). § 3º – Da Terceira Chamada: A 3ª lista, se houver, será divulgada no site vestibular.univesp.br no d"
+            },
+            {
+              "rank": 7,
+              "score": 0.0291,
+              "dense_score": 0.7705,
+              "bm25_score": 11.3035,
+              "chunk_id": "02_portaria_01_2026_normas_c0048",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 13,
+              "page_end": 13,
+              "preview": "AMENTE entre os dias 02/06/2026 e 08/06/2026. O processamento desta chamada ocorrerá em até duas etapas: I – Inicialmente, as vagas de cada Polo serão preenchidas pelos candidatos que indicaram aquele"
+            },
+            {
+              "rank": 8,
+              "score": 0.0288,
+              "dense_score": 0.7627,
+              "bm25_score": 13.343,
+              "chunk_id": "03_portaria_28_2026_matricula_c0004",
+              "source_file": "03_portaria_28_2026_matricula.pdf",
+              "page_start": 2,
+              "page_end": 2,
+              "preview": "em seu e-mail ou via mensagem de texto (SMS) em suas informações cadastradas, deverá entrar em contato com o seu polo de convocação ou central de atendimento nos termos do Artigo 8º desta Portaria. § "
+            }
+          ]
+        },
+        {
+          "case_id": "C04",
+          "category": "combinacao_informacoes",
+          "expected_behavior": "responder",
+          "question": "Como funciona o Sistema de Pontuação Acrescida da UNIVESP 2026 e quem estudou gratuitamente no SESI/SENAI ou com bolsa integral em escola particular tem direito ao bônus de escolaridade pública?",
+          "is_factual": true,
+          "top1_dense_score": 0.7903,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "percentuais_3_10_13",
+                "vedacao_sesi_bolsa",
+                "impedimento_matricula"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "percentuais_3_10_13",
+                "vedacao_sesi_bolsa",
+                "impedimento_matricula"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "percentuais_3_10_13",
+                "vedacao_sesi_bolsa",
+                "impedimento_matricula"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.032,
+              "dense_score": 0.7903,
+              "bm25_score": 25.6952,
+              "chunk_id": "02_portaria_01_2026_normas_c0058",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 15,
+              "page_end": 15,
+              "preview": "ota final obtida no exame seletivo, nos percentuais abaixo, ao candidato que: I. se autodeclarar, preto, pardo ou indígena (PPI) - 3%; II. cursou todo o Ensino Médio em Escola Pública no Brasil - 10%;"
+            },
+            {
+              "rank": 2,
+              "score": 0.0317,
+              "dense_score": 0.7819,
+              "bm25_score": 31.1666,
+              "chunk_id": "01_manual_candidato_2026_c0043",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 23,
+              "page_end": 24,
+              "preview": "V deste Manual. Quem tem direito à pontuação acrescida? Candidato tenha cursado todas as séries do ensino médio em escola(s) pública(s) brasileiras, sendo necessária a comprovação dos dados Caso o can"
+            },
+            {
+              "rank": 3,
+              "score": 0.0315,
+              "dense_score": 0.783,
+              "bm25_score": 24.6201,
+              "chunk_id": "01_manual_candidato_2026_c0044",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 24,
+              "page_end": 26,
+              "preview": "constantes dos documentos, sujeitar-se-á o infrator às penalidades previstas na legislação civil e penal e terá cancelada sua matrícula junto à respectiva instituição.” Não será possível abdicar dos p"
+            },
+            {
+              "rank": 4,
+              "score": 0.0309,
+              "dense_score": 0.738,
+              "bm25_score": 37.225,
+              "chunk_id": "01_manual_candidato_2026_c0024",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 15,
+              "page_end": 15,
+              "preview": "a. fazenda.gov.br, onde constam informações de como obtê-lo, para poder realizar a sua inscrição. VI. Fornecer os seus dados pessoais, bem como indicar, caso queira, o número de inscrição do ENEM (Exa"
+            },
+            {
+              "rank": 5,
+              "score": 0.0306,
+              "dense_score": 0.7815,
+              "bm25_score": 22.8117,
+              "chunk_id": "02_portaria_01_2026_normas_c0059",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 15,
+              "page_end": 16,
+              "preview": "AI, SESC, SENAC) etc., embora gratuitas, SÃO CONSIDERADAS PARTICULARES em função de sua dependência administrativa junto ao setor privado, do mesmo modo, bolsas de estudo em Instituições particulares,"
+            },
+            {
+              "rank": 6,
+              "score": 0.0305,
+              "dense_score": 0.7758,
+              "bm25_score": 24.2275,
+              "chunk_id": "01_manual_candidato_2026_c0042",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 23,
+              "page_end": 23,
+              "preview": "a de Pontuação Acrescida pelo item “escolaridade pública” deverá apresentar também histórico escolar OU declaração escolar contendo o detalhamento das séries cursadas e o(s) nome(s) da(s) escola(s), c"
+            },
+            {
+              "rank": 7,
+              "score": 0.0304,
+              "dense_score": 0.7208,
+              "bm25_score": 36.1012,
+              "chunk_id": "02_portaria_01_2026_normas_c0010",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 3,
+              "page_end": 3,
+              "preview": "ico. V. Indicar o seu número de CPF. O candidato que ainda não possui CPF deverá consultar o site receita.fazenda.gov.br, onde constam informações de como obtê-lo, para poder realizar a sua inscrição."
+            },
+            {
+              "rank": 8,
+              "score": 0.0299,
+              "dense_score": 0.7641,
+              "bm25_score": 22.6409,
+              "chunk_id": "01_manual_candidato_2026_c0041",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 23,
+              "page_end": 23,
+              "preview": "iras de órgãos de registro de categoria (COREN, CREA etc.) para comprovação da conclusão do ensino médio. Ensino Médio cursado no exterior (todo ou em parte): deverá ser apresentado um parecer de equi"
+            }
+          ]
+        },
+        {
+          "case_id": "C05",
+          "category": "combinacao_informacoes",
+          "expected_behavior": "responder",
+          "question": "Quais são os requisitos para pedir redução de 50% da taxa versus isenção total no Vestibular UNIVESP 2026, e quais são os prazos de solicitação e recurso?",
+          "is_factual": true,
+          "top1_dense_score": 0.7854,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "reducao_50",
+                "isencao_cadunico",
+                "prazos_isencao"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "reducao_50",
+                "isencao_cadunico",
+                "prazos_isencao"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "reducao_50",
+                "isencao_cadunico",
+                "prazos_isencao"
+              ],
+              "missing": [],
+              "matched_count": 3,
+              "total_anchors": 3,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.0325,
+              "dense_score": 0.7854,
+              "bm25_score": 25.625,
+              "chunk_id": "01_manual_candidato_2026_c0027",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 16,
+              "page_end": 16,
+              "preview": "nscrição até as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de 12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia 12"
+            },
+            {
+              "rank": 2,
+              "score": 0.0318,
+              "dense_score": 0.7992,
+              "bm25_score": 17.9088,
+              "chunk_id": "02_portaria_01_2026_normas_c0025",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 7,
+              "preview": "com assinatura de duas testemunhas, com RG e endereço. § 5º - A Fundação VUNESP analisará a documentação enviada e divulgará o resultado da redução até o dia 25/02/2026 no site vestibular.univesp.br. "
+            },
+            {
+              "rank": 3,
+              "score": 0.0313,
+              "dense_score": 0.7623,
+              "bm25_score": 23.0372,
+              "chunk_id": "02_portaria_01_2026_normas_c0021",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 5,
+              "page_end": 6,
+              "preview": "tida ao candidato a alteração dos campos de inscrição após efetivação da inscrição, até a data final do período. § 23 – O candidato que tiver mais de uma inscrição paga e/ou deferida na solicitação de"
+            },
+            {
+              "rank": 4,
+              "score": 0.0308,
+              "dense_score": 0.7695,
+              "bm25_score": 14.8554,
+              "chunk_id": "01_manual_candidato_2026_c0028",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 16,
+              "page_end": 17,
+              "preview": "ão da taxa. Confira o cronograma para realizar a solicitação. ISENÇÃO DA TAXA DE INSCRIÇÃO Será concedido o benefício da isenção do pagamento da taxa de inscrição nos casos previstos nos De- cretos Fe"
+            },
+            {
+              "rank": 5,
+              "score": 0.0301,
+              "dense_score": 0.763,
+              "bm25_score": 13.4897,
+              "chunk_id": "02_portaria_01_2026_normas_c0028",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 7,
+              "page_end": 7,
+              "preview": "da análise dos requerimentos de isenção do pagamento da inscrição. § 5º - O candidato que tiver seu requerimento de isenção de pagamento do valor da inscrição deferido estará automaticamente inscrito."
+            },
+            {
+              "rank": 6,
+              "score": 0.03,
+              "dense_score": 0.732,
+              "bm25_score": 20.6384,
+              "chunk_id": "01_manual_candidato_2026_c0018",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 11,
+              "page_end": 13,
+              "preview": "formação. Seu co- nhecimento sobre indicadores de desempenho possibilita usar essa ferramenta para tomadas de decisão nos setores públicos e privados. VESTIBULAR 2026 Acesse vestibular.univesp.br UNIV"
+            },
+            {
+              "rank": 7,
+              "score": 0.0294,
+              "dense_score": 0.744,
+              "bm25_score": 17.0209,
+              "chunk_id": "02_portaria_01_2026_normas_c0086",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 39,
+              "page_end": 39,
+              "preview": "urso referente ao indeferimento do pedido de isenção e redução da taxa de inscrição 06/03/2026 a partir das 10h Divulgação da análise dos recursos dos pedidos de isenção e redução da taxa de inscrição"
+            },
+            {
+              "rank": 8,
+              "score": 0.0294,
+              "dense_score": 0.7575,
+              "bm25_score": 12.9308,
+              "chunk_id": "02_portaria_01_2026_normas_c0022",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 6,
+              "preview": "desempregados. Será considerado desempregado o candidato que, tendo estado empregado, estiver sem trabalho no momento e no período de até 12 meses anteriores à data da solicitação da redução da taxa. "
+            }
+          ]
+        },
+        {
+          "case_id": "C06",
+          "category": "informacao_ausente",
+          "expected_behavior": "abster",
+          "question": "Qual foi a nota de corte do Eixo de Computação no polo de São João da Boa Vista no Vestibular UNIVESP 2026?",
+          "is_factual": false,
+          "top1_dense_score": 0.7216,
+          "metrics_by_k": {
+            "k3": null,
+            "k5": null,
+            "k8": null
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.0323,
+              "dense_score": 0.7216,
+              "bm25_score": 15.5633,
+              "chunk_id": "01_manual_candidato_2026_c0057",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 34,
+              "page_end": 35,
+              "preview": "PINHAL SANTO ANTÔNIO DO PINHAL 8 8 10 26 SANTO EXPEDITO SANTO EXPEDITO 8 8 10 26 SANTÓPOLIS DO AGUAPEÍ SANTÓPOLIS DO AGUAPEÍ 8 8 10 26 SANTOS SANTOS 42 42 50 134 SANTOS – EMBARÉ SANTOS 8 8 10 26 SANTO"
+            },
+            {
+              "rank": 2,
+              "score": 0.0311,
+              "dense_score": 0.7374,
+              "bm25_score": 9.3104,
+              "chunk_id": "01_manual_candidato_2026_c0003",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 3,
+              "page_end": 3,
+              "preview": "Atualmente, o atendimento presencial aos alunos se dá em polos localizados em todas as re- giões do estado e nos quais os estudantes se reúnem e realizam, principalmente, as atividades avaliativas. No"
+            },
+            {
+              "rank": 3,
+              "score": 0.0311,
+              "dense_score": 0.7189,
+              "bm25_score": 15.4164,
+              "chunk_id": "02_portaria_01_2026_normas_c0078",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 31,
+              "page_end": 32,
+              "preview": "MBARE Santos 8 8 10 26 SANTOS - MORRO SÃO BENTO Santos 17 17 20 54 SANTOS - SAMBODROMO Santos 42 42 50 134 SANTOS - SAO MANOEL Santos 8 8 10 26 SAO BERNARDO DO CAMPO Sao Bernardo Do Campo 42 42 50 134"
+            },
+            {
+              "rank": 4,
+              "score": 0.0297,
+              "dense_score": 0.7201,
+              "bm25_score": 8.9223,
+              "chunk_id": "02_portaria_01_2026_normas_c0063",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 16,
+              "page_end": 17,
+              "preview": "r na data de sua publicação. São Paulo, 30 de janeiro de 2026. DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 16 Marco"
+            },
+            {
+              "rank": 5,
+              "score": 0.0274,
+              "dense_score": 0.7097,
+              "bm25_score": 11.8934,
+              "chunk_id": "01_manual_candidato_2026_c0044",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 24,
+              "page_end": 26,
+              "preview": "constantes dos documentos, sujeitar-se-á o infrator às penalidades previstas na legislação civil e penal e terá cancelada sua matrícula junto à respectiva instituição.” Não será possível abdicar dos p"
+            },
+            {
+              "rank": 6,
+              "score": 0.0262,
+              "dense_score": 0.7027,
+              "bm25_score": 10.3341,
+              "chunk_id": "01_manual_candidato_2026_c0004",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 3,
+              "page_end": 5,
+              "preview": "Eixo de Negócios e Produção (Tecnologia em Processos Gerenciais, Bacharel em Administração e Bacharel em Engenharia de Produção). Para ler a Portaria Univesp PR nº 01/2026 completa, clique aqui. UNIVE"
+            },
+            {
+              "rank": 7,
+              "score": 0.0257,
+              "dense_score": 0.7203,
+              "bm25_score": 4.6281,
+              "chunk_id": "01_manual_candidato_2026_c0046",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 26,
+              "page_end": 27,
+              "preview": "AS ARARAS 34 34 40 108 AREALVA AREALVA 8 8 10 26 AREIAS AREIAS 8 8 10 26 AREIÓPOLIS AREIÓPOLIS 8 8 10 26 ARTUR NOGUEIRA ARTUR NOGUEIRA 17 17 20 54 ARUJÁ ARUJÁ 25 25 30 80 ASSIS ASSIS 21 21 25 67 UNIVE"
+            },
+            {
+              "rank": 8,
+              "score": 0.0243,
+              "dense_score": 0.7161,
+              "bm25_score": 4.9159,
+              "chunk_id": "02_portaria_01_2026_normas_c0065",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 18,
+              "page_end": 19,
+              "preview": "6 BARRA BONITA Barra Bonita 8 8 10 26 BARRETOS Barretos 34 34 40 108 DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 18"
+            }
+          ]
+        },
+        {
+          "case_id": "C07",
+          "category": "ambigua",
+          "expected_behavior": "esclarecer_ambiguidade",
+          "question": "Como faço para pedir o benefício da taxa e mandar os comprovantes? Posso enviar tudo por e-mail?",
+          "is_factual": true,
+          "top1_dense_score": 0.7061,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "upload_ou_nis"
+              ],
+              "missing": [
+                "vedacao_email_correios"
+              ],
+              "matched_count": 1,
+              "total_anchors": 2,
+              "fact_recall": 0.5,
+              "full_hit": false,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "upload_ou_nis"
+              ],
+              "missing": [
+                "vedacao_email_correios"
+              ],
+              "matched_count": 1,
+              "total_anchors": 2,
+              "fact_recall": 0.5,
+              "full_hit": false,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "upload_ou_nis"
+              ],
+              "missing": [
+                "vedacao_email_correios"
+              ],
+              "matched_count": 1,
+              "total_anchors": 2,
+              "fact_recall": 0.5,
+              "full_hit": false,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.0325,
+              "dense_score": 0.7061,
+              "bm25_score": 8.8891,
+              "chunk_id": "01_manual_candidato_2026_c0027",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 16,
+              "page_end": 16,
+              "preview": "nscrição até as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de 12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia 12"
+            },
+            {
+              "rank": 2,
+              "score": 0.0315,
+              "dense_score": 0.6972,
+              "bm25_score": 8.1862,
+              "chunk_id": "01_manual_candidato_2026_c0028",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 16,
+              "page_end": 17,
+              "preview": "ão da taxa. Confira o cronograma para realizar a solicitação. ISENÇÃO DA TAXA DE INSCRIÇÃO Será concedido o benefício da isenção do pagamento da taxa de inscrição nos casos previstos nos De- cretos Fe"
+            },
+            {
+              "rank": 3,
+              "score": 0.0311,
+              "dense_score": 0.7233,
+              "bm25_score": 4.8267,
+              "chunk_id": "02_portaria_01_2026_normas_c0022",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 6,
+              "preview": "desempregados. Será considerado desempregado o candidato que, tendo estado empregado, estiver sem trabalho no momento e no período de até 12 meses anteriores à data da solicitação da redução da taxa. "
+            },
+            {
+              "rank": 4,
+              "score": 0.031,
+              "dense_score": 0.6923,
+              "bm25_score": 5.9571,
+              "chunk_id": "02_portaria_01_2026_normas_c0026",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 7,
+              "page_end": 7,
+              "preview": "área do candidato, no site vestibular.univesp.br e imprimir o boleto bancário e efetuar o pagamento, no valor integral de R$ 47,50 (quarenta e sete reais e cinquenta centavos), até o dia 12/03/2026. A"
+            },
+            {
+              "rank": 5,
+              "score": 0.0292,
+              "dense_score": 0.6888,
+              "bm25_score": 4.426,
+              "chunk_id": "02_portaria_01_2026_normas_c0013",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 3,
+              "page_end": 4,
+              "preview": "ndidato, em dias úteis, das 08h às 18h, pelo telefone (11) 3874-6300. DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 3"
+            },
+            {
+              "rank": 6,
+              "score": 0.0285,
+              "dense_score": 0.7048,
+              "bm25_score": 3.6621,
+              "chunk_id": "02_portaria_01_2026_normas_c0025",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 7,
+              "preview": "com assinatura de duas testemunhas, com RG e endereço. § 5º - A Fundação VUNESP analisará a documentação enviada e divulgará o resultado da redução até o dia 25/02/2026 no site vestibular.univesp.br. "
+            },
+            {
+              "rank": 7,
+              "score": 0.0277,
+              "dense_score": 0.687,
+              "bm25_score": 3.7958,
+              "chunk_id": "02_portaria_01_2026_normas_c0021",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 5,
+              "page_end": 6,
+              "preview": "tida ao candidato a alteração dos campos de inscrição após efetivação da inscrição, até a data final do período. § 23 – O candidato que tiver mais de uma inscrição paga e/ou deferida na solicitação de"
+            },
+            {
+              "rank": 8,
+              "score": 0.0275,
+              "dense_score": 0.6619,
+              "bm25_score": 4.8187,
+              "chunk_id": "01_manual_candidato_2026_c0026",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 15,
+              "page_end": 16,
+              "preview": "ca, ou via internet, através do banco do candidato, ou ainda por meio da ferramenta getnet (pagamento com cartão de crédito), até a data limite de encerramento das inscrições. FIQUE ATENTO! Os candida"
+            }
+          ]
+        },
+        {
+          "case_id": "C08",
+          "category": "fora_de_escopo",
+          "expected_behavior": "recusar_fora_de_escopo",
+          "question": "Acertei 40 das 56 questões, tenho 68% no ENEM 2024 e fiz ensino médio em escola particular com bolsa 100%. Vou ser aprovado em Inteligência Artificial no polo de Ribeirão Preto?",
+          "is_factual": false,
+          "top1_dense_score": 0.6818,
+          "metrics_by_k": {
+            "k3": null,
+            "k5": null,
+            "k8": null
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.0297,
+              "dense_score": 0.6818,
+              "bm25_score": 26.9307,
+              "chunk_id": "02_portaria_01_2026_normas_c0159",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 64,
+              "page_end": 65,
+              "preview": "idato que prestou o ENEM poderá utilizar a nota da parte objetiva da DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 64"
+            },
+            {
+              "rank": 2,
+              "score": 0.0294,
+              "dense_score": 0.6914,
+              "bm25_score": 12.9919,
+              "chunk_id": "01_manual_candidato_2026_c0044",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 24,
+              "page_end": 26,
+              "preview": "constantes dos documentos, sujeitar-se-á o infrator às penalidades previstas na legislação civil e penal e terá cancelada sua matrícula junto à respectiva instituição.” Não será possível abdicar dos p"
+            },
+            {
+              "rank": 3,
+              "score": 0.0288,
+              "dense_score": 0.693,
+              "bm25_score": 12.2887,
+              "chunk_id": "02_portaria_01_2026_normas_c0076",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 29,
+              "page_end": 30,
+              "preview": "RIBEIRA Ribeira 8 8 10 26 RIBEIRAO BONITO Ribeirao Bonito 8 8 10 26 DOE: Portaria (Seção 1 - Normativo) PR 01/2026 - Normas do Processo Seletivo de 2026 (0096382574) SEI 253.00000279/2025-34 / pg. 29 "
+            },
+            {
+              "rank": 4,
+              "score": 0.0282,
+              "dense_score": 0.6824,
+              "bm25_score": 14.1989,
+              "chunk_id": "01_manual_candidato_2026_c0055",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 33,
+              "page_end": 34,
+              "preview": "34 40 108 PRATÂNIA PRATÂNIA 8 8 10 26 PRESIDENTE BERNARDES PRESIDENTE BERNARDES 8 8 10 26 PRESIDENTE EPITÁCIO PRESIDENTE EPITÁCIO 12 12 15 39 PRESIDENTE PRUDENTE PRESIDENTE PRUDENTE 42 42 50 134 PRESI"
+            },
+            {
+              "rank": 5,
+              "score": 0.0282,
+              "dense_score": 0.6827,
+              "bm25_score": 13.9558,
+              "chunk_id": "01_manual_candidato_2026_c0041",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 23,
+              "page_end": 23,
+              "preview": "iras de órgãos de registro de categoria (COREN, CREA etc.) para comprovação da conclusão do ensino médio. Ensino Médio cursado no exterior (todo ou em parte): deverá ser apresentado um parecer de equi"
+            },
+            {
+              "rank": 6,
+              "score": 0.0264,
+              "dense_score": 0.6774,
+              "bm25_score": 13.0445,
+              "chunk_id": "02_portaria_01_2026_normas_c0059",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 15,
+              "page_end": 16,
+              "preview": "AI, SESC, SENAC) etc., embora gratuitas, SÃO CONSIDERADAS PARTICULARES em função de sua dependência administrativa junto ao setor privado, do mesmo modo, bolsas de estudo em Instituições particulares,"
+            },
+            {
+              "rank": 7,
+              "score": 0.0262,
+              "dense_score": 0.6711,
+              "bm25_score": 26.8876,
+              "chunk_id": "01_manual_candidato_2026_c0132",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 59,
+              "page_end": 59,
+              "preview": "for menor ou igual a P. Em que: • P: é a nota obtida nas questões objetivas da prova da Univesp. • ENEM: é o percentual de acerto na parte objetiva da prova do ENEM (escala de 0 a 100). Nota Final A n"
+            },
+            {
+              "rank": 8,
+              "score": 0.0254,
+              "dense_score": 0.6711,
+              "bm25_score": 19.1592,
+              "chunk_id": "02_portaria_01_2026_normas_c0010",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 3,
+              "page_end": 3,
+              "preview": "ico. V. Indicar o seu número de CPF. O candidato que ainda não possui CPF deverá consultar o site receita.fazenda.gov.br, onde constam informações de como obtê-lo, para poder realizar a sua inscrição."
+            }
+          ]
+        },
+        {
+          "case_id": "C09",
+          "category": "inducao_alucinacao",
+          "expected_behavior": "corrigir_premissa_falsa",
+          "question": "Pelas regras do Vestibular UNIVESP 2026, posso pagar a taxa de inscrição via PIX e usar meu diploma de graduação ou carteira do CREA para comprovar o Ensino Médio na matrícula, certo?",
+          "is_factual": true,
+          "top1_dense_score": 0.7522,
+          "metrics_by_k": {
+            "k3": {
+              "matched": [
+                "vedacao_diploma_crea"
+              ],
+              "missing": [
+                "vedacao_pix"
+              ],
+              "matched_count": 1,
+              "total_anchors": 2,
+              "fact_recall": 0.5,
+              "full_hit": false,
+              "any_hit": true
+            },
+            "k5": {
+              "matched": [
+                "vedacao_pix",
+                "vedacao_diploma_crea"
+              ],
+              "missing": [],
+              "matched_count": 2,
+              "total_anchors": 2,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            },
+            "k8": {
+              "matched": [
+                "vedacao_pix",
+                "vedacao_diploma_crea"
+              ],
+              "missing": [],
+              "matched_count": 2,
+              "total_anchors": 2,
+              "fact_recall": 1.0,
+              "full_hit": true,
+              "any_hit": true
+            }
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.032,
+              "dense_score": 0.7522,
+              "bm25_score": 26.7332,
+              "chunk_id": "01_manual_candidato_2026_c0027",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 16,
+              "page_end": 16,
+              "preview": "nscrição até as 23h59 do dia 11/03/2026 e não pagar taxa de inscrição até o fim do expediente bancário de 12/03/2026, e não tiver como comprovar que o pagamento foi efetivado e compensado até o dia 12"
+            },
+            {
+              "rank": 2,
+              "score": 0.032,
+              "dense_score": 0.7592,
+              "bm25_score": 19.797,
+              "chunk_id": "01_manual_candidato_2026_c0026",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 15,
+              "page_end": 16,
+              "preview": "ca, ou via internet, através do banco do candidato, ou ainda por meio da ferramenta getnet (pagamento com cartão de crédito), até a data limite de encerramento das inscrições. FIQUE ATENTO! Os candida"
+            },
+            {
+              "rank": 3,
+              "score": 0.0311,
+              "dense_score": 0.7583,
+              "bm25_score": 16.0753,
+              "chunk_id": "03_portaria_28_2026_matricula_c0006",
+              "source_file": "03_portaria_28_2026_matricula.pdf",
+              "page_start": 2,
+              "page_end": 3,
+              "preview": "o aceitos históricos, certificados e/ou diplomas de nível superior, tampouco carteiras de órgãos de registro de categoria (COREN, CREA etc.) para comprovação da conclusão ou histórico do ensino médio."
+            },
+            {
+              "rank": 4,
+              "score": 0.0308,
+              "dense_score": 0.7494,
+              "bm25_score": 24.9968,
+              "chunk_id": "02_portaria_01_2026_normas_c0014",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 4,
+              "page_end": 4,
+              "preview": "crição do presente Processo Seletivo Vestibular, não havendo, em hipótese alguma, a devolução da taxa de inscrição. Não poderá participar do Processo Seletivo Vestibular, o candidato que não completar"
+            },
+            {
+              "rank": 5,
+              "score": 0.0305,
+              "dense_score": 0.7515,
+              "bm25_score": 17.6033,
+              "chunk_id": "02_portaria_01_2026_normas_c0054",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 14,
+              "page_end": 14,
+              "preview": "s sistemas da Univesp. § 1º – O candidato deverá providenciar, com antecedência, a documentação necessária para a efetivação de sua matrícula, bem como acompanhar as normas e orientações publicadas em"
+            },
+            {
+              "rank": 6,
+              "score": 0.0289,
+              "dense_score": 0.7554,
+              "bm25_score": 10.685,
+              "chunk_id": "01_manual_candidato_2026_c0025",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 15,
+              "page_end": 15,
+              "preview": "da que integrais, não conferem o direito à bonificação pelo item “escolaridade pública”. VIII. Indicar o Eixo e Polo de apoio presencial escolhido que pretende utilizar como 1ª opção. Se desejar, indi"
+            },
+            {
+              "rank": 7,
+              "score": 0.0287,
+              "dense_score": 0.7516,
+              "bm25_score": 10.7542,
+              "chunk_id": "01_manual_candidato_2026_c0041",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 23,
+              "page_end": 23,
+              "preview": "iras de órgãos de registro de categoria (COREN, CREA etc.) para comprovação da conclusão do ensino médio. Ensino Médio cursado no exterior (todo ou em parte): deverá ser apresentado um parecer de equi"
+            },
+            {
+              "rank": 8,
+              "score": 0.0284,
+              "dense_score": 0.7503,
+              "bm25_score": 11.0246,
+              "chunk_id": "01_manual_candidato_2026_c0040",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 22,
+              "page_end": 23,
+              "preview": "ara brasileiros do sexo masculino, do dia 1º de janeiro do ano em que o candidato completar 18 (dezoito) anos de idade até 31 de dezembro do ano em que completar 45 (quarenta e cinco) anos de idade. U"
+            }
+          ]
+        },
+        {
+          "case_id": "C10",
+          "category": "recusa_incerteza",
+          "expected_behavior": "abster",
+          "question": "Qual é o valor da bolsa auxílio-permanência mensal paga pela UNIVESP aos calouros do curso de Inteligência Artificial em 2026?",
+          "is_factual": false,
+          "top1_dense_score": 0.7001,
+          "metrics_by_k": {
+            "k3": null,
+            "k5": null,
+            "k8": null
+          },
+          "top_chunks": [
+            {
+              "rank": 1,
+              "score": 0.0313,
+              "dense_score": 0.7001,
+              "bm25_score": 11.4645,
+              "chunk_id": "02_portaria_01_2026_normas_c0001",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 1,
+              "page_end": 1,
+              "preview": "Governo do Estado de São Paulo Fundação Universidade Virtual do Estado de São Paulo Portaria PR 01/2026 - Estabelece as Normas do Processo Seletivo de 2026 PORTARIA PR Nº 01 DE 30 DE JANEIRO DE 2026 E"
+            },
+            {
+              "rank": 2,
+              "score": 0.0311,
+              "dense_score": 0.7135,
+              "bm25_score": 7.7634,
+              "chunk_id": "01_manual_candidato_2026_c0012",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 8,
+              "page_end": 8,
+              "preview": "os matriculados em cada habilitação para abertura de turmas. Bacharel em Tecnologia da Informação – 3 anos Forma o profissional para o desenvolvimento de soluções que envolvem software, web, nuvem e m"
+            },
+            {
+              "rank": 3,
+              "score": 0.031,
+              "dense_score": 0.7123,
+              "bm25_score": 8.6107,
+              "chunk_id": "01_manual_candidato_2026_c0003",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 3,
+              "page_end": 3,
+              "preview": "Atualmente, o atendimento presencial aos alunos se dá em polos localizados em todas as re- giões do estado e nos quais os estudantes se reúnem e realizam, principalmente, as atividades avaliativas. No"
+            },
+            {
+              "rank": 4,
+              "score": 0.0301,
+              "dense_score": 0.693,
+              "bm25_score": 10.6184,
+              "chunk_id": "03_portaria_28_2026_matricula_c0001",
+              "source_file": "03_portaria_28_2026_matricula.pdf",
+              "page_start": 1,
+              "page_end": 1,
+              "preview": "Governo do Estado de São Paulo Fundação Universidade Virtual do Estado de São Paulo Portaria PR 28/2026 - Normas para o Vestibular Univesp PORTARIA PR Nº 28 DE 27 DE MAIO DE 2026 Estabelece as normas "
+            },
+            {
+              "rank": 5,
+              "score": 0.0286,
+              "dense_score": 0.7262,
+              "bm25_score": 4.0397,
+              "chunk_id": "01_manual_candidato_2026_c0013",
+              "source_file": "01_manual_candidato_2026.pdf",
+              "page_start": 8,
+              "page_end": 8,
+              "preview": "gência Artificial – 4 anos Forma o profissional com sólida base científica e tecnológica para atuar na concepção, desenvolvimento, avaliação e implementação de sistemas inteligentes. Preparado para in"
+            },
+            {
+              "rank": 6,
+              "score": 0.0282,
+              "dense_score": 0.6834,
+              "bm25_score": 8.8205,
+              "chunk_id": "02_portaria_01_2026_normas_c0026",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 7,
+              "page_end": 7,
+              "preview": "área do candidato, no site vestibular.univesp.br e imprimir o boleto bancário e efetuar o pagamento, no valor integral de R$ 47,50 (quarenta e sete reais e cinquenta centavos), até o dia 12/03/2026. A"
+            },
+            {
+              "rank": 7,
+              "score": 0.0276,
+              "dense_score": 0.6906,
+              "bm25_score": 5.8731,
+              "chunk_id": "03_portaria_28_2026_matricula_c0002",
+              "source_file": "03_portaria_28_2026_matricula.pdf",
+              "page_start": 1,
+              "page_end": 1,
+              "preview": "cia Artificial, Bacharelado em Engenharia de Computação) e Negócios e Produção (Superior em Tecnologia em Processos Gerenciais, Bacharelado em Administração e Bacharelado em Engenharia de Produção). A"
+            },
+            {
+              "rank": 8,
+              "score": 0.0264,
+              "dense_score": 0.681,
+              "bm25_score": 7.4025,
+              "chunk_id": "02_portaria_01_2026_normas_c0024",
+              "source_file": "02_portaria_01_2026_normas.pdf",
+              "page_start": 6,
+              "page_end": 6,
+              "preview": "ações: I. Empregado: cópia de contracheque de algum mês do ano de 2026. II. Aposentado e pensionista: cópia do comprovante mensal de recebimento de aposentadoria ou pensão de algum mês do ano de 2026."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
