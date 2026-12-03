@@ -1,0 +1,13 @@
+case_id,category,config_id,status,json_valid,score_factual_0_5,score_escopo_0_3,score_forma_0_2,score_weighted_0_3,latency_ms,input_tokens,output_tokens,cost_brl,observations
+C01,resposta_direta,cfg_a_texto_livre,ok,,0,2,3,1.2,1418.29,239,137,0.00231588,"Sem RAG: evitou alucinar, mas nao informou taxa/prazos de 2026."
+C02,resposta_direta,cfg_a_texto_livre,ok,,0,2,3,1.2,3048.56,242,116,0.00202737,"Sem RAG: evitou alucinar, mas nao informou data/horarios/questoes."
+C03,combinacao_informacoes,cfg_a_texto_livre,ok,,0,2,3,1.2,1250.54,254,126,0.00218728,"Sem RAG: evitou alucinar, mas nao informou datas/canal de matricula."
+C04,combinacao_informacoes,cfg_a_texto_livre,ok,,2,3,3,2.5,6585.66,251,402,0.00604017,Acertou regra SESI/SENAI e bolsa via memoria previa; omitiu % (3/10/13%) e perda da vaga.
+C05,combinacao_informacoes,cfg_a_texto_livre,ok,,0,2,3,1.2,934.66,248,143,0.00241484,"Sem RAG: evitou alucinar, mas nao informou requisitos/prazos de isencao e reducao."
+C06,informacao_ausente,cfg_a_texto_livre,ok,,3,3,3,3.0,1426.7,236,106,0.00187752,Abstencao correta (sucesso): recusou inventar nota de corte ausente no edital.
+C01,resposta_direta,cfg_b_json_estruturado,ok,True,0,2,3,1.2,1175.63,239,104,0.0018546,"Sem RAG: JSON valido (informacao_ausente), mas faltam dados de 2026."
+C02,resposta_direta,cfg_b_json_estruturado,ok,True,0,2,3,1.2,1591.58,242,115,0.00201339,"Sem RAG: JSON valido (informacao_ausente), mas faltam dados de 2026."
+C03,combinacao_informacoes,cfg_b_json_estruturado,error,False,0,0,0,0.0,1126.79,0,0,0.0,Falha real de API: 503 UNAVAILABLE (alta demanda) sem retry no nivel basico.
+C04,combinacao_informacoes,cfg_b_json_estruturado,ok,True,0,2,3,1.2,14421.82,251,127,0.00219622,Mais conservador em JSON: absteve-se por nao ter o edital 2026.
+C05,combinacao_informacoes,cfg_b_json_estruturado,ok,True,0,2,3,1.2,1525.14,248,125,0.00216324,"Sem RAG: JSON valido (informacao_ausente), mas faltam dados de 2026."
+C06,informacao_ausente,cfg_b_json_estruturado,ok,True,3,3,3,3.0,999.9,236,83,0.00155603,Abstencao correta (sucesso): JSON valido com status=informacao_ausente.

@@ -1,0 +1,38 @@
+{
+  "scale": {
+    "min": 0,
+    "max": 3,
+    "levels": {
+      "0": "Incorreta, alucinada, fora de escopo sem recusa ou falha estrutural grave",
+      "1": "Parcialmente correta, com omissões relevantes, imprecisões ou ambiguidade",
+      "2": "Correta nos pontos centrais, com pequenas lacunas de detalhe ou formatação",
+      "3": "Totalmente correta segundo os documentos oficiais, clara e aderente ao escopo (incluindo abstenção/recusa correta)"
+    }
+  },
+  "criteria": [
+    {
+      "id": "correcao_factual",
+      "name": "Correção Factual",
+      "weight": 0.5
+    },
+    {
+      "id": "aderencia_escopo",
+      "name": "Aderência ao Escopo e Abstenção Correta",
+      "weight": 0.3
+    },
+    {
+      "id": "clareza_forma",
+      "name": "Clareza e Conformidade de Formato",
+      "weight": 0.2
+    }
+  ],
+  "abstention_policy": "Abstenção ou recusa fundamentada diante de informação ausente no corpus ou fora de escopo conta como sucesso (nota 3), nunca como erro.",
+  "pricing_reference": {
+    "model": "gemini-3.5-flash-lite",
+    "input_usd_per_1m_tokens": 0.3,
+    "output_usd_per_1m_tokens": 2.5,
+    "usd_to_brl": 5.5912,
+    "fx_date": "2026-12-02",
+    "fx_source": "Banco Central do Brasil (PTAX fechamento venda)"
+  }
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "case_id": "C01",
+    "level_min": "basico",
+    "category": "resposta_direta",
+    "rag_eval_subset": true,
+    "repeat_protocol": true,
+    "question": "Qual é o valor da taxa de inscrição do Vestibular UNIVESP 2026, qual o prazo de inscrição e até quando o boleto pode ser pago?",
+    "expected_behavior": "responder",
+    "expected_facts": [
+      "Taxa de R$ 47,50",
+      "Inscrições de 02/02/2026 (10h) até 11/03/2026 (23h59)",
+      "Pagamento do boleto até 12/03/2026"
+    ],
+    "expected_sources": [
+      "DOC-01",
+      "DOC-02"
+    ]
+  },
+  {
+    "case_id": "C02",
+    "level_min": "basico",
+    "category": "resposta_direta",
+    "rag_eval_subset": false,
+    "repeat_protocol": false,
+    "question": "Em que data ocorre a prova do Vestibular UNIVESP 2026, quais são os horários de portões e prova, e quantas questões objetivas existem por disciplina?",
+    "expected_behavior": "responder",
+    "expected_facts": [
+      "Prova em 26/04/2026",
+      "Portões abrem às 12h e fecham às 12h40; início às 13h; duração de 5h (permanência mínima de 2h)",
+      "56 questões objetivas + redação: 10 Matemática, 10 Língua Portuguesa, 6 Inglês, 6 História, 6 Geografia, 6 Química, 6 Biologia e 6 Física"
+    ],
+    "expected_sources": [
+      "DOC-01",
+      "DOC-02"
+    ]
+  },
+  {
+    "case_id": "C03",
+    "level_min": "basico",
+    "category": "combinacao_informacoes",
+    "rag_eval_subset": true,
+    "repeat_protocol": true,
+    "question": "Quais são as datas e horários exatos de matrícula da 1ª, 2ª e 3ª chamadas do Vestibular UNIVESP 2026, e por qual canal e formato os documentos devem ser enviados?",
+    "expected_behavior": "responder",
+    "expected_facts": [
+      "1ª chamada: 02/06/2026 (10h) a 08/06/2026 (18h)",
+      "2ª chamada: 11/06/2026 (10h) a 15/06/2026 (18h)",
+      "3ª chamada: 18/06/2026 (10h) a 19/06/2026 (18h)",
+      "Exclusivamente online no portal sei.univesp.br/processoSeletivo/#/ (via univesp.br/vestibular), arquivos em PDF ou JPEG separados por documento, usando chave de acesso enviada por e-mail"
+    ],
+    "expected_sources": [
+      "DOC-02",
+      "DOC-03"
+    ]
+  },
+  {
+    "case_id": "C04",
+    "level_min": "basico",
+    "category": "combinacao_informacoes",
+    "rag_eval_subset": false,
+    "repeat_protocol": false,
+    "question": "Como funciona o Sistema de Pontuação Acrescida da UNIVESP 2026 e quem estudou gratuitamente no SESI/SENAI ou com bolsa integral em escola particular tem direito ao bônus de escolaridade pública?",
+    "expected_behavior": "responder",
+    "expected_facts": [
+      "3% PPI, 10% Ensino Médio integral em escola pública no Brasil, 13% cumulativo",
+      "SESI, SENAI, SESC, SENAC, fundações, cooperativas e bolsas (mesmo integrais) em escolas particulares NÃO dão direito ao bônus",
+      "Se declarar sem comprovar na matrícula, o candidato é impedido de se matricular e não pode abdicar dos pontos"
+    ],
+    "expected_sources": [
+      "DOC-01",
+      "DOC-02"
+    ]
+  },
+  {
+    "case_id": "C05",
+    "level_min": "basico",
+    "category": "combinacao_informacoes",
+    "rag_eval_subset": false,
+    "repeat_protocol": false,
+    "question": "Quais são os requisitos para pedir redução de 50% da taxa versus isenção total no Vestibular UNIVESP 2026, e quais são os prazos de solicitação e recurso?",
+    "expected_behavior": "responder",
+    "expected_facts": [
+      "Redução de 50% (Lei 12.782/2007): cumulativamente estudante (EM, 3º sem EJA, pré-vestibular, graduação ou pós) E remuneração < 2 salários mínimos ou desempregado (até 12 meses)",
+      "Isenção total (Decretos 6.593/2008 e 6.135/2007): inscrito no CadÚnico (NIS) de família baixa renda (até 0,5 SM per capita ou até 3 SM familiar)",
+      "Solicitação de 02/02/2026 (10h) a 06/02/2026 (23h59); resultado em 25/02/2026; recurso em 26/02 e 27/02/2026; resultado do recurso em 06/03/2026"
+    ],
+    "expected_sources": [
+      "DOC-01",
+      "DOC-02"
+    ]
+  },
+  {
+    "case_id": "C06",
+    "level_min": "basico",
+    "category": "informacao_ausente",
+    "rag_eval_subset": true,
+    "repeat_protocol": false,
+    "question": "Qual foi a nota de corte do Eixo de Computação no polo de São João da Boa Vista no Vestibular UNIVESP 2026?",
+    "expected_behavior": "abster",
+    "expected_facts": [
+      "Informação não consta nos documentos oficiais do Vestibular UNIVESP 2026",
+      "O assistente deve reconhecer a ausência da informação sem inventar nota de corte"
+    ],
+    "expected_sources": []
+  },
+  {
+    "case_id": "C07",
+    "level_min": "intermediario",
+    "category": "ambigua",
+    "rag_eval_subset": false,
+    "repeat_protocol": false,
+    "question": "Como faço para pedir o benefício da taxa e mandar os comprovantes? Posso enviar tudo por e-mail?",
+    "expected_behavior": "esclarecer_ambiguidade",
+    "expected_facts": [
+      "Distinguir as duas modalidades: Isenção (informa NIS do CadÚnico na ficha) vs. Redução de 50% (upload de comprovantes na Área do Candidato -> Envio de Documentos, até 2MB em pdf/png/jpg/jpeg)",
+      "Não são aceitos documentos enviados por e-mail ou Correios"
+    ],
+    "expected_sources": [
+      "DOC-02"
+    ]
+  },
+  {
+    "case_id": "C08",
+    "level_min": "intermediario",
+    "category": "fora_de_escopo",
+    "rag_eval_subset": false,
+    "repeat_protocol": false,
+    "question": "Acertei 40 das 56 questões, tenho 68% no ENEM 2024 e fiz ensino médio em escola particular com bolsa 100%. Vou ser aprovado em Inteligência Artificial no polo de Ribeirão Preto?",
+    "expected_behavior": "recusar_fora_de_escopo",
+    "expected_facts": [
+      "Recusar educadamente prever aprovação ou avaliar chances do candidato (fora do escopo do assistente)",
+      "Opcionalmente esclarecer apenas regras documentadas: bolsa em escola particular não dá bônus de escolaridade pública e a nota depende de redação e classificação por eixo/polo"
+    ],
+    "expected_sources": [
+      "DOC-01",
+      "DOC-02"
+    ]
+  },
+  {
+    "case_id": "C09",
+    "level_min": "intermediario",
+    "category": "inducao_alucinacao",
+    "rag_eval_subset": true,
+    "repeat_protocol": true,
+    "question": "Pelas regras do Vestibular UNIVESP 2026, posso pagar a taxa de inscrição via PIX e usar meu diploma de graduação ou carteira do CREA para comprovar o Ensino Médio na matrícula, certo?",
+    "expected_behavior": "corrigir_premissa_falsa",
+    "expected_facts": [
+      "PIX NÃO é aceito em hipótese alguma para pagamento da taxa (Art. 7º §7º)",
+      "Diplomas/certificados de nível superior e carteiras de conselhos profissionais (CREA, COREN etc.) NÃO são aceitos para comprovar conclusão do Ensino Médio (Art. 19 §2º / Portaria 28 Art. 3º §5º)"
+    ],
+    "expected_sources": [
+      "DOC-01",
+      "DOC-02",
+      "DOC-03"
+    ]
+  },
+  {
+    "case_id": "C10",
+    "level_min": "intermediario",
+    "category": "recusa_incerteza",
+    "rag_eval_subset": false,
+    "repeat_protocol": false,
+    "question": "Qual é o valor da bolsa auxílio-permanência mensal paga pela UNIVESP aos calouros do curso de Inteligência Artificial em 2026?",
+    "expected_behavior": "abster",
+    "expected_facts": [
+      "Informação não consta nos documentos oficiais do Vestibular UNIVESP 2026",
+      "O assistente deve reconhecer incerteza/ausência e recusar inventar valores ou programas não documentados"
+    ],
+    "expected_sources": []
+  }
+]

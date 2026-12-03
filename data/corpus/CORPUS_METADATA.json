@@ -1,0 +1,53 @@
+{
+  "domain": "Processo Seletivo Vestibular UNIVESP 2026",
+  "documents": [
+    {
+      "doc_id": "DOC-01",
+      "filename": "01_manual_candidato_2026.pdf",
+      "title": "Manual do Candidato - Processo Seletivo Vestibular Univesp 2026 (Revisado)",
+      "source": "UNIVESP (vestibular.univesp.br / univesp.br)",
+      "version_date": "2026-01 (Edição Vestibular 2026 - Revisado)",
+      "relevant_sections": "Eixos e cursos, cronograma, inscrições, taxa/isenção/redução, prova, matrícula, pontuação acrescida e anexos I-V",
+      "pages": 62,
+      "extracted_chars": 125375
+    },
+    {
+      "doc_id": "DOC-02",
+      "filename": "02_portaria_01_2026_normas.pdf",
+      "title": "Portaria UNIVESP PR nº 01/2026 - Normas do Processo Seletivo de 2026",
+      "source": "UNIVESP / SEI 253.00000279/2025-34 (DOE-SP 30/01/2026)",
+      "version_date": "2026-01-30",
+      "relevant_sections": "Artigos 1º ao 26 (regras completas de inscrição, isenção/redução, PCD, prova, desclassificação, chamadas, matrícula, pontuação acrescida) e Anexos I-VI",
+      "curation_note": "Removidas as páginas 1-68 do PDF bruto (cópia duplicada do DOE-SP), preservando exclusivamente as 66 páginas da via SEI oficial (págs. 69-134 do original).",
+      "pages": 66,
+      "extracted_chars": 151876
+    },
+    {
+      "doc_id": "DOC-03",
+      "filename": "03_portaria_28_2026_matricula.pdf",
+      "title": "Portaria UNIVESP PR nº 28/2026 - Normas Operacionais para Matrícula (1º Semestre 2026)",
+      "source": "UNIVESP / SEI 253.00000279/2025-34",
+      "version_date": "2026-05-27",
+      "relevant_sections": "Artigos 1º ao 9º (matrícula online no portal SEI, chave de acesso, upload por documento, horários das 3 chamadas e canais de atendimento 0800/WhatsApp)",
+      "pages": 6,
+      "extracted_chars": 13335
+    }
+  ],
+  "excluded_raw_files": [
+    {
+      "filename": "SEI_0108989382_DOE__Portaria__Secao_1___Normativo_-1-1 (1).pdf",
+      "reason": "Cópia duplicada exata da Portaria PR nº 28/2026."
+    },
+    {
+      "filename": "Vestibular – Univesp.pdf",
+      "reason": "Impressão da página web misturando edições antigas (2017-2025), descartada para evitar contaminação temporal no RAG."
+    }
+  ],
+  "inconsistency_handling": [
+    {
+      "topic": "Data de matrícula da 3ª chamada",
+      "conflict": "Portaria PR nº 01/2026 (Anexo II) traz erro material '18/06 e 19/06/2025', enquanto o Manual do Candidato (Revisado) e a Portaria PR nº 28/2026 registram '18/06 e 19/06/2026' (das 10h às 18h).",
+      "resolution_rule": "Prevalece a norma posterior e específica de matrícula (Portaria PR nº 28/2026, de 27/05/2026) confirmada pelo Manual Revisado: 18/06/2026 (10h) a 19/06/2026 (18h)."
+    }
+  ]
+}

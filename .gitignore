@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/raw/
+results/checkpoints/*.tmp
+.DS_Store
+Thumbs.db
+documentos/
+Aprimoramentos.txt
+CheckList.txt
+Explicação P2.txt
