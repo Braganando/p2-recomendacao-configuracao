@@ -22,13 +22,13 @@ Assistente informativo baseado em LLM, desenvolvido de forma incremental para re
 - **Provedor:** Google Gemini API (SDK oficial `google-genai`), executado localmente via terminal Python 3.12.
 - **Modelo de geração (fixo em todos os experimentos):** `gemini-3.5-flash-lite`.
 - **Modelo de *embeddings* (validado para a fase `p2-avancado`):** `gemini-embedding-001` (`dim=3072`, `input_token_limit=2048`).
-- **Referência de precificação (custo em R$):** US$ 0,30 / 1M tokens de entrada e US$ 2,50 / 1M tokens de saída, convertidos pela taxa PTAX de venda do Banco Central do Brasil em 02/12/2026 (`R$ 5,5912`).
+- **Referência de precificação (custo estimado em R$):** US$ 0,30 / 1M tokens de entrada e US$ 2,50 / 1M tokens de saída (tabela pública de referência da camada paga para projeção em produção, sem cobrança real no plano gratuito), convertidos pela taxa PTAX de venda do Banco Central do Brasil em 02/12/2026 (`R$ 5,5912`).
 
 ---
 
 ## 3. Configurações Comparadas (`p2-basico`)
 
-Para garantir comparação justa (isolamento de variáveis), todos os hiperparâmetros e instruções de domínio foram mantidos constantes, variando-se **apenas o formato de saída**:
+Para garantir comparação justa (isolamento de variáveis), todos os hiperparâmetros e a instrução de sistema (`SYSTEM_INSTRUCTION_BASE`) foram mantidos 100% idênticos, variando-se **apenas o formato de saída via parâmetro de API**:
 
 | ID da Configuração | Modelo | `temperature` | `top_p` | `max_output_tokens` | Fator Variado (Formato de Saída) |
 | :--- | :--- | :---: | :---: | :---: | :--- |
@@ -37,7 +37,31 @@ Para garantir comparação justa (isolamento de variáveis), todos os hiperparâ
 
 ---
 
-## 4. Corpus Oficial Curado (`data/corpus/`)
+## 4. Arquitetura Resumida do Fluxo (`p2-basico`)
+
+```text
+Entrada (Pergunta do Usuário — data/cases/test_cases.json)
+  → Carregamento de Parâmetros Congelados e Prompt do Sistema (src/config.py)
+  → Chamada Programática via SDK google-genai com Medição de Latência e Tokens (src/llm_client.py)
+  → Processamento de Saída (Texto Puro ou Validação de Schema Pydantic StructuredAnswer)
+  → Registro Auditável de Execução e Métricas (results/logs/basico_runs.jsonl e results/basico_results.csv)
+  → Avaliação Ponderada pela Rubrica A Priori (src/evaluate_basico.py → results/basico_evaluated.csv)
+```
+
+---
+
+## 5. Síntese de Resultados (`p2-basico`, 6 casos sem RAG)
+
+| Configuração | Sucesso API | Qualidade Média (0–3) | Latência Mediana | Latência p95 *(Máx. pontual)* | Tokens (In / Out) | Custo Total Estimado (R$) | Custo Médio/Chamada OK (R$) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `cfg_a_texto_livre` | 6/6 (100%) | **1,72** | 1.422,5 ms | 5.701,4 ms *(6.585,7 ms)* | 1.470 / 1.030 | R$ 0,016863 | R$ 0,002811 |
+| `cfg_b_json_estruturado` | 5/6 (83,3%)* | **1,30** *(1,56 nas 5 OK)* | **1.350,4 ms** | 11.214,3 ms *(14.421,8 ms)* | 1.216 / **554** | **R$ 0,009783** | **R$ 0,001957** |
+
+*\*Nota: `cfg_b_json_estruturado` teve 100% de JSON válido nas 5 chamadas concluídas e 1 erro transitório `503 UNAVAILABLE` no caso `C03`. Percentil 95 calculado por interpolação linear padrão (`numpy.percentile`) sobre N=6 execuções. Análise detalhada e tabela caso a caso constam em [`RELATORIO_EXECUCAO.md`](RELATORIO_EXECUCAO.md).*
+
+---
+
+## 6. Corpus Oficial Curado (`data/corpus/`)
 
 Nesta etapa (`p2-basico`), os documentos oficiais são utilizados **apenas para compor o gabarito esperado** (o modelo ainda não consulta a base via RAG). Os três PDFs curados já estão organizados para uso no `p2-avancado`:
 
@@ -49,7 +73,7 @@ Metadados completos, arquivos brutos descartados e regra de resolução de incon
 
 ---
 
-## 5. Instalação e Configuração do Ambiente
+## 7. Instalação e Configuração do Ambiente
 
 ```powershell
 # 1. Criar e ativar o ambiente virtual
@@ -66,7 +90,7 @@ Copy-Item .env.example .env
 
 ---
 
-## 6. Comandos para Reprodução (`p2-basico`)
+## 8. Comandos para Reprodução (`p2-basico`)
 
 ```powershell
 # Validar conectividade e modelos ativos na Gemini API
@@ -81,7 +105,7 @@ python -m src.evaluate_basico
 
 ---
 
-## 7. Estrutura de Pastas
+## 9. Estrutura de Pastas
 
 ```text
 p2-recomendacao-configuracao/
@@ -116,14 +140,14 @@ p2-recomendacao-configuracao/
 
 ---
 
-## 8. Limitações Conhecidas (`p2-basico`)
+## 10. Limitações Conhecidas (`p2-basico`)
 
 - **Ausência de RAG:** sem acesso aos editais de 2026, o modelo abstém-se corretamente de inventar datas/valores, resultando em baixa cobertura factual nos casos específicos da edição (`C01`–`C05`).
 - **Ausência de *retry* e *checkpoints*:** erros transitórios de API (como o `503 UNAVAILABLE` ocorrido no caso `C03` com `cfg_b_json_estruturado`) interrompem a chamada sem retomada automática — limitação que será tratada no marco `p2-intermediario`.
 
 ---
 
-## 9. Relatório Técnico e Vídeo de Demonstração
+## 11. Relatório Técnico e Vídeo de Demonstração
 
 - **Relatório de Execução:** [`RELATORIO_EXECUCAO.md`](RELATORIO_EXECUCAO.md)
 - **Vídeo de Demonstração (YouTube não listado, até 7 min):** *a ser publicado na consolidação do marco `p2-avancado`.*
