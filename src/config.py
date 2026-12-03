@@ -23,6 +23,10 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
 GEMINI_EMBEDDING_MODEL = os.getenv("GEMINI_EMBEDDING_MODEL", "gemini-embedding-001").strip()
 
+MAX_RETRIES = 3
+RETRY_BASE_DELAY_SEC = 2.0
+REQUEST_INTERVAL_SEC = 1.5
+
 SYSTEM_INSTRUCTION_BASE = (
     "Você é um assistente informativo dedicado exclusivamente a tirar dúvidas sobre "
     "as regras, prazos, documentação e procedimentos oficiais do Processo Seletivo "
@@ -73,7 +77,7 @@ class GenerationConfigSpec:
 CONFIGS: dict[str, GenerationConfigSpec] = {
     "cfg_a_texto_livre": GenerationConfigSpec(
         config_id="cfg_a_texto_livre",
-        description="Linha de base — saída em texto livre objetivo",
+        description="Linha de base — saída em texto livre objetivo (temp=0.1)",
         model=GEMINI_MODEL,
         temperature=0.1,
         top_p=0.95,
@@ -83,9 +87,23 @@ CONFIGS: dict[str, GenerationConfigSpec] = {
     ),
     "cfg_b_json_estruturado": GenerationConfigSpec(
         config_id="cfg_b_json_estruturado",
-        description="Variação controlada (1 fator: formato de saída) — JSON estruturado via schema",
+        description="Variação controlada (1 fator: formato) — JSON estruturado via schema (temp=0.1)",
         model=GEMINI_MODEL,
         temperature=0.1,
+        top_p=0.95,
+        max_output_tokens=700,
+        output_format="json",
+        response_mime_type="application/json",
+    ),
+}
+
+INTERMEDIARIO_CONFIGS: dict[str, GenerationConfigSpec] = {
+    **CONFIGS,
+    "cfg_c_json_temp_0_7": GenerationConfigSpec(
+        config_id="cfg_c_json_temp_0_7",
+        description="Variação controlada (1 fator vs cfg_b: temperatura) — JSON estruturado com temp=0.7",
+        model=GEMINI_MODEL,
+        temperature=0.7,
         top_p=0.95,
         max_output_tokens=700,
         output_format="json",

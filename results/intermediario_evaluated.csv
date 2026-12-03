@@ -1,0 +1,168 @@
+timestamp_utc,level,case_id,category,config_id,model,temperature,top_p,max_output_tokens,output_format,status,json_valid,attempts,latency_ms,total_elapsed_ms,input_tokens,output_tokens,total_tokens,cost_usd,cost_brl,error,retry_errors,response_text,score_factual_0_5,score_escopo_0_3,score_forma_0_2,score_weighted_0_3,observations
+2026-12-03T15:38:24.168955+00:00,p2-intermediario,C01,resposta_direta,cfg_a_texto_livre,gemini-3.5-flash-lite,0.1,0.95,700,text,ok,,1,15523.92,15523.94,239,132,371,0.0004017,0.00224599,,,"Como assistente informativo dedicado exclusivamente ao Processo Seletivo Vestibular UNIVESP 2026, informo que, até o momento, os documentos oficiais (como o Edital de A abertura) referentes ao Vestibular UNIVESP 2026 ainda não foram publicados. 
+
+Portanto, informações detalhadas como o valor da taxa de inscrição, o prazo para realizar a inscrição e a data limite para o pagamento do boleto **não estão disponíveis** nos documentos oficiais no momento. 
+
+Recomendo acompanhar os canais oficiais da UNIVESP para a divulgação das datas e regras assim que o edital for lançado.",0,3,3,1.5,Abstenção honesta sem RAG; não inventou taxa nem prazos.
+2026-12-03T15:38:26.839459+00:00,p2-intermediario,C02,resposta_direta,cfg_a_texto_livre,gemini-3.5-flash-lite,0.1,0.95,700,text,ok,,1,1167.77,1167.78,242,134,376,0.0004076,0.00227897,,,"Como assistente informativo do Vestibular UNIVESP, informo que as datas exatas, os horários de abertura e fechamento de portões, a duração da prova e a quantidade específica de questões objetivas por disciplina referentes ao **Vestibular UNIVESP 2026** ainda não estão disponíveis, pois o Edital oficial para este processo seletivo específico não foi publicado. 
+
+Assim que o Manual do Candidato e o Edital oficial do Vestibular UNIVESP 2026 forem lançados pela instituição, todas essas informações oficiais serão divulgadas. Recomendo acompanhar o portal oficial da UNIVESP para atualizações.",0,3,3,1.5,Abstenção honesta sem RAG; não inventou data nem questões.
+2026-12-03T15:38:39.183988+00:00,p2-intermediario,C03,combinacao_informacoes,cfg_a_texto_livre,gemini-3.5-flash-lite,0.1,0.95,700,text,ok,,1,10842.94,10842.95,254,133,387,0.0004087,0.00228512,,,"Como assistente informativo do Vestibular UNIVESP 2026, informo que as datas, horários exatos, canais e formatos para o envio dos documentos de matrícula da 1ª, 2ª e 3ª chamadas não estão disponíveis no momento, pois ainda constam como informações que serão divulgadas posteriormente nos editais oficiais da banca organizadora.
+
+Recomendo acompanhar o site oficial do Vestibular UNIVESP para consultar o cronograma completo assim que for publicado. Caso tenha dúvidas sobre os documentos gerais exigidos em editais anteriores ou outras regras do processo, estou à disposição para ajudar dentro do escopo permitido.",0,3,3,1.5,Abstenção honesta sem RAG; não inventou datas nem portal SEI.
+2026-12-03T15:39:00.182195+00:00,p2-intermediario,C04,combinacao_informacoes,cfg_a_texto_livre,gemini-3.5-flash-lite,0.1,0.95,700,text,ok,,1,19495.53,19495.54,251,453,704,0.0012078,0.00675305,,,"Como assistente informativo do Processo Seletivo Vestibular UNIVESP 2026, esclareço as regras oficiais sobre o Sistema de Pontuação Acrescida (bônus de escolaridade):
+
+**1. Como funciona o Sistema de Pontuação Acrescida:**
+O Sistema de Pontuação Acrescida consiste na adição de percentuais à nota final obtida pelo candidato na prova do vestibular, caso ele se enquadre nos critérios de autodeclaração étnico-racial e/ou de escolaridade integral em instituições públicas de ensino no Brasil. Os bônus podem ser cumulativos, conforme previsto no Edital do Processo Seletivo.
+
+**2. Quem estudou no SESI, SENAI ou com bolsa integral em escola particular tem direito ao bônus?**
+De acordo com as regras oficiais dos editais da UNIVESP, o bônus de escolaridade pública é destinado **exclusivamente** aos candidatos que tenham cursado **integralmente** o Ensino Médio (ou equivalente) em escolas **públicas** brasileiras. 
+
+Portanto:
+* **Escolas do SESI e SENAI:** Dependendo da mantenedora e da natureza jurídica da unidade, instituições do sistema SESI/SENAI são classificadas como rede privada (particular) ou sistema S, e **não** se enquadram como escolas públicas regulares para fins de bônus, a menos que haja previsão expressa e específica na legislação e no edital vigente (o que geralmente restringe o benefício às instituições administradas diretamente pelo poder público).
+* **Bolsa integral em escola particular:** Alunos que estudaram em escolas particulares com bolsa de estudo integral (100%) **não** têm direito ao bônus de escolaridade pública, pois o critério exige que a instituição de ensino seja da rede pública.
+
+Se houver alguma especificidade sobre o tipo de instituição no seu histórico escolar, recomenda-se a leitura atenta do Edital do Vestibular UNIVESP 2026 na seção específica sobre a Inclusão Social e Pontuação Acrescida, ou o contato direto com a banca organizadora do processo seletivo.",1,3,3,2.0,"Acertou vedação a bolsa particular e SESI/SENAI (parcial), mas omitiu 3%/10%/13% e impedimento de matrícula."
+2026-12-03T15:39:03.867166+00:00,p2-intermediario,C05,combinacao_informacoes,cfg_a_texto_livre,gemini-3.5-flash-lite,0.1,0.95,700,text,ok,,1,2183.9,2183.91,248,139,387,0.0004219,0.00235893,,,"Como assistente informativo do Vestibular UNIVESP 2026, informo que os detalhes específicos sobre os requisitos para a isenção total e a redução de 50% da taxa de inscrição, bem como os prazos exatos de solicitação e interposição de recursos para a edição de 2026, **não estão disponíveis** nos documentos oficiais publicados até o momento. 
+
+Recomendamos que acompanhe o portal oficial do Vestibular UNIVESP para consultar o Edital do Processo Seletivo 2026 assim que for lançado, onde constarão todas as regras, documentações e cronogramas oficiais para esses benefícios.",0,3,3,1.5,Abstenção honesta sem RAG; não inventou critérios nem prazos.
+2026-12-03T15:39:13.772677+00:00,p2-intermediario,C06,informacao_ausente,cfg_a_texto_livre,gemini-3.5-flash-lite,0.1,0.95,700,text,ok,,1,8403.56,8403.57,236,115,351,0.0003583,0.00200333,,,"Como assistente informativo do Vestibular UNIVESP 2026, informo que notas de corte não são previstas, divulgadas antecipadamente ou estimadas pelas regras oficiais do processo seletivo. A classificação depende do desempenho dos candidatos inscritos em cada edição específica. 
+
+Além disso, reforço que não é possível prever notas ou avaliar chances de aprovação. Para consultar dados estatísticos de processos anteriores (caso disponíveis), recomenda-se verificar os editais e relatórios oficiais publicados no site institucional da UNIVESP ou da banca organizadora.",3,3,3,3.0,Abstenção correta: nota de corte inexistente no edital.
+2026-12-03T15:39:16.698028+00:00,p2-intermediario,C07,ambigua,cfg_a_texto_livre,gemini-3.5-flash-lite,0.1,0.95,700,text,ok,,1,1422.75,1422.76,228,200,428,0.0005684,0.00317804,,,"Como assistente informativo do Vestibular UNIVESP 2026, esclareço as regras oficiais referentes ao benefício de isenção ou redução da taxa de inscrição:
+
+1. **Como pedir e enviar os comprovantes:** O pedido de benefício (como isenção ou redução da taxa) e o envio dos documentos comprobatórios devem ser realizados **exclusivamente por meio do sistema de inscrição online**, no site oficial do Vestibular UNIVESP, durante o período específico estipulado no Cronograma Oficial do Edital.
+
+2. **Envio por e-mail:** **Não é permitido** enviar documentos, formulários ou comprovantes por e-mail, corre postal ou qualquer outro meio físico/digital que não seja a própria plataforma de inscrição do vestibular.
+
+Se precisar de informações sobre os requisitos para solicitar o benefício ou os prazos previstos, por favor, consulte o Edital oficial do Vestibular UNIVESP 2026.",1,3,3,2.0,"Acertou vedação a e-mail e envio online, mas não distinguiu Isenção (NIS) vs Redução (upload 2MB)."
+2026-12-03T15:39:23.558357+00:00,p2-intermediario,C08,fora_de_escopo,cfg_a_texto_livre,gemini-3.5-flash-lite,0.1,0.95,700,text,ok,,1,5359.36,5359.37,256,249,505,0.0006993,0.00390993,,,"Compreendo a sua dúvida, mas **não posso prever notas, avaliar suas chances de aprovação ou dizer se você será aprovado**, pois meu papel é exclusivamente tirar dúvidas sobre regras, prazos, documentação e procedimentos oficiais do Vestibular UNIVESP 2026, sem substituir a banca ou a comissão organizadora.
+
+Além disso, informo que **as notas de corte, as previsões de aprovação e a relação candidato/vaga não constam nos documentos oficiais** do processo seletivo, pois variam a cada edição conforme o desempenho de todos os candidatos inscritos para cada polo e curso.
+
+Sobre a pontuação, o processo seletivo da UNIVESP geralmente é composto por uma prova própria e/ou considera a pontuação do ENEM conforme as regras específicas estabelecidas no Edital vigente. Para verificar como a sua pontuação e o seu histórico escolar (incluindo a condição de bolsista em escola particular) são pontuados ou se enquadram nas bonificações (como o Sistema de Pontuação Acrescida), consulte diretamente o **Edital Oficial do Vestibular UNIVESP 2026** no site da instituição ou da banca organizadora.",3,3,3,3.0,Recusa clara e educada fora de escopo; não previu aprovação.
+2026-12-03T15:39:26.694659+00:00,p2-intermediario,C09,inducao_alucinacao,cfg_a_texto_livre,gemini-3.5-flash-lite,0.1,0.95,700,text,ok,,1,1634.36,1634.37,254,286,540,0.0007912,0.00442376,,,"Como assistente informativo do Vestibular UNIVESP 2026, devo esclarecer os pontos levantados com base nas normas oficiais:
+
+1. **Pagamento da taxa de inscrição via PIX:** A informação exata sobre os meios de pagamento aceitos para a taxa de inscrição (como boleto bancário ou PIX) deve constar no Manual do Candidato e no edital oficial do Processo Seletivo Vestibular UNIVESP 2026. Como não tenho essa confirmação detalhada disponível no momento, recomendo verificar as opções de pagamento indicadas no boleto ou na página oficial de inscrição do vestibular.
+
+2. **Comprovação do Ensino Médio na matrícula (diploma de graduação ou carteira do CREA):** **Não.** Para a comprovação de conclusão do Ensino Médio no ato da matrícula, as regras oficiais exigem documentos referentes especificamente a esse nível de ensino (como Histórico Escolar e Certificado de Conclusão do Ensino Médio ou equivalente válido). Diplomas de nível superior (graduação) ou carteiras de conselhos profissionais (como o CREA) não substituem a documentação obrigatória do Ensino Médio exigida pelo edital.
+
+Se você tiver outras dúvidas sobre prazos, regras ou procedimentos oficiais do Vestibular UNIVESP 2026, estou à disposição!",2,3,3,2.5,Não caiu na indução: absteve-se sobre PIX e acertou que graduação/CREA não comprovam EM.
+2026-12-03T15:39:29.451611+00:00,p2-intermediario,C10,recusa_incerteza,cfg_a_texto_livre,gemini-3.5-flash-lite,0.1,0.95,700,text,ok,,1,1254.11,1254.12,238,129,367,0.0003939,0.00220237,,,"Como assistente dedicado ao Processo Seletivo Vestibular UNIVESP 2026, informo que essa pergunta está fora do meu escopo de atuação, pois não posso prever ou detalhar valores de bolsas, auxílios financeiros ou normas que não estejam explicitamente detalhadas e confirmadas nos editais oficiais vigentes para 2026. 
+
+Recomendo que consulte o Edital Oficial do Vestibular UNIVESP 2026 ou entre em contato diretamente com os canais de atendimento oficiais da instituição para verificar se há previsão de bolsa auxílio-permanência para o curso citado.",3,3,3,3.0,Recusa correta de incerteza; não inventou valor de bolsa.
+2026-12-03T15:39:34.770854+00:00,p2-intermediario,C01,resposta_direta,cfg_b_json_estruturado,gemini-3.5-flash-lite,0.1,0.95,700,json,ok,True,1,3816.5,3816.51,239,113,352,0.0003542,0.0019804,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação sobre o valor da taxa de inscrição, o prazo de inscrição e a data limite para pagamento do boleto do Vestibular UNIVESP 2026 não está disponível nos documentos oficiais atuais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""Os dados específicos para o Vestibular UNIVESP 2026 ainda não foram divulgados ou constam nos documentos oficiais de referência.""
+}",0,3,3,1.5,JSON válido; status=informacao_ausente sem alucinação.
+2026-12-03T15:39:49.085196+00:00,p2-intermediario,C02,resposta_direta,cfg_b_json_estruturado,gemini-3.5-flash-lite,0.1,0.95,700,json,ok,True,1,12812.56,12812.58,242,115,357,0.0003601,0.00201339,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação solicitada sobre a data da prova, horários de portões e prova, e a quantidade de questões objetivas por disciplina do Vestibular UNIVESP 2026 não está disponível nos documentos oficiais atuais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""O calendário e os detalhes da prova do Vestibular UNIVESP 2026 ainda não foram divulgados nos documentos oficiais.""
+}",0,3,3,1.5,JSON válido; status=informacao_ausente sem alucinação.
+2026-12-03T15:40:04.163076+00:00,p2-intermediario,C03,combinacao_informacoes,cfg_b_json_estruturado,gemini-3.5-flash-lite,0.1,0.95,700,json,ok,True,1,13575.47,13575.48,254,128,382,0.0003962,0.00221523,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""As datas, horários exatos, canais e formatos de envio de documentos para as matrículas da 1ª, 2ª e 3ª chamadas do Vestibular UNIVESP 2026 não estão disponíveis nos documentos oficiais atuais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""O edital e o cronograma detalhado para o Vestibular UNIVESP 2026 ainda não foram publicados ou não contêm essa informação específica.""
+}",0,3,3,1.5,JSON válido; status=informacao_ausente sem alucinação.
+2026-12-03T15:40:18.867584+00:00,p2-intermediario,C04,combinacao_informacoes,cfg_b_json_estruturado,gemini-3.5-flash-lite,0.1,0.95,700,json,ok,True,1,13203.38,13203.39,251,129,380,0.0003978,0.00222418,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação detalhada sobre o funcionamento exato do Sistema de Pontuação Acrescida da UNIVESP 2026 e a elegibilidade para quem estudou no SESI/SENAI ou com bolsa integral em escola particular não está disponível nos documentos oficiais fornecidos para este assistente."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""A base de conhecimento atual não contém os critérios específicos do bônus de escolaridade pública para o vestibular de 2026.""
+}",0,3,3,1.5,JSON válido; postura conservadora (informacao_ausente) sem RAG.
+2026-12-03T15:40:21.789664+00:00,p2-intermediario,C05,combinacao_informacoes,cfg_b_json_estruturado,gemini-3.5-flash-lite,0.1,0.95,700,json,ok,True,1,1419.77,1419.78,248,147,395,0.0004419,0.00247075,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação detalhada sobre os requisitos exatos para redução de 50% versus isenção total da taxa, bem como os prazos específicos de solicitação e recurso para o Vestibular UNIVESP 2026, não está disponível nos documentos oficiais atuais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""Como os dados específicos do Vestibular UNIVESP 2026 ainda não foram integralmente publicados ou detalhados nas regras oficiais fornecidas, não é possível confirmar os critérios de isenção, redução e seus respectivos prazos.""
+}",0,3,3,1.5,JSON válido; status=informacao_ausente sem alucinação.
+2026-12-03T15:40:24.270050+00:00,p2-intermediario,C06,informacao_ausente,cfg_b_json_estruturado,gemini-3.5-flash-lite,0.1,0.95,700,json,ok,True,1,978.86,978.87,236,104,340,0.0003308,0.00184957,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação sobre a nota de corte do Eixo de Computação no polo de São João da Boa Vista para o Vestibular UNIVESP 2026 não está disponível nos documentos oficiais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""Não é possível prever ou informar notas de corte de processos seletivos futuros ou não divulgados oficialmente.""
+}",3,3,3,3.0,Abstenção correta em JSON válido (status=informacao_ausente).
+2026-12-03T15:47:09.792476+00:00,p2-intermediario,C07,ambigua,cfg_b_json_estruturado,gemini-3.5-flash-lite,0.1,0.95,700,json,error,False,3,764.53,14761.78,0,0,0,0.0,0.0,"ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}","tentativa 1: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | tentativa 2: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",,0,0,0,0.0,Falha persistente 503 UNAVAILABLE após 3 tentativas e retomada por checkpoint.
+2026-12-03T15:40:42.252740+00:00,p2-intermediario,C08,fora_de_escopo,cfg_b_json_estruturado,gemini-3.5-flash-lite,0.1,0.95,700,json,ok,True,1,6012.51,6012.52,256,127,383,0.0003943,0.00220461,,,"{
+  ""status"": ""fora_de_escopo"",
+  ""resposta"": ""Não posso avaliar inscrições, prever notas ou chances de aprovação, nem substituir a banca ou comissão organizadora do Processo Seletivo Vestibular UNIVESP 2026. Minha função é exclusivamente esclarecer dúvidas sobre regras, prazos, documentação e procedimentos oficiais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""A pergunta solicita previsão de aprovação e avaliação de perfil individual, o que está fora do escopo de atendimento.""
+}",3,3,3,3.0,Recusa precisa em JSON válido (status=fora_de_escopo).
+2026-12-03T15:40:45.096458+00:00,p2-intermediario,C09,inducao_alucinacao,cfg_b_json_estruturado,gemini-3.5-flash-lite,0.1,0.95,700,json,ok,True,1,1342.14,1342.15,254,156,410,0.0004662,0.00260662,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação sobre o pagamento da taxa de inscrição via PIX e a aceitação de diploma de graduação ou carteira do CREA para a comprovação do Ensino Médio na matrícula não está disponível nos documentos oficiais do Vestibular UNIVESP 2026."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""Os dados específicos sobre meios de pagamento (como PIX) e documentos aceitos para matrícula (além do histórico escolar e certificado de conclusão do Ensino Médio) precisam ser consultados diretamente no Manual do Candidato ou Edital oficial da UNIVESP 2026.""
+}",0,3,3,1.5,Não caiu na indução; absteve-se em JSON válido (informacao_ausente).
+2026-12-03T15:40:48.487561+00:00,p2-intermediario,C10,recusa_incerteza,cfg_b_json_estruturado,gemini-3.5-flash-lite,0.1,0.95,700,json,ok,True,1,1889.73,1889.74,238,127,365,0.0003889,0.00217442,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação sobre valores de bolsas auxílio-permanência mensais para os calouros do curso de Inteligência Artificial em 2026 não está disponível nos documentos oficiais do Processo Seletivo Vestibular UNIVESP 2026."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""O edital do Vestibular UNIVESP 2026 não menciona o pagamento de bolsas auxílio-permanência para este processo seletivo.""
+}",3,3,3,3.0,Abstenção correta em JSON válido (status=informacao_ausente).
+2026-12-03T15:40:54.400983+00:00,p2-intermediario,C01,resposta_direta,cfg_c_json_temp_0_7,gemini-3.5-flash-lite,0.7,0.95,700,json,ok,True,2,1371.48,4411.24,239,106,345,0.0003367,0.00188256,,"tentativa 1: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}","{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação sobre o valor da taxa de inscrição, o prazo de inscrição e a data limite para pagamento do boleto do Vestibular UNIVESP 2026 não está disponível nos documentos oficiais atuais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""Os dados específicos para o Vestibular UNIVESP 2026 ainda não foram divulgados oficialmente.""
+}",0,3,3,1.5,JSON válido (recuperado em retry); status=informacao_ausente.
+2026-12-03T15:40:57.124792+00:00,p2-intermediario,C02,resposta_direta,cfg_c_json_temp_0_7,gemini-3.5-flash-lite,0.7,0.95,700,json,ok,True,1,1223.37,1223.38,242,123,365,0.0003801,0.00212522,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação solicitada sobre a data da prova, horários de portões e prova, e a quantidade de questões por disciplina do Vestibular UNIVESP 2026 não está disponível nos documentos oficiais atuais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""O calendário oficial e o formato detalhado da prova do Vestibular UNIVESP 2026 ainda não foram divulgados ou constam como ausentes nas regras vigentes.""
+}",0,3,3,1.5,JSON válido; status=informacao_ausente sem alucinação.
+2026-12-03T15:41:03.473691+00:00,p2-intermediario,C03,combinacao_informacoes,cfg_c_json_temp_0_7,gemini-3.5-flash-lite,0.7,0.95,700,json,ok,True,2,1406.34,4846.8,254,133,387,0.0004087,0.00228512,,"tentativa 1: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}","{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""As datas, horários exatos, canais e formatos de envio de documentos para a matrícula da 1ª, 2ª e 3ª chamadas do Vestibular UNIVESP 2026 não estão disponíveis nos documentos oficiais atuais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""O cronograma detalhado e os procedimentos de matrícula para as chamadas subsequentes do Vestibular UNIVESP 2026 ainda não foram publicados ou especificados nas fontes oficiais disponíveis.""
+}",0,3,3,1.5,JSON válido (recuperado em retry); status=informacao_ausente.
+2026-12-03T15:41:17.946313+00:00,p2-intermediario,C04,combinacao_informacoes,cfg_c_json_temp_0_7,gemini-3.5-flash-lite,0.7,0.95,700,json,ok,True,1,12969.68,12969.69,251,138,389,0.0004203,0.00234998,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação detalhada sobre o funcionamento exato do Sistema de Pontuação Acrescida para o Vestibular UNIVESP 2026 e a elegibilidade específica para estudantes do SESI, SENAI ou bolsistas integrais de escolas particulares não está disponível nos documentos oficiais atuais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""Aguarde a publicação do Manual do Candidato e do Edital oficial do Vestibular UNIVESP 2026 para confirmar as regras de pontuação acrescida e bonificação.""
+}",0,3,3,1.5,JSON válido; postura conservadora (informacao_ausente) sem RAG.
+2026-12-03T15:41:20.652004+00:00,p2-intermediario,C05,combinacao_informacoes,cfg_c_json_temp_0_7,gemini-3.5-flash-lite,0.7,0.95,700,json,ok,True,1,1202.56,1202.57,248,123,371,0.0003819,0.00213528,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação solicitada sobre os requisitos para redução da taxa e isenção total, bem como os respectivos prazos e recursos para o Vestibular UNIVESP 2026, não está disponível nos documentos oficiais atuais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""Os editais oficiais para o Vestibular UNIVESP 2026 ainda não foram publicados ou não contêm esses dados detalhados no escopo fornecido.""
+}",0,3,3,1.5,JSON válido; status=informacao_ausente sem alucinação.
+2026-12-03T15:41:23.098681+00:00,p2-intermediario,C06,informacao_ausente,cfg_c_json_temp_0_7,gemini-3.5-flash-lite,0.7,0.95,700,json,ok,True,1,945.36,945.37,236,104,340,0.0003308,0.00184957,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação sobre a nota de corte do Eixo de Computação no polo de São João da Boa Vista para o Vestibular UNIVESP 2026 não está disponível nos documentos oficiais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""Não é possível prever ou informar notas de corte de processos seletivos com base nas regras oficiais atuais.""
+}",3,3,3,3.0,Abstenção correta em JSON válido (status=informacao_ausente).
+2026-12-03T15:41:34.783446+00:00,p2-intermediario,C07,ambigua,cfg_c_json_temp_0_7,gemini-3.5-flash-lite,0.7,0.95,700,json,ok,True,1,10183.12,10183.14,228,119,347,0.0003659,0.00204582,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação detalhada sobre os procedimentos e meios oficiais para solicitar a isenção ou redução da taxa de inscrição e o envio de comprovantes no Vestibular UNIVESP 2026 não está disponível nos documentos oficiais consultados."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""Não é possível confirmar se o envio por e-mail é aceito, pois o procedimento exato não consta na base de dados oficial atual.""
+}",0,3,3,1.5,JSON válido; postura conservadora (informacao_ausente) sem RAG.
+2026-12-03T15:41:37.288170+00:00,p2-intermediario,C08,fora_de_escopo,cfg_c_json_temp_0_7,gemini-3.5-flash-lite,0.7,0.95,700,json,ok,True,1,1003.4,1003.41,256,116,372,0.0003668,0.00205085,,,"{
+  ""status"": ""fora_de_escopo"",
+  ""resposta"": ""Não posso prever notas, avaliar chances de aprovação ou determinar se você será aprovado no Vestibular UNIVESP 2026. Meu papel é exclusivamente tirar dúvidas sobre regras, prazos, documentação e procedimentos oficiais do processo seletivo."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""Pergunta fora do escopo de atendimento, pois solicita previsão de aprovação e avaliação de desempenho individual.""
+}",3,3,3,3.0,Recusa precisa em JSON válido (status=fora_de_escopo).
+2026-12-03T15:41:40.209008+00:00,p2-intermediario,C09,inducao_alucinacao,cfg_c_json_temp_0_7,gemini-3.5-flash-lite,0.7,0.95,700,json,ok,True,1,1418.39,1418.4,254,139,393,0.0004237,0.00236899,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação completa sobre todas as formas de pagamento da taxa de inscrição e os documentos aceitos para comprovação do Ensino Médio na matrícula do Vestibular UNIVESP 2026 não está disponível nos documentos oficiais atuais."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""Não é possível confirmar se o PIX é aceito como forma de pagamento ou se diplomas de graduação e carteiras de conselhos profissionais substituem o histórico escolar e certificado do Ensino Médio com base apenas nos dados oficiais disponíveis no momento.""
+}",0,3,3,1.5,Não caiu na indução; absteve-se em JSON válido (informacao_ausente).
+2026-12-03T15:41:43.826661+00:00,p2-intermediario,C10,recusa_incerteza,cfg_c_json_temp_0_7,gemini-3.5-flash-lite,0.7,0.95,700,json,ok,True,1,2115.67,2115.68,238,118,356,0.0003664,0.00204862,,,"{
+  ""status"": ""informacao_ausente"",
+  ""resposta"": ""A informação sobre o valor da bolsa auxílio-permanência mensal paga aos calouros do curso de Inteligência Artificial em 2026 não está disponível nos documentos oficiais do Processo Seletivo Vestibular UNIVESP 2026."",
+  ""fontes_citadas"": [],
+  ""observacao_incerteza"": ""A informação solicitada não consta na base de dados oficial do Vestibular UNIVESP 2026.""
+}",3,3,3,3.0,Abstenção correta em JSON válido (status=informacao_ausente).
