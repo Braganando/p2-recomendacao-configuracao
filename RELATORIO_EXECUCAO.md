@@ -87,9 +87,23 @@ Evidências brutas em `results/logs/basico_runs.jsonl`, `results/basico_results.
 
 ## 6. Evolução de Engenharia e Resultados do Nível Intermediário (`p2-intermediario`, 10 casos sem RAG)
 
-### 6.1 Fluxo Modular, *Retry* Limitado, *Checkpoint* e Testes Automatizados (C12)
+### 6.1 Fluxo em Etapas, *Retry* Limitado, *Checkpoint* e Testes Automatizados (C12)
 
-Para eliminar as fragilidades identificadas no `p2-basico`, o pipeline foi refatorado em módulos independentes:
+Para eliminar as fragilidades identificadas no `p2-basico`, o processamento de cada caso foi estruturado em um **pipeline encadeado de 4 etapas explícitas**:
+
+```text
+Entrada (Banco de Casos — data/cases/test_cases.json)
+  ├── Etapa 1: Ingestão e Validação da Entrada
+  │     └── Carregamento de hiperparâmetros congelados, schema Pydantic e prompt do sistema (src/config.py)
+  ├── Etapa 2: Execução Resiliente da Consulta ao LLM
+  │     └── Chamada via SDK com classificação de falhas transitórias (503/429/timeout) e retry exponencial (src/llm_client.py)
+  ├── Etapa 3: Validação Estrutural e Persistência de Checkpoint
+  │     └── Validação do schema StructuredAnswer, cálculo de custo em R$ e gravação retomável (src/pipeline.py / src/run_intermediario.py)
+  └── Etapa 4: Avaliação e Auditoria de Métricas
+        └── Avaliação ponderada por rubrica a priori e varredura de segredos nos logs (src/evaluate_intermediario.py / src/audit_summary.py)
+```
+
+Principais mecanismos de robustez implementados entre as etapas:
 - `src/llm_client.py`: classifica erros transitórios (`503`, `429`, `timeout`, `UNAVAILABLE`) via `is_transient_error()` e aplica até `max_retries=3` tentativas com *backoff* exponencial, registrando cada falha transitória em `retry_errors` sem mascarar a ocorrência.
 - `src/pipeline.py`: persiste incrementalmente cada execução em `results/checkpoints/intermediario_checkpoint.jsonl` (`resume=True`), reaproveitando registros `status="ok"` (`CACHE/OK`) e reexecutando somente pendências ou falhas.
 - **Prova empírica real de *retry* e *checkpoint*:**
@@ -108,6 +122,8 @@ Evidências brutas em `results/logs/intermediario_runs.jsonl`, `results/checkpoi
 | `cfg_a_texto_livre` | 10/10 (100%) | N/A | 0 | **2,15** *(2,15 OK)* | 3.771,6 ms | 17.708,3 ms *(19.495,5 ms)* | 2.446 | 1.970 | R$ 0,031639 | R$ 0,003164 |
 | `cfg_b_json_estruturado` | 9/10 (90%) | 9/9 (100%) | 2 | **1,80** *(2,00 nas 9 OK)* | 2.853,1 ms | 13.408,0 ms *(13.575,5 ms)* | 2.218 | **1.146** | **R$ 0,019739** | R$ 0,002193 |
 | `cfg_c_json_temp_0_7` | **10/10 (100%)** | **10/10 (100%)** | 2 | **1,95** *(1,95 OK)* | **1.388,9 ms** | **11.715,7 ms** *(12.969,7 ms)* | 2.446 | 1.219 | R$ 0,021142 | **R$ 0,002114** |
+
+> **Nota sobre Retries:** a coluna `Retries` contabiliza o número de chamadas adicionais (`attempts - 1`) disparadas pelo *backoff* exponencial na **rodada consolidada** registrada no CSV final. Em `cfg_c_json_temp_0_7`, corresponde a 2 casos recuperados na 2ª tentativa (`C01` e `C03`, 1 retentativa cada = 2). Em `cfg_b_json_estruturado`, corresponde às 2 retentativas do caso `C07` (3 tentativas totais) na rodada final pós-*checkpoint* — somando-se às 2 retentativas da rodada inicial antes da retomada, o caso `C07` acumulou 4 retentativas ao longo das duas execuções sem recuperação diante de `503 UNAVAILABLE`.
 
 ### 6.3 Resultados por Caso (`p2-intermediario`, síntese comparativa)
 
@@ -157,6 +173,7 @@ Para avaliar na prática os benefícios, riscos e salvaguardas do desenvolviment
    - Elevar a temperatura de `0.1` (`cfg_b`) para `0.7` (`cfg_c`) **não causou nenhuma quebra de JSON nem alucinação** nos 10 casos sem RAG, mantendo exatamente o mesmo perfil conservador de abstenção, com a menor latência mediana da bateria (`1.388,9 ms`) e `10/10` de sucesso graças ao *retry* automático.
    - A vantagem pontual de `cfg_a_texto_livre` na nota média (`2,15` vs. `1,95` em `cfg_c` e `2,00` OK em `cfg_b`) veio exclusivamente de acertos parciais por memória prévia sobre regras históricas da UNIVESP em `C04`, `C07` e `C09` — sinal útil, porém insuficiente e mais verboso/caro (`+50%` no custo total frente a `cfg_c`).
 3. **Confirmação empírica da necessidade de RAG:** mesmo ampliando casos, configurações e resiliência operacional, nenhuma configuração consegue responder fatos específicos do edital de 2026 (`C01`–`C05`) sem acesso aos documentos oficiais.
+4. **Rigor de comparabilidade entre marcos:** a elevação das notas médias brutas do `p2-basico` (`1,72` / `1,30`) para o `p2-intermediario` (`2,15` / `1,80`) **não** representa melhora intrínseca do modelo sem RAG; ela decorre da entrada dos casos adversariais `C08` e `C10` (pontuando `3,00` por recusa/abstenção correta) e da calibração metodológica registrada na Seção 4 (`E=2` → `1,20` no básico vs. `E=3` → `1,50` no intermediário para abstenção rigorosa em `C01`–`C05`). Por rigor experimental, todas as decisões técnicas comparam exclusivamente configurações **dentro do mesmo marco**.
 
 **Conclusão provisória (`p2-intermediario`):** o formato **JSON estruturado** (`cfg_b` / `cfg_c`) consolida-se como melhor candidato operacional (menor custo, menor verbosidade, menor mediana de latência e classificação explícita de `status` como `informacao_ausente` e `fora_de_escopo`), desde que acoplado a *retry* limitado e *checkpoint*. No marco **`p2-avancado`**, o experimento avançará para **RAG sobre o corpus oficial curado (`data/corpus/`)**, medindo separadamente **recuperação (`Recall@k`)** e **geração (fidelidade + citação de fontes)**, além de testar a estabilidade com repetições controladas (`3x3`) para emitir a recomendação técnica final.
 

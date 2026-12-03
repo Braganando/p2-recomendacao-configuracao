@@ -38,16 +38,18 @@ Para garantir comparação justa (isolamento estrito de variáveis), o modelo, `
 
 ---
 
-## 4. Arquitetura Modular do Fluxo (`p2-intermediario`)
+## 4. Arquitetura Modular do Fluxo em Etapas (`p2-intermediario`)
 
 ```text
 Entrada (Banco de Casos — data/cases/test_cases.json: C01–C06 básico; C01–C10 intermediário)
-  → Parâmetros Congelados, Schema Pydantic e Custo em R$ (src/config.py)
-  → Cliente Programático com Retry Limitado e Backoff Exponencial (src/llm_client.py)
-  → Orquestrador Modular com Checkpoint Retomável e Logs Estruturados (src/pipeline.py)
-  → Runners por Nível (src/run_basico.py | src/run_intermediario.py)
-  → Avaliação pela Rubrica Ponderada (src/evaluate_basico.py | src/evaluate_intermediario.py)
-  → Auditoria Consolidada de Métricas e Varredura de Segredos em Logs (src/audit_summary.py)
+  ├── Etapa 1: Ingestão e Validação da Entrada
+  │     └── Carregamento de hiperparâmetros congelados, schema Pydantic e prompt do sistema (src/config.py)
+  ├── Etapa 2: Execução Resiliente da Consulta ao LLM
+  │     └── Chamada via SDK com classificação de falhas transitórias (503/429/timeout) e retry exponencial (src/llm_client.py)
+  ├── Etapa 3: Validação Estrutural e Persistência de Checkpoint
+  │     └── Validação do schema StructuredAnswer, cálculo de custo em R$ e gravação retomável (src/pipeline.py / src/run_*.py)
+  └── Etapa 4: Avaliação e Auditoria de Métricas
+        └── Avaliação ponderada por rubrica a priori e varredura de segredos nos logs (src/evaluate_*.py / src/audit_summary.py)
 ```
 
 ---
@@ -69,7 +71,9 @@ Entrada (Banco de Casos — data/cases/test_cases.json: C01–C06 básico; C01�
 | `cfg_b_json_estruturado` | 9/10 (90%)* | 9/9 (100%) | 2 | **1,80** *(2,00 nas 9 OK)* | 2.853,1 ms | 13.408,0 ms *(13.575,5 ms)* | 2.218 / **1.146** | **R$ 0,019739** | R$ 0,002193 |
 | `cfg_c_json_temp_0_7` | **10/10 (100%)** | **10/10 (100%)** | 2 | **1,95** *(1,95 OK)* | **1.388,9 ms** | **11.715,7 ms** *(12.969,7 ms)* | 2.446 / 1.219 | R$ 0,021142 | **R$ 0,002114** |
 
-*\*Notas: em `p2-intermediario`, o mecanismo de `retry` recuperou automaticamente 2 falhas transitórias `503 UNAVAILABLE` na 2ª tentativa em `cfg_c_json_temp_0_7` (`C01` e `C03`). Apenas `C07 | cfg_b_json_estruturado` persistiu em `503` após 3 tentativas, permitindo validar na prática a retomada por checkpoint (`29` chamadas reaproveitadas de `CACHE/OK` e apenas `1` reexecutada). Detalhes completos e auditoria da IDE agêntica constam em [`RELATORIO_EXECUCAO.md`](RELATORIO_EXECUCAO.md).*
+*\*Notas:*
+*- **Nota sobre Retries:** indica o número de chamadas adicionais (`attempts - 1`) disparadas pelo backoff exponencial na rodada consolidada do CSV (`cfg_c_json_temp_0_7`: 1 retentativa em `C01` + 1 em `C03` = 2, ambas recuperadas com sucesso; `cfg_b_json_estruturado`: 2 retentativas no caso `C07` na rodada final após checkpoint, além de 2 retentativas na rodada inicial antes da retomada, totalizando 3 tentativas por rodada sem sucesso devido a `503 UNAVAILABLE`).*
+*- **Retomada por checkpoint e comparabilidade:** na reexecução, `29/30` chamadas foram reaproveitadas de `CACHE/OK` e apenas `C07 | cfg_b` foi reprocessada. As comparações de nota média devem ser feitas estritamente entre configurações do **mesmo marco** (o `p2-intermediario` incluiu `C07`–`C10` e padronizou a abstenção rigorosa de `C01`–`C05` em `E=3` → `1,50`). Detalhes completos e auditoria da IDE agêntica constam em [`RELATORIO_EXECUCAO.md`](RELATORIO_EXECUCAO.md).*
 
 ---
 
