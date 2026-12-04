@@ -187,7 +187,7 @@ Para avaliar a variância entre execuções repetidas, executaram-se **3 repeti�
 Recomenda-se adotar a configuração **`cfg_b_rag_json`** (`gemini-3.5-flash-lite`, `temperature=0.1`, `top_p=0.95`, `max_output_tokens=700`, saída estruturada em JSON via `StructuredAnswer`, acoplada a **RAG `Dense top_k=8` com `gemini-embedding-001`**, *retry* exponencial limitado e *checkpoint*).
 
 - **Justificativa do uso obrigatório de RAG:** sem RAG, o melhor desempenho factual sobre o edital de 2026 foi `1,79` (`cfg_a`) e `1,29` (`cfg_b`), tornando o assistente incapaz de responder datas, taxas e procedimentos específicos da edição. Com RAG, `cfg_b_rag_json` saltou para **`2,74` nos casos factuais (`+1,46`)** e **`2,80` no geral (`+1,00`)**, mantendo **`10/10` citações ancoradas** e zero alucinações.
-- **Justificativa da escolha de formato (`cfg_b_rag_json` vs. `cfg_a_rag_texto`):** embora `cfg_a_rag_texto` tenha registrado média ligeiramente superior (`2,86` vs. `2,80` devido à desambiguação mais completa de `C07`), o texto livre sofreu **truncamento real em `C05`** (`696/700` tokens cortando a data final), consumiu **`+58,4%` mais tokens de saída** (`3.877` vs. `2.447`), custou **`+19,2%` a mais por chamada** (`R$ 0,012410` vs. `R$ 0,010411`) e apresentou **`p95` de latência 2,4x maior** (`8.028,4 ms` vs. `3.315,4 ms`). Em aplicações reais, o schema estruturado (`status`, `resposta`, `fontes_citadas`, `observacao_incerteza`) permite roteamento automático de abstenções e auditoria determinística.
+- **Justificativa da escolha de formato (`cfg_b_rag_json` vs. `cfg_a_rag_texto`):** embora `cfg_a_rag_texto` tenha registrado média ligeiramente superior (`2,86` vs. `2,80` devido à desambiguação mais completa de `C07`), o texto livre sofreu **truncamento real em `C05`** (`696/700` tokens cortando a data final), consumiu **`+58,4%` mais tokens de saída** (`3.877` vs. `2.447`), custou **`+19,2%` a mais por chamada** frente ao JSON (`R$ 0,012410` vs. `R$ 0,010411`, o que equivale a uma **economia de `16,1%`** ao adotar `cfg_b_rag_json` em relação a `cfg_a_rag_texto`) e apresentou **`p95` de latência 2,4x maior** (`8.028,4 ms` vs. `3.315,4 ms`). Em aplicações reais, o schema estruturado (`status`, `resposta`, `fontes_citadas`, `observacao_incerteza`) permite roteamento automático de abstenções e auditoria determinística.
 - **Justificativa da temperatura (`0.1` vs. `0.7`):** com RAG, `temp=0.1` (`cfg_b_rag_json`) dominou `temp=0.7` (`cfg_c_rag_json_temp_0_7`) em qualidade (`2,80` vs. `2,70`), latência na bateria principal (`med=1.736 ms`, `p95=3.315 ms` vs. `med=3.396 ms`, `p95=7.334 ms`) e menor pressão de *retries* no `3x3` (`1` vs. `6`).
 
 ### 7.2 Projeção de Custos Estimados em Produção (Referência BCB 02/12/2026 — `R$ 5,5912`)
@@ -199,6 +199,8 @@ Baseado no custo empírico médio de **`R$ 0,010411` por consulta** em `cfg_b_ra
 | `1.000` perguntas (piloto controlado) | **R$ 10,41** | `-R$ 2,00` (`-16,1%`) |
 | `10.000` perguntas (período de inscrições) | **R$ 104,11** | `-R$ 19,99` (`-16,1%`) |
 | `50.000` perguntas (ciclo completo do vestibular) | **R$ 520,56** | `-R$ 99,94` (`-16,1%`) |
+
+*(Nota de base percentual: tomando `cfg_a_rag_texto` como referência, `cfg_b_rag_json` gera economia de `16,1%`; tomando `cfg_b_rag_json` como referência, o texto livre representa acréscimo de `+19,2%`.)*
 
 ### 7.3 Condições Obrigatórias para Entrada em Piloto (C13)
 

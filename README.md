@@ -144,16 +144,19 @@ python -m src.evaluate_basico
 python -m src.run_intermediario
 python -m src.evaluate_intermediario
 
-# Reproduzir o nível avançado (índice RAG, avaliação isolada de recuperação, geração RAG e estabilidade 3x3)
-python -m src.rag_index --rebuild
+# Reproduzir o nível avançado (avaliação isolada de recuperação, geração RAG e estabilidade 3x3)
+# Opcional: reconstruir o índice do zero (~5 min na cota gratuita de 100 embeddings/min)
+# python -m src.rag_index --rebuild
 python -m src.evaluate_retrieval
 python -m src.run_avancado
 python -m src.evaluate_avancado
 python -m src.run_stability_3x3
 
-# Auditar resumo consolidado e varrer logs em busca de vazamento de segredos
+# Auditar resumo consolidado e varrer logs em busca de vazamento de segredos (100% offline)
 python -m src.audit_summary --csv results\avancado_evaluated.csv
 ```
+
+> **Dica de Reprodução (Avaliadores):** a pasta `data/index/` já contém os `311` *chunks* e *embeddings* pré-computados, evitando a reindexação de ~5 min e o risco de `429 RESOURCE_EXHAUSTED` no limite gratuito de `100 embeddings/min`. Para validação **100% offline** (sem consumir cota da API), execute `pytest -v`, `python -m src.evaluate_avancado` e `python -m src.audit_summary --csv results\avancado_evaluated.csv`. Caso tenha `GEMINI_API_KEY` configurada e queira reexecutar a etapa de recuperação sem refazer o índice, rode diretamente `python -m src.evaluate_retrieval` (apenas 1 lote com 10 *embeddings* de consulta).
 
 ---
 
