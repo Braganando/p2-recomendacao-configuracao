@@ -3,7 +3,7 @@
 **Projeto:** Assistente Informativo sobre Documentos Oficiais do Vestibular UNIVESP 2026  
 **Marco atual:** `p2-avancado` (Nível Avançado — RAG Completo, Avaliação Separada de Recuperação e Geração, Estabilidade `3x3`, 17 Testes e Recomendação Final com Condições para Piloto)  
 **Data:** 03/12/2026  
-**Vídeo de Demonstração (YouTube não listado, 6m29s):** [(https://youtu.be/UIOKp1DKqj4)]  
+**Vídeo de Demonstração (YouTube não listado, 6m29s):** [https://youtu.be/UIOKp1DKqj4](https://youtu.be/UIOKp1DKqj4)
 
 ---
 
