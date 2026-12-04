@@ -224,4 +224,4 @@ p2-recomendacao-configuracao/
 ## 11. Relatório Técnico e Vídeo de Demonstração
 
 - **Relatório de Execução Completo:** [`RELATORIO_EXECUCAO.md`](RELATORIO_EXECUCAO.md)
-- **Vídeo de Demonstração (YouTube não listado, 6m29s):** [[https://youtu.be/UIOKp1DKqj4](https://youtu.be/UIOKp1DKqj4)]([https://youtu.be/UIOKp1DKqj4](https://youtu.be/UIOKp1DKqj4))
+- **Vídeo de Demonstração (YouTube não listado, 6m29s):** [(https://youtu.be/UIOKp1DKqj4)]
